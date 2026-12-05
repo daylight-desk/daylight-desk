@@ -120,6 +120,7 @@ const COPY = {
     statusBlocked: "未取得",
     prcStatement: "中方表态",
     govTerms: "政府データは各情報源の利用条件に従います（例：統幕・海保は PDL1.0）。サイトの文章は CC BY 4.0、コードは MIT です。",
+    fetchPolicy: "収集プログラムは DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me) を名乗り、robots.txt に従い、同一ホストへの要求は3秒以上間隔を空け、1ホストあたり最大15回とします。",
     httpEvidence: "HTTP",
   },
   "zh-Hant": {
@@ -241,6 +242,7 @@ const COPY = {
     statusBlocked: "未取得",
     prcStatement: "中方表態",
     govTerms: "政府資料依各來源條款（例如統幕、海保為 PDL1.0）。本站文章為 CC BY 4.0，程式碼為 MIT。",
+    fetchPolicy: "收集程式以 DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me) 表明身分，遵守 robots.txt，對同一主機的請求間隔至少 3 秒，每主機最多 15 次。",
     httpEvidence: "HTTP",
   },
   en: {
@@ -362,6 +364,7 @@ const COPY = {
     statusBlocked: "blocked",
     prcStatement: "PRC statement",
     govTerms: "Government data keeps each source’s own terms (for example PDL1.0 for Joint Staff and Coast Guard). Site text is CC BY 4.0; code is MIT.",
+    fetchPolicy: "Collectors identify themselves with DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me), obey robots.txt, wait at least 3 seconds between requests to the same host, and make at most 15 requests per host.",
     httpEvidence: "HTTP",
   },
 };

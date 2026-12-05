@@ -21,7 +21,7 @@ def parse_article(url: str, html: str) -> dict | None:
     idx = text.find("台湾")
     if idx < 0:
         idx = text.find("两岸")
-    quote = clip(text[max(0, idx) : idx + 400] if idx >= 0 else text, 500)
+    quote = clip(text, 500, start=max(0, idx))
     title = {
         "ja": f"中方表态：国台办新闻发布会（{published}）",
         "en": f"PRC statement: TAO press conference ({published})",

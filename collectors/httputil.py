@@ -1,13 +1,15 @@
-"""HTTP helper: ordinary browser UA, robots.txt, host rate limits, raw snapshots.
+"""HTTP helper: honest collector UA, robots.txt, host rate limits, raw snapshots.
 
-No identity spoofing beyond a standard browser User-Agent. No proxies, no
-captcha bypass. At most one request per host every 3 seconds, and at most 15
-requests per host per process. Fetch timestamps on snapshots are UTC.
+Collectors identify themselves with DaylightDeskCollector/1.0 (see USER_AGENT).
+No proxies, no captcha bypass. At most one request per host every 3 seconds,
+and at most 15 requests per host per process. robots.txt is obeyed. Fetch
+timestamps on snapshots are UTC.
 """
 
 from __future__ import annotations
 
 import gzip
+import os
 import hashlib
 import json
 import ssl
@@ -25,11 +27,12 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 MANIFEST = RAW_DIR / "manifest.jsonl"
 
-# Ordinary desktop Chrome on Linux. Not a crawler product name.
-USER_AGENT = (
-    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/131.0.0.0 Safari/537.36"
+# Honest collector identity. DD_USER_AGENT may override (same default is harmless).
+DEFAULT_USER_AGENT = (
+    "DaylightDeskCollector/1.0 "
+    "(+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me)"
 )
+USER_AGENT = os.environ.get("DD_USER_AGENT") or DEFAULT_USER_AGENT
 TIMEOUT_SEC = 40
 HOST_GAP_SEC = 3.0
 HOST_CAP = 15

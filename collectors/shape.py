@@ -66,12 +66,12 @@ def shape_event(cand: dict) -> dict | None:
     title = cand.get("title")
     if isinstance(title, dict):
         title_l = {
-            "ja": title.get("ja") or title.get("en") or quote[:80],
-            "en": title.get("en") or title.get("ja") or quote[:80],
-            "zh-Hant": title.get("zh-Hant") or title.get("ja") or title.get("en") or quote[:80],
+            "ja": title.get("ja") or title.get("en") or clip(quote, 80),
+            "en": title.get("en") or title.get("ja") or clip(quote, 80),
+            "zh-Hant": title.get("zh-Hant") or title.get("ja") or title.get("en") or clip(quote, 80),
         }
     else:
-        title_l = _loc(str(title or quote[:80]))
+        title_l = _loc(str(title or clip(quote, 80)))
         if china and PRC_LABEL["ja"] not in title_l["ja"] and PRC_LABEL["en"] not in title_l["en"]:
             title_l = {
                 "ja": f"{PRC_LABEL['ja']}：{title_l['ja']}",
@@ -86,7 +86,7 @@ def shape_event(cand: dict) -> dict | None:
             "zh-Hant": summary.get("zh-Hant") or title_l["zh-Hant"],
         }
     else:
-        summary_l = _loc(str(summary or quote[:280]))
+        summary_l = _loc(str(summary or clip(quote, 280)))
     src = _source_row(cand, china=china)
     if china and src.get("role") == "secondary" and cand.get("mirror_of"):
         official = {

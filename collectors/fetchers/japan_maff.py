@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
-from collectors.textutil import AS_OF, clip, parse_reiwa, strip_html
+from collectors.textutil import AS_OF, clip, extract_main_text, parse_reiwa, strip_html
 
 SOURCE_ID = "JP-08"
 URLS = (
@@ -33,14 +33,13 @@ def run() -> tuple[list[dict], dict]:
         if not res.ok:
             continue
         opened += 1
-        text = strip_html(res.text())
-        if "中国" not in text and "中華人民共和国" not in text:
+        html = res.text()
+        full = strip_html(html)
+        if "中国" not in full and "中華人民共和国" not in full:
             continue
-        published = parse_reiwa(text) or AS_OF.isoformat()
+        text = extract_main_text(html) or full
+        published = parse_reiwa(text) or parse_reiwa(full) or AS_OF.isoformat()
         quote = clip(text, 500)
-        if "中国" not in quote and "中華" not in quote:
-            idx = text.find("中国")
-            quote = clip(text[max(0, idx - 40) : idx + 400], 500)
         candidates.append(
             {
                 "id": event_id("maff", url, published),

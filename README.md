@@ -66,7 +66,7 @@ python3 -m collectors fetch
 python3 -m collectors fetch --only japan_jcg
 ```
 
-Fetchers (v1 first batch, last ~60 days). Requests use an ordinary desktop Chrome User-Agent, obey `robots.txt`, wait 3 seconds between requests to the same host, and stop at 15 requests per host. Raw snapshots are stored under `data/raw/` with SHA-256 and a UTC fetch time. Only rows with an official government URL are published. PRC government texts are labelled 中方表态 / PRC statement.
+Fetchers (v1 first batch, last ~60 days). Collectors identify themselves with `DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me)`, obey `robots.txt`, wait at least 3 seconds between requests to the same host, and make at most 15 requests per host. Raw snapshots are stored under `data/raw/` with SHA-256 and a UTC fetch time. Only rows with an official government URL are published. PRC government texts are labelled 中方表态 / PRC statement.
 
 | Source | What it reads | Output |
 | --- | --- | --- |

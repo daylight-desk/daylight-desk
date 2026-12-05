@@ -118,6 +118,236 @@ def urllib_join(base: str, href: str) -> str:
     return urllib.parse.urljoin(base, href)
 
 
-def clip(text: str, n: int = 420) -> str:
-    text = re.sub(r"\s+", " ", text or "").strip()
-    return text[:n]
+_BOM = "\ufeff"
+_FILE_SIZE = re.compile(r"\(\s*(?:PDF|EXCEL|WORD|CSV|ZIP)\s*[:：]\s*[\d,\.]+\s*[KMG]?B\s*\)", re.I)
+_LANG_RUN = re.compile(
+    r"(?:(?:日本語版|英語版|中国語版|中文版|繁體中文版|简体中文版|韓国語版|韓國語版|한국어판)\s*){2,}",
+    re.I,
+)
+_NAV_PHRASES = (
+    "このページの本文へ移動",
+    "このページの本文へ",
+    "こどもページ",
+    "サイトマップ",
+    "逆引き事典から探す",
+    "組織別から探す",
+    "文字サイズ",
+    "標準 大きく",
+    "このサイトではJavascript機能をONにしてご利用ください。",
+    "このサイトではJavascript機能をONにしてご利用ください",
+    "Javascript機能をONにしてご利用ください。",
+    "ページの先頭へ",
+)
+_WORD_CHAR = re.compile(
+    r"[A-Za-z0-9\u00C0-\u024F\u3040-\u30FF\u3400-\u9FFF\uF900-\uFAFF\uFF10-\uFF19\uFF21-\uFF3A\uFF41-\uFF5A]"
+)
+_SENT_END = set("。．.！？!?")
+_OPEN = {"（": "）", "(": ")", "「": "」", "『": "』", "[": "]"}
+_CLOSE = {v: k for k, v in _OPEN.items()}
+_CONTACT_TAIL = re.compile(r"(?:新聞聯繫人|聯絡人|連絡人|新聞聯絡人)\s.*$")
+_SITE_SUFFIX = re.compile(
+    r"[：:]\s*(?:農林水産省|財務省|防衛省|厚生労働省|経済産業省|外務省|内閣府|海上保安庁)\s*$"
+)
+_MAIN_ID = re.compile(
+    r'id=["\'](?:main_content|main-content|contentsArea|contents-area|main|content|contents)["\']',
+    re.I,
+)
+
+
+def drop_link_junk(text: str) -> str:
+    """Drop download-link labels, PDF file sizes, language-version link runs, and nav chrome."""
+    text = (text or "").replace(_BOM, "")
+    text = _FILE_SIZE.sub(" ", text)
+    text = _LANG_RUN.sub(" ", text)
+    text = re.sub(r"(?:^|[\s　])(?:日本語版|英語版|中国語版)(?=[\s　]|$)", " ", text)
+    for phrase in _NAV_PHRASES:
+        text = text.replace(phrase, " ")
+    text = _CONTACT_TAIL.sub("", text)
+    text = re.sub(r"https?://\S*$", "", text).rstrip(" /")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _is_word(ch: str) -> bool:
+    return bool(ch and _WORD_CHAR.match(ch))
+
+
+def _snap_start(text: str, start: int) -> int:
+    if start <= 0:
+        return 0
+    i = start
+    if i < len(text) and _is_word(text[i]) and _is_word(text[i - 1]):
+        while i > 0 and _is_word(text[i - 1]):
+            i -= 1
+    j = i
+    limit = max(0, i - 240)
+    while j > limit:
+        prev = text[j - 1]
+        if prev in _SENT_END:
+            return j
+        if prev in "\n":
+            return j
+        # heading or list marker just before i, e.g. "(1) " or "1. "
+        j -= 1
+    # heading marker immediately before the phrase
+    m = re.search(r"(?:[（(]\s*(?:\d+|[一二三四五六七八九十]+)\s*[)）]|[・●■◦]|[0-9０-９]+[.\．、]|[一二三四五六七八九十]+[、．.])\s*$", text[:i])
+    if m:
+        return m.start()
+    return i
+
+
+def _trim_unclosed(text: str) -> str:
+    stack = []
+    for idx, ch in enumerate(text):
+        if ch in _OPEN:
+            stack.append((_OPEN[ch], idx))
+        elif ch in _CLOSE and stack and stack[-1][0] == ch:
+            stack.pop()
+    if stack:
+        return text[: stack[0][1]].rstrip()
+    return text
+
+
+def _is_sent_end(text: str, k: int) -> bool:
+    ch = text[k]
+    if ch in "。．！？!?":
+        return True
+    if ch == ".":
+        prev = text[k - 1] if k else ""
+        nxt = text[k + 1] if k + 1 < len(text) else ""
+        if prev.isdigit() or (nxt and not nxt.isspace() and not nxt.isascii()):
+            return False
+        if prev.isalpha() and (not nxt or nxt.isspace() or nxt in "\"')]}」』）"):
+            return True
+    return False
+
+
+def _snap_end(text: str, start: int, end: int) -> int:
+    if end >= len(text):
+        return len(text)
+    i = min(end, len(text))
+    if i > start and _is_word(text[i - 1]) and i < len(text) and _is_word(text[i]):
+        while i > start and _is_word(text[i - 1]):
+            i -= 1
+    trimmed = text[start:i].rstrip()
+    if re.search(r"(?:[（(]\s*(?:\d+|[一二三四五六七八九十]+)\s*[)）]|\d+[.\．、])$", trimmed):
+        i = start + len(trimmed)
+        while i > start and text[i - 1] not in "。．！？!?、， ":
+            i -= 1
+    last_sent = -1
+    for k in range(start, i):
+        if _is_sent_end(text, k):
+            last_sent = k + 1
+    min_keep = start + min(40, max(1, (end - start) // 4))
+    if last_sent >= min_keep:
+        return last_sent
+    for k in range(i - 1, start - 1, -1):
+        if text[k] in "、，,；;）)]」』":
+            return k + 1
+    for k in range(i - 1, start - 1, -1):
+        if text[k] in " 　" and k > min_keep:
+            return k
+    return i
+
+
+def _looks_cut(text: str) -> bool:
+    s = (text or "").rstrip()
+    if not s:
+        return False
+    if re.search(r"（[^）]*$|\([^)]*$|「[^」]*$|『[^』]*$", s):
+        return True
+    if re.search(r"https?://\S+$", s) and not re.search(r"https?://\S+\.\w{2,4}/?$", s):
+        return True
+    if re.search(r"(ホー|レポー|ホームペー|[A-Za-z]$)", s):
+        return True
+    return False
+
+
+def clip(text: str, n: int = 420, *, start: int = 0) -> str:
+    """Take at most n characters, never starting or ending mid-word or mid-phrase.
+
+    Prefer sentence or heading boundaries; fall back to the start of a heading or
+    list item, or to a word/phrase edge. Optional start is snapped backward so a
+    window around a keyword cannot begin inside a compound such as 輸入規制の概要.
+    """
+    text = drop_link_junk(re.sub(r"\s+", " ", (text or "").replace(_BOM, "")))
+    if not text:
+        return ""
+    if start < 0:
+        start = 0
+    if start > 0:
+        start = _snap_start(text, start)
+    if start >= len(text):
+        return ""
+    end = min(len(text), start + n)
+    frag = text[start:end]
+    if end < len(text) or _looks_cut(frag):
+        end = _snap_end(text, start, end)
+        frag = text[start:end]
+    out = frag
+    out = _trim_unclosed(out).strip()
+    out = re.sub(r"\s+", " ", out).strip()
+    # drop a trailing isolated Latin stub or dangling filename cut
+    out = re.sub(r"(?:[\s　]+[A-Za-z]|[\s　]*\(\s*PDF\s*[:：][^)]*)$", "", out).strip()
+    return out
+
+
+def extract_main_text(html: str) -> str:
+    """Title, headings and body sentences from an HTML page; no download-link lists."""
+    raw = (html or "").lstrip("\ufeff")
+    if not raw:
+        return ""
+    title = ""
+    m = re.search(r"<title[^>]*>(.*?)</title>", raw, flags=re.I | re.S)
+    if m:
+        title = _SITE_SUFFIX.sub("", drop_link_junk(re.sub(r"<[^>]+>", " ", m.group(1)))).strip()
+    chunk = raw
+    main = _MAIN_ID.search(raw)
+    if main:
+        start = raw.rfind("<", 0, main.start())
+        if start < 0:
+            start = main.start()
+        rest = raw[start:]
+        cut = re.search(r'<[^>]+id=["\'](?:footer|foot|footerarea|global-footer)["\']', rest[1:], flags=re.I)
+        chunk = rest[: (cut.start() + 1) if cut else len(rest)]
+    else:
+        m = re.search(r"<main\b[\s\S]*?</main>", raw, flags=re.I)
+        if not m:
+            m = re.search(r"<article\b[\s\S]*?</article>", raw, flags=re.I)
+        if not m:
+            m = re.search(r"<body\b[\s\S]*?</body>", raw, flags=re.I)
+        if m:
+            chunk = m.group(0)
+    chunk = re.sub(r"<script[\s\S]*?</script>", " ", chunk, flags=re.I)
+    chunk = re.sub(r"<style[\s\S]*?</style>", " ", chunk, flags=re.I)
+    chunk = re.sub(r"<noscript[\s\S]*?</noscript>", " ", chunk, flags=re.I)
+    chunk = re.sub(r"<nav[\s\S]*?</nav>", " ", chunk, flags=re.I)
+    chunk = re.sub(r"<header[\s\S]*?</header>", " ", chunk, flags=re.I)
+    chunk = re.sub(r"<footer[\s\S]*?</footer>", " ", chunk, flags=re.I)
+    chunk = re.sub(r'<a\b[^>]*href=["\'][^"\']*\.pdf[^"\']*["\'][^>]*>[\s\S]*?</a>', " ", chunk, flags=re.I)
+    chunk = re.sub(
+        r"<a\b[^>]*>\s*(?:日本語版|英語版|中国語版|中文版|繁體中文版|简体中文版|韓国語版|한국어판|English)(?:\s*\([^<)]*\))?\s*</a>",
+        " ",
+        chunk,
+        flags=re.I,
+    )
+    chunk = re.sub(r"<img\b[^>]*>", " ", chunk, flags=re.I)
+    chunk = re.sub(r"<br\s*/?>", "\n", chunk, flags=re.I)
+    chunk = re.sub(r"</(?:p|h[1-6]|li|tr|section|article)>", "\n", chunk, flags=re.I)
+    chunk = re.sub(r"<(?:p|h[1-6]|li|tr|section|article)\b[^>]*>", "\n", chunk, flags=re.I)
+    text = re.sub(r"<[^>]+>", " ", chunk)
+    text = unescape(text)
+    lines = []
+    for line in text.splitlines():
+        line = drop_link_junk(line)
+        if not line or line in {"English", "閉じる", "メニュー", "本文へ", "ページの先頭へ", "Reference"}:
+            continue
+        if re.fullmatch(r"(?:日本語版|英語版|中国語版|中文版|繁體中文版|简体中文版|韓国語版|韓國語版|한국어판)(?:[（(][^）)]*[)）])?", line):
+            continue
+        lines.append(line)
+    body = " ".join(lines)
+    body = drop_link_junk(body)
+    if title and body:
+        if body.startswith(title) or title in body[: len(title) + 40]:
+            return body
+        return f"{title}。{body}"
+    return body or title

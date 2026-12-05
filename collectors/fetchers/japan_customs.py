@@ -6,7 +6,7 @@ import re
 
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
-from collectors.textutil import AS_OF, clip, parse_reiwa, strip_html
+from collectors.textutil import AS_OF, clip, extract_main_text, parse_reiwa, strip_html
 
 SOURCE_ID = "JP-09"
 URL = "https://www.customs.go.jp/toukei/info/index.htm"
@@ -31,11 +31,13 @@ def run() -> tuple[list[dict], dict]:
         notes["blocked"] = bool(res.blocked)
         notes["status"] = "blocked"
         return [], notes
-    text = strip_html(res.text("shift_jis"))
-    published = parse_reiwa(text) or AS_OF.isoformat()
-    m = re.search(r"令和\s*[0-9０-９]+\s*年\s*[0-9０-９]+\s*月分", text)
+    html = res.text("shift_jis")
+    full = strip_html(html)
+    text = extract_main_text(html) or full
+    published = parse_reiwa(text) or parse_reiwa(full) or AS_OF.isoformat()
+    m = re.search(r"令和\s*[0-9０-９]+\s*年\s*[0-9０-９]+\s*月分", text) or re.search(r"令和\s*[0-9０-９]+\s*年\s*[0-9０-９]+\s*月分", full)
     month_label = m.group(0) if m else "貿易統計"
-    quote = clip((m.group(0) if m else "") + " " + text, 500)
+    quote = clip(text, 500)
     candidates = [
         {
             "id": event_id("customs_jp", URL, published),

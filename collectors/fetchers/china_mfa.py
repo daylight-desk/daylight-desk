@@ -42,7 +42,7 @@ def parse_article(url: str, html: str) -> dict | None:
         j = text.find(tok)
         if j >= 0:
             idx = j if idx is None else min(idx, j)
-    quote = clip(text[max(0, (idx or 0) - 20) : (idx or 0) + 360], 500)
+    quote = clip(text, 500, start=max(0, (idx or 0) - 20))
     if not JP_TW.search(quote):
         quote = clip(text, 500)
     target = "日本" if direction == "china_japan" else "台湾"

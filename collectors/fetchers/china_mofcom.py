@@ -26,7 +26,7 @@ def parse_article(url: str, html: str) -> dict | None:
         return None
     direction = "china_taiwan" if any(t in text for t in ("台湾", "台灣")) and "日本" not in text else "china_japan"
     idx = min((i for i in (text.find("日本"), text.find("台湾"), text.find("台灣")) if i >= 0), default=0)
-    quote = clip(text[idx : idx + 400], 500)
+    quote = clip(text, 500, start=idx)
     title = {
         "ja": f"中方表态：商务部（{published}）",
         "en": f"PRC statement: MOFCOM ({published})",
