@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import unittest
 
-from collectors.textutil import clip, drop_link_junk, extract_main_text, strip_press_contact
+from collectors.textutil import clip, drop_link_junk, extract_main_text, strip_nav_chrome, strip_press_contact
 
 
 MAFF_HTML = """<!DOCTYPE html>
@@ -144,6 +144,97 @@ class PressContactTests(unittest.TestCase):
         out = strip_press_contact(raw)
         self.assertIn("14608", out)
         self.assertIn("14531", out)
+
+
+MFA_HTML = """<!DOCTYPE html>
+<html><head><title>2026年12月1日外交部发言人毛宁主持例行记者会_中华人民共和国外交部</title></head>
+<body>
+<div class="nav">Français Español Русский عربي 无障碍 关怀版</div>
+<div class="menu">首页 外交部 主要职责 主要官员 组织机构 驻外机构 外交动态 政策法规 外交服务 政府信息公开 外交新媒体</div>
+<div id="News_Body_Txt_A">
+<p>新华社记者：中方对日本有关动向有何评论？</p>
+<p>毛宁：中方在台湾问题上的立场是一贯的、明确的。</p>
+</div>
+<div class="news-foot" id="appendix-list"><dl><dt>相关附件</dt></dl></div>
+<div id="relnews-list"><dl><dt>相关新闻</dt><dd>其他标题</dd></dl></div>
+</body></html>
+"""
+
+TAO_HTML = """<!DOCTYPE html>
+<html><head><title>中共中央台湾工作办公室、国务院台湾事务办公室</title></head>
+<body>
+<div id="header">搜索</div>
+<div id="main">
+  <div id="content">
+    <div class="place wrapList"><a href="/">首页</a>&gt;<a href="../" class="CurrChnlCls">辑录</a></div>
+    <h1>国务院台办新闻发布会辑录（2026-12-02）</h1>
+    <div id="contentArea">
+      <p>12月2日上午10时，国务院台办在新闻发布厅举行例行新闻发布会。发言人就两岸热点问题回答了记者提问。</p>
+      <p>问：请介绍近期两岸交流的情况。</p>
+    </div>
+  </div>
+</div>
+<div id="foot">版权所有 京ICP备00000000号 网站地图</div>
+</body></html>
+"""
+
+
+class TestNavChrome(unittest.TestCase):
+    def test_mfa_extract_drops_language_menu_and_keeps_body(self):
+        out = extract_main_text(MFA_HTML)
+        self.assertIn("新华社记者", out)
+        self.assertIn("毛宁", out)
+        self.assertIn("中方在台湾问题上的立场是一贯的、明确的", out)
+        self.assertIn("外交部发言人毛宁主持例行记者会", out)
+        for needle in (
+            "Français",
+            "Español",
+            "无障碍",
+            "关怀版",
+            "主要职责",
+            "主要官员",
+            "相关新闻",
+            "相关附件",
+            "中华人民共和国外交部",
+        ):
+            self.assertNotIn(needle, out, needle)
+
+    def test_tao_extract_drops_breadcrumb_site_name_and_keeps_body(self):
+        out = extract_main_text(TAO_HTML)
+        self.assertIn("新闻发布厅举行例行新闻发布会", out)
+        self.assertIn("请介绍近期两岸交流的情况", out)
+        for needle in (
+            "首页 >",
+            "首页>",
+            "辑录",
+            "中共中央台湾工作办公室、国务院台湾事务办公室",
+            "版权所有",
+            "京ICP",
+            "网站地图",
+        ):
+            self.assertNotIn(needle, out, needle)
+
+    def test_drop_link_junk_strips_flattened_mfa_chrome(self):
+        raw = (
+            "2026年12月1日外交部发言人毛宁主持例行记者会_中华人民共和国外交部。"
+            "Français Español Русский عربي 无障碍 关怀版 首页 外交部 主要职责 主要官员 "
+            "组织机构 驻外机构 外交动态 政策法规 外交服务 政府信息公开 外交新媒体。"
+            "新华社记者：中方对日本有关动向有何评论？毛宁：中方在台湾问题上的立场是一贯的、明确的。"
+        )
+        out = drop_link_junk(raw)
+        self.assertIn("新华社记者", out)
+        self.assertIn("中方在台湾问题上的立场是一贯的、明确的", out)
+        for needle in ("Français", "无障碍", "关怀版", "主要职责", "中华人民共和国外交部"):
+            self.assertNotIn(needle, out, needle)
+
+    def test_strip_nav_chrome_drops_breadcrumb_run(self):
+        raw = "中共中央台湾工作办公室、国务院台湾事务办公室。首页 > 辑录 国务院台办新闻发布会辑录。问：两岸交流如何？"
+        out = strip_nav_chrome(raw)
+        self.assertIn("国务院台办新闻发布会辑录", out)
+        self.assertIn("问：两岸交流如何", out)
+        self.assertNotIn("首页 >", out)
+        self.assertNotIn("中共中央台湾工作办公室、国务院台湾事务办公室", out)
+
 
 
 if __name__ == "__main__":

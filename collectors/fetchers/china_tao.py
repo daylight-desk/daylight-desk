@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
-from collectors.textutil import clip, hrefs, in_window, parse_cn_date, strip_html
+from collectors.textutil import clip, extract_main_text, hrefs, in_window, parse_cn_date, strip_html
 
 SOURCE_ID = "CN-03"
 LIST_URL = "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/"
@@ -12,10 +12,11 @@ NEWS_URL = "https://www.gwytb.gov.cn/xwdt/"
 
 
 def parse_article(url: str, html: str) -> dict | None:
-    text = strip_html(html)
-    if "台湾" not in text and "兩岸" not in text and "两岸" not in text:
+    full = strip_html(html)
+    text = extract_main_text(html) or full
+    if "台湾" not in full and "兩岸" not in full and "两岸" not in full:
         return None
-    published = parse_cn_date(text)
+    published = parse_cn_date(full) or parse_cn_date(text)
     if not in_window(published):
         return None
     idx = text.find("台湾")

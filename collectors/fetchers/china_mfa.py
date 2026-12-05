@@ -6,7 +6,7 @@ import re
 
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
-from collectors.textutil import clip, hrefs, in_window, parse_cn_date, strip_html
+from collectors.textutil import clip, extract_main_text, hrefs, in_window, parse_cn_date, strip_html
 
 SOURCE_ID = "CN-01"
 LIST_URLS = (
@@ -30,11 +30,12 @@ def _classify(text: str) -> str | None:
 
 
 def parse_article(url: str, html: str) -> dict | None:
-    text = strip_html(html)
-    direction = _classify(text)
+    full = strip_html(html)
+    text = extract_main_text(html) or full
+    direction = _classify(full)
     if not direction:
         return None
-    published = parse_cn_date(text)
+    published = parse_cn_date(full) or parse_cn_date(text)
     if not in_window(published):
         return None
     idx = None

@@ -152,7 +152,7 @@ Opinion: protest/demarche 6; disinformation attribution 4; other official statem
 
 Source authority (confidence chip): the strongest JP/TW/US primary source sets 90. Echoes add nothing.
 
-The map layer itself carries no island name. Japanese pages use 尖閣諸島; Traditional Chinese pages use 釣魚臺列嶼; English first mention is Diaoyutai / Senkaku Islands, later mentions the islands. The legend lists the other-language names. Quotations keep the source’s original wording.
+The map layer itself carries no island name. Japanese pages use only 尖閣諸島, with no annotation of other names. Traditional Chinese pages use only 釣魚臺列嶼, with no annotation of other names. English first mention is Diaoyutai / Senkaku Islands, later mentions the islands; the English legend lists the Japanese and Chinese names. Quotations keep the source’s original wording.
 
 China → Taiwan military also shows eleven indicators (observation level 1–4): travel information, naval deployment, coast guard activity, GPS interference, ADIZ activity, NOTAM, forward deployment, maritime militia, ro-ro/civilian ship requisition, outlying-island/airspace, subsea cables. Missing evidence is observation level 1, not invented. Freight and semiconductor indicators are **not yet calculated** in v1; they are listed on the method page only.
 

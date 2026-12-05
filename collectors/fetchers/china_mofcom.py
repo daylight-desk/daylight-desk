@@ -6,7 +6,7 @@ import re
 
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
-from collectors.textutil import clip, hrefs, in_window, parse_cn_date, strip_html
+from collectors.textutil import clip, extract_main_text, hrefs, in_window, parse_cn_date, strip_html
 
 SOURCE_ID = "CN-04"
 LIST_URLS = (
@@ -18,13 +18,14 @@ HINT = re.compile(r"日本|台湾|台灣")
 
 
 def parse_article(url: str, html: str) -> dict | None:
-    text = strip_html(html)
-    if not HINT.search(text):
+    full = strip_html(html)
+    text = extract_main_text(html) or full
+    if not HINT.search(full):
         return None
-    published = parse_cn_date(text)
+    published = parse_cn_date(full) or parse_cn_date(text)
     if not in_window(published):
         return None
-    direction = "china_taiwan" if any(t in text for t in ("台湾", "台灣")) and "日本" not in text else "china_japan"
+    direction = "china_taiwan" if any(t in full for t in ("台湾", "台灣")) and "日本" not in full else "china_japan"
     idx = min((i for i in (text.find("日本"), text.find("台湾"), text.find("台灣")) if i >= 0), default=0)
     quote = clip(text, 500, start=idx)
     title = {

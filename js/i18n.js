@@ -104,8 +104,8 @@ const COPY = {
     geoLayer: "地図レイヤ",
     geoLegendLabel: "凡例",
     islandsTriple: "尖閣諸島",
-    islandsAlso: "他言語での呼称：釣魚臺列嶼／Diaoyutai / Senkaku Islands",
-    geoLegendNote: "他言語の呼称は対照用であり、優先順位を意味しない。",
+    islandsAlso: "",
+    geoLegendNote: "",
     correctionsHeading: "訂正記録",
     correctionsEntry: "2026-12-05（Europe/Zurich）：地名の表記を改めた。",
     translationMark: "これは翻訳です",
@@ -125,7 +125,7 @@ const COPY = {
     methodJcgDaily: "中→日軍事の指数は、海保月次の合計表ではなく、接続水域・領海の日次系列を使います（接続水域の日は1、領海の日は+6）。月次表の事象は一覧に残しますが採点しません。",
     methodRecord: "日→中および台→中は第1版の対象外です。「誰が誰に・分野別の動き」に行もセルも出さず、措置・態勢の記録も表示しません。「データなし」のプレースホルダも置きません。",
     methodG7: "G7外相共同声明などの多国間文書は日→中の記録に属するため、第1版では掲載しません。",
-    methodIslands: "地図レイヤ自体には島名を書きません。日本語の本文・凡例では「尖閣諸島」とします。凡例に他言語の呼称を一行添えます。初出のあと本文では「当該諸島」とします。引用は情報源の原文のままです。",
+    methodIslands: "地図レイヤ自体には島名を書きません。日本語の本文・凡例では「尖閣諸島」とします。他言語の呼称は付けません。初出のあと本文では「当該諸島」とします。引用は情報源の原文のままです。",
     methodMaster: "日本語が本文の原文です。英語と繁體中文は翻訳で、各事象の title_origin / summary_origin に記録します。引用は翻訳しません。",
     methodObs: "セル全体の表示は観察レベル1–4です（30日指数 0→1、1–14→2、15–39→3、40以上→4）。避難・警報・警戒といった表現は使いません。",
     noticesLead: "変化の通知は本サイトと RSS のみです。SNS には投稿しません。",
@@ -254,8 +254,8 @@ const COPY = {
     geoLayer: "地圖圖層",
     geoLegendLabel: "圖例",
     islandsTriple: "釣魚臺列嶼",
-    islandsAlso: "其他語言稱呼：尖閣諸島／Diaoyutai / Senkaku Islands",
-    geoLegendNote: "其他語言稱呼僅供對照，不表示優先順序。",
+    islandsAlso: "",
+    geoLegendNote: "",
     correctionsHeading: "更正紀錄",
     correctionsEntry: "2026-12-05（Europe/Zurich）：已修訂地名用語。",
     translationMark: "這是譯文",
@@ -275,7 +275,7 @@ const COPY = {
     methodJcgDaily: "中→日軍事指數使用海保連接水域／領海日次序列，而非月合計表（連接水域日=1，領海日=+6）。月表事件仍列出但不計分。",
     methodRecord: "日→中與臺→中不在第1版。「誰對誰・分領域動態」不列出該列或儲存格，也不顯示措施與態勢紀錄，不放「無資料」占位。",
     methodG7: "七大工業國外長聯合聲明等多邊文件屬日→中紀錄，第1版不刊登。",
-    methodIslands: "地圖圖層本身不標島名。繁體中文的正文與圖例使用「釣魚臺列嶼」。圖例另列其他語言稱呼一行。首次之後正文用「該島群」。引文保留來源原文。",
+    methodIslands: "地圖圖層本身不標島名。繁體中文的正文與圖例使用「釣魚臺列嶼」。不另列其他語言稱呼。首次之後正文用「該島群」。引文保留來源原文。",
     methodMaster: "日文為正文原文。英文與繁體中文為譯文，記在各事件的 title_origin / summary_origin。引文不翻譯。",
     methodObs: "儲存格整體顯示觀察等級1–4（30日指數 0→1、1–14→2、15–39→3、40以上→4）。不使用疏散、警報、警戒等用語。",
     noticesLead: "變動通知只在本站與 RSS。不在社群媒體發文。",
@@ -418,7 +418,7 @@ const COPY = {
     methodEcon: "Economic intensity: export-control, ban or sanctions = 12; tariff or investigation = 8; official advisory record = 5.",
     methodOpinion: "Opinion and information intensity: protest or demarche = 6; disinformation attribution = 4; other official statement = 3.",
     methodAuthority: "Source authority: the strongest Japan / Taiwan / US primary government source sets the confidence score (90). Extra copies add nothing. A Chinese government URL is labelled as China's own stated position (PRC statement). Those rows cite the official URL and are not treated as verified facts.",
-    methodGate: "Publication gate: every number in assets must appear in a verbatim quote from the cited official source. Japan/Taiwan/US rows need a primary government URL. PRC statement rows need an official PRC government URL.",
+    methodGate: "Publication gate: every number in the record must appear in a verbatim quote from the cited official source. Japan/Taiwan/US rows need a primary government URL. PRC statement rows need an official PRC government URL.",
     methodIndicators: "Starting taxonomy for China → Taiwan military (each observation level 1–3, 4 if a territorial-sea or carrier tag is present): travel information, naval deployment, coast guard activity, GPS interference, ADIZ activity, NOTAM, forward deployment, maritime militia, ro-ro / civilian ship requisition, outlying-island / airspace, subsea cables. An indicator without a verified official record in the last 30 days is shown as observation level 1 (no evidence), not as a guessed value.",
     methodEmpty: "If a v1 cell has no verifiable event, it is empty. The prototype does not invent rows for directions outside v1.",
     methodChinaRecord: "For China→Japan economic and opinion, a verified Chinese government publication of the measure or statement is stored as China's own stated position and, in this prototype, counts toward the cell index. Japan/Taiwan/US cards stay empty unless a matching primary exists. Military facts still require a Japan/Taiwan/US primary to be scored.",
@@ -475,7 +475,12 @@ function detectLang() {
 let LANG = detectLang();
 
 function t(key) {
-  return (COPY[LANG] && COPY[LANG][key]) || COPY[COPY_MASTER][key] || COPY.en[key] || key;
+  for (const pack of [COPY[LANG], COPY[COPY_MASTER], COPY.en]) {
+    if (pack && Object.prototype.hasOwnProperty.call(pack, key) && pack[key] != null) {
+      return pack[key];
+    }
+  }
+  return key;
 }
 
 function locText(obj) {
@@ -497,7 +502,10 @@ function setLang(lang) {
   localStorage.setItem(STORAGE_KEY, LANG);
   document.documentElement.lang = LANG === "zh-Hant" ? "zh-Hant" : LANG;
   document.querySelectorAll("[data-i18n]").forEach((el) => {
-    el.textContent = t(el.getAttribute("data-i18n"));
+    const val = t(el.getAttribute("data-i18n"));
+    el.textContent = val;
+    if (val) el.removeAttribute("hidden");
+    else el.setAttribute("hidden", "");
   });
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
     el.setAttribute("placeholder", t(el.getAttribute("data-i18n-placeholder")));

@@ -175,11 +175,79 @@ _PHONE_PREFIX = re.compile(
     re.I,
 )
 _SITE_SUFFIX = re.compile(
-    r"[：:]\s*(?:農林水産省|財務省|防衛省|厚生労働省|経済産業省|外務省|内閣府|海上保安庁)\s*$"
+    r"(?:[：:_]\s*|\s+)(?:"
+    r"農林水産省|財務省|防衛省|厚生労働省|経済産業省|外務省|内閣府|海上保安庁|"
+    r"中华人民共和国外交部|中華人民共和國外交部|"
+    r"中华人民共和国商务部|中華人民共和國商務部|"
+    r"中共中央台湾工作办公室、国务院台湾事务办公室|"
+    r"国务院台湾事务办公室|國務院台灣事務辦公室|"
+    r"中华人民共和国中央人民政府"
+    r")\s*$"
 )
-_MAIN_ID = re.compile(
-    r'id=["\'](?:main_content|main-content|contentsArea|contents-area|main|content|contents)["\']',
-    re.I,
+_SITE_ONLY = re.compile(
+    r"^(?:農林水産省|財務省|防衛省|厚生労働省|経済産業省|外務省|内閣府|海上保安庁|"
+    r"中华人民共和国外交部|中華人民共和國外交部|"
+    r"中华人民共和国商务部|中華人民共和國商務部|"
+    r"中共中央台湾工作办公室、国务院台湾事务办公室|"
+    r"国务院台湾事务办公室|國務院台灣事務辦公室|"
+    r"中华人民共和国中央人民政府)\s*$"
+)
+_LEADING_SITE = re.compile(
+    r"^(?:中共中央台湾工作办公室、国务院台湾事务办公室|国务院台湾事务办公室|"
+    r"國務院台灣事務辦公室|中华人民共和国外交部|中華人民共和國外交部|"
+    r"中华人民共和国商务部|中華人民共和國商務部)[。．]?\s*"
+)
+_MAIN_IDS = (
+    "News_Body_Txt_A",
+    "news-main",
+    "contentArea",
+    "contentsArea",
+    "main_content",
+    "main-content",
+    "article-content",
+    "article_content",
+    "contents-area",
+    "UCAP-CONTENT",
+    "content",
+    "contents",
+    "main",
+)
+_CUT_IDS = (
+    "appendix-list",
+    "relnews-list",
+    "footer",
+    "foot",
+    "footerarea",
+    "global-footer",
+    "pageNumber",
+)
+_LANG_SWITCH = re.compile(
+    r"(?:(?:Français|Español|Русский|Deutsch|English|日本語|한국어|Português|Italiano|"
+    r"العربية|عربي|فارسی|中文|简体|繁體|繁体|无障碍|無障礙|关怀版|關懷版|手机版|手機版)\s*){2,}"
+)
+_BREADCRUMB = re.compile(
+    r"(?:当前位置|當前位置|您现在的位置|您現在的位置|所在位置)\s*[:：]?\s*"
+    r"(?:首页|首頁|Home)(?:\s*[>＞»/]\s*\S+){0,8}"
+)
+_BREADCRUMB_SHORT = re.compile(
+    r"(?:^|[。．])\s*(?:首页|首頁)\s*[>＞»]\s*\S+(?:\s*[>＞»]\s*\S+){0,6}"
+)
+_PRINT_SHARE = re.compile(
+    r"【\s*中\s*大\s*小\s*】|分享到(?:微博|微信|QQ|Facebook|Twitter)?|关闭窗口|關閉視窗"
+)
+# A long MFA-style menu run; kept as a backstop when the body container is missed.
+_MENU_RUN = re.compile(
+    r"(?:首页|首頁)\s+外交部\s+主要职责\s+主要官员[\s\S]{0,1200}?(?:外交新媒体|政府信息公开)(?:\s*(?:外交新媒体|政府信息公开))*"
+)
+_SITE_SUFFIX_INLINE = re.compile(
+    r"(?:[：:_]\s*)(?:"
+    r"農林水産省|財務省|防衛省|厚生労働省|経済産業省|外務省|内閣府|海上保安庁|"
+    r"中华人民共和国外交部|中華人民共和國外交部|"
+    r"中华人民共和国商务部|中華人民共和國商務部|"
+    r"中共中央台湾工作办公室、国务院台湾事务办公室|"
+    r"国务院台湾事务办公室|國務院台灣事務辦公室|"
+    r"中华人民共和国中央人民政府"
+    r")(?=[。．\s]|$)"
 )
 
 
@@ -224,6 +292,7 @@ def drop_link_junk(text: str) -> str:
     text = re.sub(r"(?:^|[\s　])(?:日本語版|英語版|中国語版)(?=[\s　]|$)", " ", text)
     for phrase in _NAV_PHRASES:
         text = text.replace(phrase, " ")
+    text = strip_nav_chrome(text)
     text = strip_press_contact(text)
     text = re.sub(r"https?://\S*$", "", text).rstrip(" /")
     return re.sub(r"\s+", " ", text).strip()
@@ -353,6 +422,50 @@ def clip(text: str, n: int = 420, *, start: int = 0) -> str:
     return out
 
 
+def _slice_main(raw: str) -> str | None:
+    """Prefer a specific article-body container, and cut before related-news / footer blocks."""
+    for name in _MAIN_IDS:
+        m = re.search(rf'<[^>]+id=["\']{re.escape(name)}["\']', raw, flags=re.I)
+        if not m:
+            continue
+        start = raw.rfind("<", 0, m.start())
+        if start < 0:
+            start = m.start()
+        rest = raw[start:]
+        cut_at = None
+        for cname in _CUT_IDS:
+            cm = re.search(
+                rf'<[^>]+id=["\']{re.escape(cname)}["\']',
+                rest[len(m.group(0)) :],
+                flags=re.I,
+            )
+            if not cm:
+                continue
+            pos = len(m.group(0)) + cm.start()
+            if cut_at is None or pos < cut_at:
+                cut_at = pos
+        return rest[:cut_at] if cut_at is not None else rest
+    return None
+
+
+def strip_nav_chrome(text: str) -> str:
+    """Remove menus, language links, breadcrumbs, print/share bars and trailing footers."""
+    text = (text or "").replace(_BOM, "")
+    if not text:
+        return ""
+    text = _LANG_SWITCH.sub(" ", text)
+    text = _MENU_RUN.sub(" ", text)
+    text = _BREADCRUMB.sub(" ", text)
+    text = _BREADCRUMB_SHORT.sub(" ", text)
+    text = _PRINT_SHARE.sub(" ", text)
+    text = _SITE_SUFFIX.sub("", text)
+    text = _SITE_SUFFIX_INLINE.sub("", text)
+    text = _SITE_ONLY.sub("", text)
+    text = _LEADING_SITE.sub("", text)
+    text = re.sub(r"(?:版权所有|版權所有|京ICP|网站地图|網站地圖).*$", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def extract_main_text(html: str) -> str:
     """Title, headings and body sentences from an HTML page; no download-link lists."""
     raw = (html or "").lstrip("\ufeff")
@@ -362,15 +475,12 @@ def extract_main_text(html: str) -> str:
     m = re.search(r"<title[^>]*>(.*?)</title>", raw, flags=re.I | re.S)
     if m:
         title = _SITE_SUFFIX.sub("", drop_link_junk(re.sub(r"<[^>]+>", " ", m.group(1)))).strip()
+        if _SITE_ONLY.match(title):
+            title = ""
     chunk = raw
-    main = _MAIN_ID.search(raw)
-    if main:
-        start = raw.rfind("<", 0, main.start())
-        if start < 0:
-            start = main.start()
-        rest = raw[start:]
-        cut = re.search(r'<[^>]+id=["\'](?:footer|foot|footerarea|global-footer)["\']', rest[1:], flags=re.I)
-        chunk = rest[: (cut.start() + 1) if cut else len(rest)]
+    sliced = _slice_main(raw)
+    if sliced:
+        chunk = sliced
     else:
         m = re.search(r"<main\b[\s\S]*?</main>", raw, flags=re.I)
         if not m:
