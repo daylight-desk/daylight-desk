@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:47:46+01:00",
+  "updated_at": "2026-12-05T18:51:55+01:00",
   "timezone": "Europe/Zurich",
-  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "user_agent": "DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me)",
   "policy": {
     "min_interval_sec": 3,
     "max_per_host": 15,
@@ -30,7 +30,7 @@
           "error": "robots.txt disallows this path",
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-05T16:43:51+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:02+00:00",
           "skipped": "robots"
         }
       ],
@@ -48,7 +48,7 @@
       "country": "japan",
       "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/senkaku.html",
       "status": "opened",
-      "events_queued": 1,
+      "events_queued": 0,
       "parsed": 2,
       "http": [
         {
@@ -57,7 +57,7 @@
           "error": null,
           "bytes": 21211,
           "sha256": "0eaff74b52c94fa4f52437ba6db532c29427236297f5b256eae90b5d3ab8ab86",
-          "fetched_at_utc": "2026-12-05T16:43:58+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:42+00:00",
           "skipped": null
         },
         {
@@ -66,7 +66,7 @@
           "error": null,
           "bytes": 60485,
           "sha256": "beb7a4fa73c2ed6e081e2c78ec80fb57085fcf24ead3912f6b5b945145bd5bd9",
-          "fetched_at_utc": "2026-12-05T16:44:02+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:46+00:00",
           "skipped": null
         },
         {
@@ -75,7 +75,7 @@
           "error": null,
           "bytes": 62080,
           "sha256": "a88aed40eb29ac244e88454e858c81a61d605e4b86a67e249a67cb28eabc02ff",
-          "fetched_at_utc": "2026-12-05T16:44:05+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:48+00:00",
           "skipped": null
         },
         {
@@ -84,7 +84,7 @@
           "error": null,
           "bytes": 61900,
           "sha256": "cff55c1380d7699f263760e919c2f9c0e173cb82d33e72f27895aef2bfbcbe93",
-          "fetched_at_utc": "2026-12-05T16:44:07+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:52+00:00",
           "skipped": null
         }
       ],
@@ -102,25 +102,16 @@
       "country": "japan",
       "url": "https://www.mod.go.jp/js/press/index.html",
       "status": "opened",
-      "events_queued": 3,
+      "events_queued": 0,
       "parsed": 5,
       "http": [
         {
           "url": "https://www.mod.go.jp/js/press/index.html",
-          "status": 403,
-          "error": "HTTP 403",
-          "bytes": 5290,
-          "sha256": "8fa704ed548f82f5ba499f1cbe165287e9beaa7479ac7f74de97f3c07d6f6be1",
-          "fetched_at_utc": "2026-12-05T16:47:05+00:00",
-          "skipped": null
-        },
-        {
-          "url": "https://web.archive.org/web/20261205072226id_/https://www.mod.go.jp/js/press/index.html",
           "status": 200,
           "error": null,
           "bytes": 1820069,
-          "sha256": "e4af4b162b5054bf5903039a85e3ae480a320d14cb94ab8cc5ed16ba2cde85eb",
-          "fetched_at_utc": "2026-12-05T16:47:08+00:00",
+          "sha256": "1c82b105c3a9ddd5438d19a081f0a6455667f28eb78695424b7ba02d6000d885",
+          "fetched_at_utc": "2026-12-05T17:49:03+00:00",
           "skipped": null
         },
         {
@@ -129,7 +120,7 @@
           "error": null,
           "bytes": 86287,
           "sha256": "8db2e435d56ea45cb90eac5bd593f0a775b21070f20e93db38b73c8e216cd6f0",
-          "fetched_at_utc": "2026-12-05T16:47:13+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:06+00:00",
           "skipped": null
         },
         {
@@ -138,7 +129,7 @@
           "error": null,
           "bytes": 328442,
           "sha256": "50115d0893406482ca4569d5806bd3ae7dbe1ca3c7468867471e4b5296699e29",
-          "fetched_at_utc": "2026-12-05T16:47:13+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:09+00:00",
           "skipped": null
         },
         {
@@ -147,7 +138,7 @@
           "error": null,
           "bytes": 331421,
           "sha256": "9f1f2241eec924dde52adbba27e3f3b677c864d30890c3eb34380b2ac665733c",
-          "fetched_at_utc": "2026-12-05T16:47:16+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:12+00:00",
           "skipped": null
         },
         {
@@ -156,7 +147,7 @@
           "error": null,
           "bytes": 1122344,
           "sha256": "689b41ba3b5cccccb5f64bd825287e690043131009f60658300629d6a749408b",
-          "fetched_at_utc": "2026-12-05T16:47:19+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:15+00:00",
           "skipped": null
         },
         {
@@ -165,7 +156,7 @@
           "error": null,
           "bytes": 256668,
           "sha256": "d754f97cbf3fc4938bf784a3ec0c2d76655bd7493c880a038addd910b9fddff4",
-          "fetched_at_utc": "2026-12-05T16:47:22+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:18+00:00",
           "skipped": null
         },
         {
@@ -174,7 +165,7 @@
           "error": null,
           "bytes": 406152,
           "sha256": "711a2b51e69b51b98e5fa1fda1fd53d76b74afcf9ae13a259b4031fd16af5664",
-          "fetched_at_utc": "2026-12-05T16:47:25+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:21+00:00",
           "skipped": null
         },
         {
@@ -183,7 +174,7 @@
           "error": null,
           "bytes": 328425,
           "sha256": "dc1d97e16265987ec1f87b6aca9f4afb678762404f48a46ec42b3b183e1ccd9b",
-          "fetched_at_utc": "2026-12-05T16:47:28+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:24+00:00",
           "skipped": null
         },
         {
@@ -192,7 +183,7 @@
           "error": null,
           "bytes": 1467391,
           "sha256": "b86656f9217b3432d54bd1a8b3b2ba545b34103428ad30aa0fadbf0468d16d08",
-          "fetched_at_utc": "2026-12-05T16:47:31+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:27+00:00",
           "skipped": null
         },
         {
@@ -201,7 +192,7 @@
           "error": null,
           "bytes": 274646,
           "sha256": "528933cff5aba8d4694a492ae3abfae8603cd4d37585519f83b048e01d87ae1c",
-          "fetched_at_utc": "2026-12-05T16:47:34+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:30+00:00",
           "skipped": null
         },
         {
@@ -210,7 +201,7 @@
           "error": null,
           "bytes": 113618,
           "sha256": "04777666424980a8aa5856fd58b29f95af7e12647a415259d70e1b99d6176852",
-          "fetched_at_utc": "2026-12-05T16:47:37+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:33+00:00",
           "skipped": null
         },
         {
@@ -219,7 +210,7 @@
           "error": null,
           "bytes": 348056,
           "sha256": "085e3d41856e778784ea6f01a3279ccf7ec20670034814ae89583b1218d58faa",
-          "fetched_at_utc": "2026-12-05T16:47:40+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:36+00:00",
           "skipped": null
         },
         {
@@ -228,11 +219,11 @@
           "error": null,
           "bytes": 233557,
           "sha256": "8b192c8b6f5a4e1795ccdbc96b015b11167d402f805226d15d47bf0791833305",
-          "fetched_at_utc": "2026-12-05T16:47:43+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:39+00:00",
           "skipped": null
         }
       ],
-      "notes": "live listing blocked; PDF names from a third-party archive of the official list; PDFs fetched from the official host",
+      "notes": null,
       "blocked": false
     },
     {
@@ -246,7 +237,7 @@
       "country": "taiwan",
       "url": "https://www.cga.gov.tw/GipOpen/wSite/rss?ctNode=650&mp=999",
       "status": "opened",
-      "events_queued": 12,
+      "events_queued": 0,
       "parsed": 12,
       "http": [
         {
@@ -255,7 +246,7 @@
           "error": null,
           "bytes": 2436822,
           "sha256": "5d869990fccff660ba9204d964707ecaa065dd1e0aee049d1a36671fe0530633",
-          "fetched_at_utc": "2026-12-05T16:44:11+00:00",
+          "fetched_at_utc": "2026-12-05T17:49:55+00:00",
           "skipped": null
         },
         {
@@ -263,8 +254,8 @@
           "status": 200,
           "error": null,
           "bytes": 64372,
-          "sha256": "8fc2e330e96d9e5bf41a88b2beafa77116467070842f2e7d14bc0f2d371c857f",
-          "fetched_at_utc": "2026-12-05T16:44:19+00:00",
+          "sha256": "cc4c489a978e8b5194aa873e5e83408ee82fc9fb49728b54c63ecd27f5d84152",
+          "fetched_at_utc": "2026-12-05T17:50:09+00:00",
           "skipped": null
         }
       ],
@@ -282,7 +273,7 @@
       "country": "japan",
       "url": "https://www.maff.go.jp/j/export/e_info/hukushima_kakukokukensa.html",
       "status": "opened",
-      "events_queued": 2,
+      "events_queued": 0,
       "parsed": 2,
       "http": [
         {
@@ -291,7 +282,7 @@
           "error": null,
           "bytes": 42429,
           "sha256": "4b94cea63206acdb7562b2f1de1102788eb4db2d0ca282e41324b7b523b9d586",
-          "fetched_at_utc": "2026-12-05T16:44:21+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:12+00:00",
           "skipped": null
         },
         {
@@ -300,7 +291,7 @@
           "error": null,
           "bytes": 57358,
           "sha256": "e30330dcbb2a1c7fbee1fb0b307b03b680c35a99e9e5bc3cef6e10f8cfea828d",
-          "fetched_at_utc": "2026-12-05T16:44:24+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:16+00:00",
           "skipped": null
         }
       ],
@@ -318,7 +309,7 @@
       "country": "taiwan",
       "url": "https://www.mofa.gov.tw/OpenData.aspx?SN=EF2694551B4BF122",
       "status": "opened",
-      "events_queued": 5,
+      "events_queued": 0,
       "parsed": 5,
       "http": [
         {
@@ -327,7 +318,7 @@
           "error": null,
           "bytes": 1820144,
           "sha256": "b1c547cd5a08e8bd03f5a7d04f500a13fcba493ea8b973a74998736e531eff81",
-          "fetched_at_utc": "2026-12-05T16:44:27+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:19+00:00",
           "skipped": null
         }
       ],
@@ -345,7 +336,7 @@
       "country": "japan",
       "url": "https://www.customs.go.jp/toukei/info/index.htm",
       "status": "opened",
-      "events_queued": 1,
+      "events_queued": 0,
       "parsed": 1,
       "http": [
         {
@@ -354,7 +345,7 @@
           "error": null,
           "bytes": 15819,
           "sha256": "1708185f8305663a7eaffdde277a759047889c25e7c27ee2aee9fba54cf91ec8",
-          "fetched_at_utc": "2026-12-05T16:44:31+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:27+00:00",
           "skipped": null
         },
         {
@@ -363,7 +354,7 @@
           "error": null,
           "bytes": 34897,
           "sha256": "188f59937530a69e2a79b1c2709a80361d4464c9a293337025b82153d2e99dad",
-          "fetched_at_utc": "2026-12-05T16:44:35+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:32+00:00",
           "skipped": null
         }
       ],
@@ -381,7 +372,7 @@
       "country": "taiwan",
       "url": "https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv",
       "status": "opened",
-      "events_queued": 1,
+      "events_queued": 0,
       "parsed": 1,
       "http": [
         {
@@ -390,7 +381,7 @@
           "error": null,
           "bytes": 342098,
           "sha256": "90a468b0befb1b7e9857ee8532eb1315f0fa60af83b3d165465f47f426336843",
-          "fetched_at_utc": "2026-12-05T16:46:26+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:35+00:00",
           "skipped": null
         }
       ],
@@ -408,7 +399,7 @@
       "country": "china",
       "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/",
       "status": "opened",
-      "events_queued": 6,
+      "events_queued": 0,
       "parsed": 6,
       "http": [
         {
@@ -417,7 +408,7 @@
           "error": null,
           "bytes": 63499,
           "sha256": "c271da9a7e565529c03fadcbb7f85f0f7edcde8d3c57a91a9c4db2585a62c92f",
-          "fetched_at_utc": "2026-12-05T16:46:31+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:42+00:00",
           "skipped": null
         },
         {
@@ -426,7 +417,7 @@
           "error": null,
           "bytes": 68733,
           "sha256": "7c4cd56ec6d6341fe176448649305ee3f429e0c75f0041c9889a1e2da56faf11",
-          "fetched_at_utc": "2026-12-05T16:46:34+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:45+00:00",
           "skipped": null
         },
         {
@@ -435,7 +426,7 @@
           "error": null,
           "bytes": 66765,
           "sha256": "b4d7ece77815911957271e379be85e887249b7656b86a9bcda0f30a97de5a2a7",
-          "fetched_at_utc": "2026-12-05T16:46:37+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:48+00:00",
           "skipped": null
         },
         {
@@ -444,7 +435,7 @@
           "error": null,
           "bytes": 66816,
           "sha256": "250f2d625fe6fed6e66c7ffc74d4a556ce61c35a96a774f4afd6c8873a9dc92c",
-          "fetched_at_utc": "2026-12-05T16:46:41+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:52+00:00",
           "skipped": null
         },
         {
@@ -453,7 +444,7 @@
           "error": null,
           "bytes": 64916,
           "sha256": "0057622535ef80881879e9ef1cd7a932ac2f7c0e1ac560360b4364c765598305",
-          "fetched_at_utc": "2026-12-05T16:46:43+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:54+00:00",
           "skipped": null
         },
         {
@@ -462,7 +453,7 @@
           "error": null,
           "bytes": 66561,
           "sha256": "1841e0bea795cca93f72f544f00ffacbbf8a9a59fe2062b19414a122b4015f86",
-          "fetched_at_utc": "2026-12-05T16:46:46+00:00",
+          "fetched_at_utc": "2026-12-05T17:50:57+00:00",
           "skipped": null
         },
         {
@@ -471,7 +462,7 @@
           "error": null,
           "bytes": 65677,
           "sha256": "d82f953a358564ddab9f39f91de0a23af3366564be084a7290f944d3099e165e",
-          "fetched_at_utc": "2026-12-05T16:46:49+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:00+00:00",
           "skipped": null
         },
         {
@@ -480,7 +471,7 @@
           "error": null,
           "bytes": 66691,
           "sha256": "fc34983d1b64327fdd11f1fadb124d4dc559449b5196598b82124f08708b2fac",
-          "fetched_at_utc": "2026-12-05T16:46:52+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:03+00:00",
           "skipped": null
         },
         {
@@ -489,7 +480,7 @@
           "error": null,
           "bytes": 65444,
           "sha256": "0fa3040387656aae93e51c34aef8ffa4ca77290ac14f540e6bdc831c2b93c625",
-          "fetched_at_utc": "2026-12-05T16:46:55+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:07+00:00",
           "skipped": null
         },
         {
@@ -498,7 +489,7 @@
           "error": null,
           "bytes": 71453,
           "sha256": "05d3f5a2c24745e66c078446f49f62c9b0d9fce5d9849a4bc7ce101d791078a6",
-          "fetched_at_utc": "2026-12-05T16:46:58+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:09+00:00",
           "skipped": null
         },
         {
@@ -507,7 +498,7 @@
           "error": null,
           "bytes": 68505,
           "sha256": "85932c6372308497d3663668630d19b53cfd173c58d252531239d46f4850fa87",
-          "fetched_at_utc": "2026-12-05T16:47:02+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:13+00:00",
           "skipped": null
         }
       ],
@@ -525,7 +516,7 @@
       "country": "china",
       "url": "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/",
       "status": "opened",
-      "events_queued": 8,
+      "events_queued": 0,
       "parsed": 8,
       "http": [
         {
@@ -534,7 +525,7 @@
           "error": null,
           "bytes": 16503,
           "sha256": "d82d6a03173c4b7644cb5c19cb1d006333b8691fd7aea2f5fca5e4ee2cfaf961",
-          "fetched_at_utc": "2026-12-05T16:45:16+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:16+00:00",
           "skipped": null
         },
         {
@@ -543,7 +534,7 @@
           "error": null,
           "bytes": 29923,
           "sha256": "93162f3fc7777756f826ee93f5165ce5f7099a88f5a862c0727899623a75b159",
-          "fetched_at_utc": "2026-12-05T16:45:20+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:20+00:00",
           "skipped": null
         },
         {
@@ -552,7 +543,7 @@
           "error": null,
           "bytes": 23988,
           "sha256": "74e686680054412dcfb855128dc0a1e2460af9a11988ebb8129e2fe7259d1fd8",
-          "fetched_at_utc": "2026-12-05T16:45:23+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:23+00:00",
           "skipped": null
         },
         {
@@ -561,7 +552,7 @@
           "error": null,
           "bytes": 20379,
           "sha256": "af7a6e8dc81095f06a5b5e283cca1e69880bea0e3545fed379521ee014391f1e",
-          "fetched_at_utc": "2026-12-05T16:45:26+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:26+00:00",
           "skipped": null
         },
         {
@@ -570,7 +561,7 @@
           "error": null,
           "bytes": 23156,
           "sha256": "1174a90ce2319e0731059248edd1264485ac756e3b2c0fe4cf7aa4f6714e0b06",
-          "fetched_at_utc": "2026-12-05T16:45:29+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:29+00:00",
           "skipped": null
         },
         {
@@ -579,7 +570,7 @@
           "error": null,
           "bytes": 26213,
           "sha256": "444afb57c8b3039cc184d996aad841a8e37e37046ea03274d7e3ecf5fadd2763",
-          "fetched_at_utc": "2026-12-05T16:45:32+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:32+00:00",
           "skipped": null
         },
         {
@@ -588,7 +579,7 @@
           "error": null,
           "bytes": 20117,
           "sha256": "6dca8e9b3eabab32a52c1f3828205cbf6d15edd9a64018bbb35615ee55b5c7a1",
-          "fetched_at_utc": "2026-12-05T16:45:35+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:34+00:00",
           "skipped": null
         },
         {
@@ -597,7 +588,7 @@
           "error": null,
           "bytes": 24400,
           "sha256": "138cf1dbfdd8b44fee56305152b6abecd7b5011689805cfa661ff2d5cc6bf75e",
-          "fetched_at_utc": "2026-12-05T16:45:38+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:38+00:00",
           "skipped": null
         },
         {
@@ -606,7 +597,7 @@
           "error": null,
           "bytes": 26964,
           "sha256": "307d390a80e3328e6a161e588df292c70dcb4f2327436b1e09f2df5925d0d3eb",
-          "fetched_at_utc": "2026-12-05T16:45:41+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:41+00:00",
           "skipped": null
         },
         {
@@ -615,7 +606,7 @@
           "error": null,
           "bytes": 24765,
           "sha256": "7b1a98384d3040a040f403d3d707bb2a24fa33c5dcaee2c4cfa7ef44b2048832",
-          "fetched_at_utc": "2026-12-05T16:45:44+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:44+00:00",
           "skipped": null
         },
         {
@@ -624,7 +615,7 @@
           "error": null,
           "bytes": 25365,
           "sha256": "cf86cdb015550b276db3e23eca21197755516597581d3a59b8a7070ab24a930e",
-          "fetched_at_utc": "2026-12-05T16:45:47+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:47+00:00",
           "skipped": null
         }
       ],
@@ -641,7 +632,7 @@
       },
       "country": "china",
       "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/index.html",
-      "status": "blocked",
+      "status": "partial",
       "events_queued": 0,
       "parsed": 0,
       "http": [
@@ -651,7 +642,7 @@
           "error": "robots.txt disallows this path",
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-05T16:45:50+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:50+00:00",
           "skipped": "robots"
         },
         {
@@ -660,16 +651,16 @@
           "error": "robots.txt disallows this path",
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-05T16:45:50+00:00",
+          "fetched_at_utc": "2026-12-05T17:51:50+00:00",
           "skipped": "robots"
         },
         {
           "url": "https://english.mofcom.gov.cn/",
-          "status": null,
-          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>",
-          "bytes": 0,
-          "sha256": "",
-          "fetched_at_utc": "2026-12-05T16:45:50+00:00",
+          "status": 200,
+          "error": null,
+          "bytes": 16821,
+          "sha256": "f088fbd286d641356f82d35cb4363b8430283dd8401d3c94c6fbd80fce11b66d",
+          "fetched_at_utc": "2026-12-05T17:51:50+00:00",
           "skipped": null
         }
       ],

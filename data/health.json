@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Zurich",
-  "collector_success_at": "2026-12-05T18:30:58+01:00",
+  "collector_success_at": "2026-12-05T18:51:55+01:00",
   "as_of": "2026-12-05",
   "as_of_timezone": "Europe/Zurich",
   "published_events": 147,
@@ -17,19 +17,19 @@
       "blocked": true
     },
     {
-      "source": "japan_jcg",
-      "source_id": "JP-05",
-      "status": "opened",
-      "parsed": 2,
-      "queued": 1,
-      "blocked": false
-    },
-    {
       "source": "japan_jso",
       "source_id": "JP-03",
       "status": "opened",
       "parsed": 5,
-      "queued": 3,
+      "queued": 0,
+      "blocked": false
+    },
+    {
+      "source": "japan_jcg",
+      "source_id": "JP-05",
+      "status": "opened",
+      "parsed": 2,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -37,7 +37,7 @@
       "source_id": "TW-04",
       "status": "opened",
       "parsed": 12,
-      "queued": 12,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -45,7 +45,7 @@
       "source_id": "JP-08",
       "status": "opened",
       "parsed": 2,
-      "queued": 2,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -53,7 +53,7 @@
       "source_id": "TW-05",
       "status": "opened",
       "parsed": 5,
-      "queued": 5,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -61,7 +61,7 @@
       "source_id": "JP-09",
       "status": "opened",
       "parsed": 1,
-      "queued": 1,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -69,7 +69,7 @@
       "source_id": "TW-08-alt",
       "status": "opened",
       "parsed": 1,
-      "queued": 1,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -77,7 +77,7 @@
       "source_id": "CN-01",
       "status": "opened",
       "parsed": 6,
-      "queued": 6,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -85,13 +85,13 @@
       "source_id": "CN-03",
       "status": "opened",
       "parsed": 8,
-      "queued": 8,
+      "queued": 0,
       "blocked": false
     },
     {
       "source": "china_mofcom",
       "source_id": "CN-04",
-      "status": "blocked",
+      "status": "partial",
       "parsed": 0,
       "queued": 0,
       "blocked": true
