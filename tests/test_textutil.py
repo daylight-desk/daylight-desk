@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import unittest
 
-from collectors.textutil import clip, drop_link_junk, extract_main_text
+from collectors.textutil import clip, drop_link_junk, extract_main_text, strip_press_contact
 
 
 MAFF_HTML = """<!DOCTYPE html>
@@ -89,6 +89,61 @@ class JunkTests(unittest.TestCase):
         self.assertNotIn("PDF", out)
         self.assertNotIn("453KB", out)
         self.assertIn("輸入規制撤廃の経緯", out)
+
+
+class PressContactTests(unittest.TestCase):
+    def test_strips_chinese_press_contact_block(self):
+        raw = (
+            "海巡全程監控、強勢驅離。 新聞聯繫人 金馬澎分署 陳小明專員 "
+            "0935550134 http://www.cga.gov.tw/news"
+        )
+        out = clip(raw, 800)
+        self.assertIn("海巡全程監控、強勢驅離。", out)
+        self.assertTrue(out.endswith("。"), out)
+        for token in ("新聞聯繫人", "陳小明", "專員", "0935550134", "0935", "http://"):
+            self.assertNotIn(token, out, token)
+
+    def test_strips_japanese_inquiry_and_phone(self):
+        raw = (
+            "日本の食品に対し放射性物質に係る規制を実施している国・地域があります。"
+            " お問合せ先 輸出相談窓口 (輸出・国際局輸出支援課） "
+            "代表：03-3502-8111（内線4360） ダイヤルイン：03-6744-7185"
+        )
+        out = clip(raw, 800)
+        self.assertIn("国・地域があります。", out)
+        self.assertNotIn("お問合せ先", out)
+        self.assertNotIn("03-3502-8111", out)
+        self.assertNotIn("03-6744-7185", out)
+        self.assertNotIn("内線", out)
+        # agency names that appear only in the contact block may go with it;
+        # a body mention would be kept — this sentence has no body agency.
+        self.assertTrue(out.endswith("。"), out)
+
+    def test_strips_english_contact_tel_and_email(self):
+        raw = (
+            "The ministry published a notice on import restrictions. "
+            "Contact: Jane Doe, Tel. +81-3-3502-8111, jane.doe@example.go.jp"
+        )
+        out = clip(raw, 800)
+        self.assertIn("import restrictions.", out)
+        self.assertNotIn("Jane Doe", out)
+        self.assertNotIn("+81-3-3502-8111", out)
+        self.assertNotIn("jane.doe@example.go.jp", out)
+        self.assertNotIn("Tel.", out)
+
+    def test_keeps_agency_and_verb_tanto(self):
+        raw = "農林水産省は輸入規制の概要を公表した。海巡署が現場を担当する。"
+        out = strip_press_contact(raw)
+        self.assertEqual(out, raw)
+        self.assertIn("農林水産省", out)
+        self.assertIn("海巡署", out)
+        self.assertIn("担当する", out)
+
+    def test_keeps_ship_numbers(self):
+        raw = "偵獲中國海警「14608」、「14531」等4艘船編隊進入金門限制水域。"
+        out = strip_press_contact(raw)
+        self.assertIn("14608", out)
+        self.assertIn("14531", out)
 
 
 if __name__ == "__main__":

@@ -144,7 +144,36 @@ _WORD_CHAR = re.compile(
 _SENT_END = set("。．.！？!?")
 _OPEN = {"（": "）", "(": ")", "「": "」", "『": "』", "[": "]"}
 _CLOSE = {v: k for k, v in _OPEN.items()}
-_CONTACT_TAIL = re.compile(r"(?:新聞聯繫人|聯絡人|連絡人|新聞聯絡人)\s.*$")
+_CONTACT_HEAD = re.compile(
+    r"(?:"
+    r"新聞聯繫人|新聞聯絡人|新聞連絡人|新聞联系人|"
+    r"聯絡人|連絡人|聯繫人|联系人|"
+    r"聯絡電話|連絡電話|聯繫電話|联络电话|聯絡專線|"
+    r"お問い合わせ先|お問い?合わせ先|お問合せ先|問い合わせ先|問合せ先|"
+    r"連絡先(?:窓口)?"
+    r"|担当者"
+    r"|担[当當]\s*[:：]"
+    r"|Contact(?:\s+person|\s+for(?:\s+the\s+press)?)?\s*[:：]"
+    r"|(?:Tel|TEL|Telephone|Phone|FAX|Fax)\s*[:：.]"
+    r"|電話\s*[:：]"
+    r"|傳真\s*[:：]|传真\s*[:：]"
+    r")",
+    re.I,
+)
+_EMAIL = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
+_PHONE = re.compile(
+    r"(?<![\d])(?:"
+    r"\+\d{1,3}(?:[- \u2013]\d{1,4}){2,4}"
+    r"|0\d{1,3}[-－−\u2013]\d{2,4}[-－−\u2013]\d{3,4}"
+    r"|0[789]0[-－−\u2013]?\d{4}[-－−\u2013]?\d{4}"
+    r"|09(?:[-－−\u2013]?\d){8}"
+    r"|\(\d{2,4}\)\s*\d{3,4}[-－−\u2013]?\d{3,4}"
+    r")(?![\d])"
+)
+_PHONE_PREFIX = re.compile(
+    r"(?:代表|ダイヤルイン|內線|内線|分機|ext\.?)\s*[:：]?\s*$",
+    re.I,
+)
 _SITE_SUFFIX = re.compile(
     r"[：:]\s*(?:農林水産省|財務省|防衛省|厚生労働省|経済産業省|外務省|内閣府|海上保安庁)\s*$"
 )
@@ -152,6 +181,39 @@ _MAIN_ID = re.compile(
     r'id=["\'](?:main_content|main-content|contentsArea|contents-area|main|content|contents)["\']',
     re.I,
 )
+
+
+
+def strip_press_contact(text: str) -> str:
+    """Remove press-contact blocks, personal names, phones, faxes and personal emails.
+
+    Agency names in the body are kept. Lines headed 新聞聯絡人 / 問い合わせ先 /
+    担当： / Contact / Tel. are dropped from the first label to the end of that
+    trailing block. 担当する and similar verbs are left alone.
+    """
+    text = (text or "").replace(_BOM, "")
+    if not text:
+        return ""
+    m = _CONTACT_HEAD.search(text)
+    if m:
+        tail = text[m.start() :]
+        if (
+            _PHONE.search(tail)
+            or _EMAIL.search(tail)
+            or re.search(r"專員|担当者|科長|課長|秘書", tail)
+            or re.search(r"https?://", tail)
+            or m.start() >= max(20, len(text) // 2)
+            or len(tail) <= 280
+        ):
+            text = text[: m.start()]
+    text = _EMAIL.sub(" ", text)
+    def _drop_phone(match: re.Match) -> str:
+        return " "
+    text = _PHONE.sub(_drop_phone, text)
+    text = re.sub(r"[（(]\s*(?:内線|內線|分機|ext\.?)\s*\d+\s*[)）]", " ", text, flags=re.I)
+    text = re.sub(r"(?:内線|內線|分機|ext\.?)\s*\d+", " ", text, flags=re.I)
+    text = _PHONE_PREFIX.sub("", text.rstrip())
+    return re.sub(r"\s+", " ", text).strip(" 、，,;；")
 
 
 def drop_link_junk(text: str) -> str:
@@ -162,7 +224,7 @@ def drop_link_junk(text: str) -> str:
     text = re.sub(r"(?:^|[\s　])(?:日本語版|英語版|中国語版)(?=[\s　]|$)", " ", text)
     for phrase in _NAV_PHRASES:
         text = text.replace(phrase, " ")
-    text = _CONTACT_TAIL.sub("", text)
+    text = strip_press_contact(text)
     text = re.sub(r"https?://\S*$", "", text).rstrip(" /")
     return re.sub(r"\s+", " ", text).strip()
 
@@ -337,7 +399,11 @@ def extract_main_text(html: str) -> str:
     text = re.sub(r"<[^>]+>", " ", chunk)
     text = unescape(text)
     lines = []
+    skipping_contact = False
     for line in text.splitlines():
+        if skipping_contact or _CONTACT_HEAD.search(line):
+            skipping_contact = True
+            continue
         line = drop_link_junk(line)
         if not line or line in {"English", "閉じる", "メニュー", "本文へ", "ページの先頭へ", "Reference"}:
             continue

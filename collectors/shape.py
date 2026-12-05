@@ -81,12 +81,13 @@ def shape_event(cand: dict) -> dict | None:
     summary = cand.get("summary")
     if isinstance(summary, dict):
         summary_l = {
-            "ja": summary.get("ja") or title_l["ja"],
-            "en": summary.get("en") or title_l["en"],
-            "zh-Hant": summary.get("zh-Hant") or title_l["zh-Hant"],
+            "ja": clip(summary.get("ja") or title_l["ja"], 800) or title_l["ja"],
+            "en": clip(summary.get("en") or title_l["en"], 800) or title_l["en"],
+            "zh-Hant": clip(summary.get("zh-Hant") or title_l["zh-Hant"], 800) or title_l["zh-Hant"],
         }
     else:
         summary_l = _loc(str(summary or clip(quote, 280)))
+        summary_l = {k: clip(v, 800) or v for k, v in summary_l.items()}
     src = _source_row(cand, china=china)
     if china and src.get("role") == "secondary" and cand.get("mirror_of"):
         official = {
