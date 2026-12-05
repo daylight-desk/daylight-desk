@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "publisher": {
+    "en": "Daylight Desk",
+    "ja": "デイライト・デスク",
+    "zh-Hant": "Daylight Desk"
+  },
+  "copyright": "© Daylight Desk",
+  "updated_at": "2026-12-05T17:49:57+01:00",
+  "timezone": "Europe/Zurich",
+  "total": 11,
+  "groups": {
+    "taiwan": 4,
+    "japan": 4,
+    "china_stated_position": 3
+  },
+  "sources": [
+    {
+      "id": "TW-01",
+      "name": {
+        "ja": "台湾国防部 即時軍事動態",
+        "en": "Taiwan MND PLA activities",
+        "zh-Hant": "臺灣國防部即時軍事動態"
+      },
+      "url": "https://www.mnd.gov.tw/news/plaactlist",
+      "group": "taiwan",
+      "sector": "defence",
+      "type": "official",
+      "role": "primary",
+      "stance": "taiwan_statement",
+      "terms": null,
+      "published_events": 4
+    },
+    {
+      "id": "JP-05",
+      "name": {
+        "ja": "海上保安庁 当該諸島周辺の動向",
+        "en": "Japan Coast Guard waters around the islands",
+        "zh-Hant": "海上保安廳 該島群周邊動向"
+      },
+      "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/senkaku.html",
+      "group": "japan",
+      "sector": "coast_guard",
+      "type": "official",
+      "role": "primary",
+      "stance": "japan_statement",
+      "terms": "PDL1.0",
+      "published_events": 3
+    },
+    {
+      "id": "JP-03",
+      "name": {
+        "ja": "統合幕僚監部 報道発表",
+        "en": "Japan Joint Staff Office press releases",
+        "zh-Hant": "統合幕僚監部 報道發表"
+      },
+      "url": "https://www.mod.go.jp/js/press/index.html",
+      "group": "japan",
+      "sector": "defence",
+      "type": "official",
+      "role": "primary",
+      "stance": "japan_statement",
+      "terms": "PDL1.0",
+      "published_events": 5
+    },
+    {
+      "id": "TW-04",
+      "name": {
+        "ja": "台湾海巡署 海巡新聞",
+        "en": "Taiwan Coast Guard news",
+        "zh-Hant": "臺灣海巡署海巡新聞"
+      },
+      "url": "https://www.cga.gov.tw/GipOpen/wSite/rss?ctNode=650&mp=999",
+      "group": "taiwan",
+      "sector": "coast_guard",
+      "type": "official",
+      "role": "primary",
+      "stance": "taiwan_statement",
+      "terms": null,
+      "published_events": 12
+    },
+    {
+      "id": "JP-08",
+      "name": {
+        "ja": "農林水産省 対華規制ページ",
+        "en": "Japan MAFF pages on PRC import rules",
+        "zh-Hant": "農林水產省 對華規制頁"
+      },
+      "url": "https://www.maff.go.jp/j/export/e_info/hukushima_kakukokukensa.html",
+      "group": "japan",
+      "sector": "trade",
+      "type": "official",
+      "role": "primary",
+      "stance": "japan_statement",
+      "terms": "PDL1.0",
+      "published_events": 2
+    },
+    {
+      "id": "TW-05",
+      "name": {
+        "ja": "台湾外交部 声明及び応答",
+        "en": "Taiwan MOFA statements",
+        "zh-Hant": "臺灣外交部聲明及回應"
+      },
+      "url": "https://www.mofa.gov.tw/OpenData.aspx?SN=EF2694551B4BF122",
+      "group": "taiwan",
+      "sector": "foreign_affairs",
+      "type": "official",
+      "role": "primary",
+      "stance": "taiwan_statement",
+      "terms": null,
+      "published_events": 5
+    },
+    {
+      "id": "JP-09",
+      "name": {
+        "ja": "財務省貿易統計",
+        "en": "Japan Customs trade statistics",
+        "zh-Hant": "財務省貿易統計"
+      },
+      "url": "https://www.customs.go.jp/toukei/info/index.htm",
+      "group": "japan",
+      "sector": "trade",
+      "type": "official",
+      "role": "primary",
+      "stance": "japan_statement",
+      "terms": "PDL1.0",
+      "published_events": 1
+    },
+    {
+      "id": "TW-08-alt",
+      "name": {
+        "ja": "台湾財政部 輸出貿易値 CSV",
+        "en": "Taiwan MOF export-value CSV",
+        "zh-Hant": "臺灣財政部出口貿易值 CSV"
+      },
+      "url": "https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv",
+      "group": "taiwan",
+      "sector": "trade",
+      "type": "official",
+      "role": "primary",
+      "stance": "taiwan_statement",
+      "terms": null,
+      "published_events": 1
+    },
+    {
+      "id": "CN-01",
+      "name": {
+        "ja": "中国外交部 例行记者会（中方表态）",
+        "en": "PRC MFA regular press conference (PRC statement)",
+        "zh-Hant": "中國外交部例行記者會（中方表態）"
+      },
+      "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/",
+      "group": "china_stated_position",
+      "sector": "foreign_affairs",
+      "type": "official",
+      "role": "china_stated_position",
+      "stance": "prc_statement",
+      "terms": null,
+      "published_events": 6
+    },
+    {
+      "id": "CN-03",
+      "name": {
+        "ja": "国台办 新闻发布会（中方表态）",
+        "en": "TAO press conference (PRC statement)",
+        "zh-Hant": "國台辦新聞發布會（中方表態）"
+      },
+      "url": "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/",
+      "group": "china_stated_position",
+      "sector": "cross_strait",
+      "type": "official",
+      "role": "china_stated_position",
+      "stance": "prc_statement",
+      "terms": null,
+      "published_events": 8
+    },
+    {
+      "id": "CN-04",
+      "name": {
+        "ja": "商務部 新闻发布（中方表态）",
+        "en": "PRC MOFCOM news (PRC statement)",
+        "zh-Hant": "商務部新聞發布（中方表態）"
+      },
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/index.html",
+      "group": "china_stated_position",
+      "sector": "trade",
+      "type": "official",
+      "role": "china_stated_position",
+      "stance": "prc_statement",
+      "terms": null,
+      "published_events": 0
+    }
+  ],
+  "downloads": {
+    "events_json": "data/events.json",
+    "events_csv": "data/events.csv",
+    "scores_json": "data/scores.json",
+    "sources_status": "data/sources_status.json"
+  }
+}

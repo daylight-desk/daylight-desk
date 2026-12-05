@@ -1,0 +1,107 @@
+// Full schema (dormant directions kept for collectors). Public v1 pages use DIRS only.
+const DIRS_ALL = ["china_taiwan", "china_japan", "japan_china", "taiwan_china"];
+const DIRS = ["china_taiwan", "china_japan"];
+const DOMS = ["military", "economic", "opinion"];
+const INDICATORS = [
+  ["travel_advisories", "Travel information", "渡航情報", "渡航資訊"],
+  ["naval_deployment", "Naval deployment", "海軍展開", "海軍部署"],
+  ["coast_guard_activity", "Coast guard", "海警／海保", "海警活動"],
+  ["gps_interference", "GPS interference", "GPS妨害", "GPS干擾"],
+  ["adiz_activity", "ADIZ activity", "防空識別圏", "防空識別區"],
+  ["notam", "NOTAM", "NOTAM", "NOTAM"],
+  ["forward_deployment", "Forward deployment", "前方展開", "前進部署"],
+  ["maritime_militia", "Maritime militia", "海上民兵", "海上民兵"],
+  ["roro_civilian_ship_requisition", "Ro-ro / civilian ships", "民間船徴用", "商船／滾裝徵用"],
+  ["outlying_island_pressure_airspace", "Outlying islands", "離島・空域", "外離島／空域"],
+  ["subsea_cables", "Subsea cables", "海底ケーブル", "海底電纜"],
+];
+
+async function loadJSON(path) {
+  const res = await fetch(path, { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " " + res.status);
+  return res.json();
+}
+
+function cellOf(scores, dir, dom) {
+  return (scores.cells || []).find((c) => c.direction === dir && c.domain === dom);
+}
+
+function isPublicDirection(dir) {
+  return DIRS.includes(dir) && DIRS_ALL.includes(dir);
+}
+
+function publicEvents(data) {
+  return (data.events || []).filter((e) => isPublicDirection(e.direction));
+}
+
+function eventsFor(data, dir, dom) {
+  if (!isPublicDirection(dir)) return [];
+  return publicEvents(data).filter((e) => e.direction === dir && e.domain === dom);
+}
+
+function indicatorLabel(id) {
+  const row = INDICATORS.find((r) => r[0] === id);
+  if (!row) return id;
+  if (LANG === "ja") return row[2];
+  if (LANG === "zh-Hant") return row[3];
+  return row[1];
+}
+
+function obsClass(level) {
+  const n = Number(level) || 1;
+  return n >= 4 ? "g-obs-4" : n === 3 ? "g-obs-3" : n === 2 ? "g-obs-2" : "g-obs-1";
+}
+
+function obsFromGrade(g) {
+  if (g === "alert") return 3;
+  if (g === "elevated") return 2;
+  return 1;
+}
+
+function obsLabel(level) {
+  return `${t("obsLevel")} ${level}`;
+}
+
+function currentIndicators(events, asOf) {
+  const as = new Date(asOf + "T00:00:00Z");
+  const out = {};
+  INDICATORS.forEach(([id]) => {
+    out[id] = { grade: "normal", level: 1, date: null };
+  });
+  events
+    .filter((e) => e.direction === "china_taiwan" && e.domain === "military" && e.indicator)
+    .forEach((e) => {
+      const d = new Date((e.occurred_at || e.published_at) + "T00:00:00Z");
+      const age = (as - d) / 86400000;
+      if (age < 0 || age > 30) return;
+      const cur = out[e.indicator];
+      const level = e.observation_level || obsFromGrade(e.grade);
+      if (!cur.date || level >= cur.level) {
+        out[e.indicator] = { grade: e.grade || "normal", level, date: e.occurred_at };
+      }
+    });
+  return out;
+}
+
+function formatSiteStamp(iso) {
+  if (!iso) return "";
+  return `${iso} (${t("tzSite")})`;
+}
+
+function formatAsOf(day, tz) {
+  if (!day) return "";
+  return `${day} (${tz || t("tzSite")})`;
+}
+
+function formatSourceDate(day, zone) {
+  if (!day) return "";
+  return zone ? `${day} (${zone})` : day;
+}
+
+function safeUrl(url) {
+  try {
+    const u = new URL(url);
+    if (u.protocol === "http:" || u.protocol === "https:") return u.href;
+  } catch (e) { /* ignore */ }
+  return null;
+}

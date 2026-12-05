@@ -1,0 +1,1619 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/Zurich",
+  "events": [
+    {
+      "id": "f98a5e2188d058e9",
+      "occurred_at": "2026-12-01",
+      "published_at": "2026-12-02",
+      "disclosed_at": "2026-12-02",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "title": {
+        "en": "Taiwan MND: 7 PLA aircraft, 8 PLAN ships around Taiwan",
+        "ja": "台湾国防部：共機7機、共艦8隻を確認",
+        "zh-Hant": "國防部：偵獲共機7架次、共艦8艘"
+      },
+      "summary": {
+        "en": "迄0600時止，偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘，持續在臺海周邊活動。",
+        "ja": "迄0600時止，偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘，持續在臺海周邊活動。",
+        "zh-Hant": "迄0600時止，偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘，持續在臺海周邊活動。"
+      },
+      "assets": {
+        "aircraft": 7,
+        "ships": 8,
+        "official_ships": 1,
+        "median_line_sorties": 6
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/news/plaact/88388",
+          "published_at": "2026-12-02",
+          "quote": "迄0600時止，偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘，持續在臺海周邊活動。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/news/plaact/88388",
+          "published_at": "2026-12-02",
+          "quote": "迄0600時止，偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘，持續在臺海周邊活動。",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "9a60b42510f8af49",
+      "occurred_at": "2026-11-29",
+      "published_at": "2026-11-30",
+      "disclosed_at": "2026-11-30",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "title": {
+        "en": "Taiwan MND: 3 PLA aircraft, 7 PLAN ships, 3 official ships",
+        "ja": "台湾国防部：共機3機、艦艇7、公船3",
+        "zh-Hant": "國防部：偵獲共機3架次、共艦7艘、公務船3艘"
+      },
+      "summary": {
+        "en": "3 sorties of PLA aircraft, 7 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 2 out of 3 sorties entered Taiwan’s northern ADIZ.",
+        "ja": "3 sorties of PLA aircraft, 7 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 2 out of 3 sorties entered Taiwan’s northern ADIZ.",
+        "zh-Hant": "3 sorties of PLA aircraft, 7 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 2 out of 3 sorties entered Taiwan’s northern ADIZ."
+      },
+      "assets": {
+        "aircraft": 3,
+        "ships": 7,
+        "official_ships": 3,
+        "median_line_sorties": 2
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88370",
+          "published_at": "2026-11-30",
+          "quote": "3 sorties of PLA aircraft, 7 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 2 out of 3 sorties entered Taiwan’s northern ADIZ.",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88370",
+          "published_at": "2026-11-30",
+          "quote": "3 sorties of PLA aircraft, 7 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 2 out of 3 sorties entered Taiwan’s northern ADIZ.",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "da7872e4da733aba",
+      "occurred_at": "2026-11-27",
+      "published_at": "2026-11-28",
+      "disclosed_at": "2026-11-28",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "alert",
+      "title": {
+        "en": "Taiwan MND: 33 PLA aircraft, 27 median-line sorties",
+        "ja": "台湾国防部：共機33機、中間線27機",
+        "zh-Hant": "國防部：偵獲共機33架次（逾越中線27架次）"
+      },
+      "summary": {
+        "en": "迄0600時止，偵獲共機33架次（逾越中線進入北部、中部、西南及東部空域計27架次）、共艦8艘及公務船4艘，持續在臺海周邊活動。",
+        "ja": "迄0600時止，偵獲共機33架次（逾越中線進入北部、中部、西南及東部空域計27架次）、共艦8艘及公務船4艘，持續在臺海周邊活動。",
+        "zh-Hant": "迄0600時止，偵獲共機33架次（逾越中線進入北部、中部、西南及東部空域計27架次）、共艦8艘及公務船4艘，持續在臺海周邊活動。"
+      },
+      "assets": {
+        "aircraft": 33,
+        "ships": 8,
+        "official_ships": 4,
+        "median_line_sorties": 27
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/news/plaact/88365",
+          "published_at": "2026-11-28",
+          "quote": "迄0600時止，偵獲共機33架次（逾越中線進入北部、中部、西南及東部空域計27架次）、共艦8艘及公務船4艘，持續在臺海周邊活動。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/news/plaact/88365",
+          "published_at": "2026-11-28",
+          "quote": "迄0600時止，偵獲共機33架次（逾越中線進入北部、中部、西南及東部空域計27架次）、共艦8艘及公務船4艘，持續在臺海周邊活動。",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "b369bb4019fbf0c6",
+      "occurred_at": "2026-11-21",
+      "published_at": "2026-11-22",
+      "disclosed_at": "2026-11-22",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "title": {
+        "en": "Taiwan MND: 24 PLA aircraft, 11 PLAN ships, 2 balloons",
+        "ja": "台湾国防部：共機24機、共艦11隻、気球2",
+        "zh-Hant": "國防部：偵獲共機24架次、共艦11艘、空飄氣球2顆"
+      },
+      "summary": {
+        "en": "迄0600時止，偵獲共機24架次（逾越中線進入中部及西南空域計17架次）、共艦11艘及公務船1艘，持續在臺海周邊活動。 三、中共空飄氣球活動： 中共空飄氣球計偵獲2顆。",
+        "ja": "迄0600時止，偵獲共機24架次（逾越中線進入中部及西南空域計17架次）、共艦11艘及公務船1艘，持續在臺海周邊活動。 三、中共空飄氣球活動： 中共空飄氣球計偵獲2顆。",
+        "zh-Hant": "迄0600時止，偵獲共機24架次（逾越中線進入中部及西南空域計17架次）、共艦11艘及公務船1艘，持續在臺海周邊活動。 三、中共空飄氣球活動： 中共空飄氣球計偵獲2顆。"
+      },
+      "assets": {
+        "aircraft": 24,
+        "ships": 11,
+        "official_ships": 1,
+        "median_line_sorties": 17,
+        "balloons": 2
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/news/plaact/88316",
+          "published_at": "2026-11-22",
+          "quote": "迄0600時止，偵獲共機24架次（逾越中線進入中部及西南空域計17架次）、共艦11艘及公務船1艘，持續在臺海周邊活動。 三、中共空飄氣球活動： 中共空飄氣球計偵獲2顆。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        },
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Ministry of National Defense (English)",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88317",
+          "published_at": "2026-11-22",
+          "quote": "24 sorties of PLA aircraft, 11 PLAN ships and 1 official ship operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 17 out of 24 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s central and southwestern ADIZ.",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/news/plaact/88316",
+          "published_at": "2026-11-22",
+          "quote": "迄0600時止，偵獲共機24架次（逾越中線進入中部及西南空域計17架次）、共艦11艘及公務船1艘，持續在臺海周邊活動。 三、中共空飄氣球活動： 中共空飄氣球計偵獲2顆。",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "e16b12fcd43d19cf",
+      "occurred_at": "2026-11-12",
+      "published_at": "2026-11-13",
+      "disclosed_at": "2026-11-13",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "alert",
+      "title": {
+        "en": "Taiwan MND: 30 PLA aircraft, 23 median-line sorties",
+        "ja": "台湾国防部：共機30機、中間線23機",
+        "zh-Hant": "國防部：偵獲共機30架次（逾越中線23架次）"
+      },
+      "summary": {
+        "en": "30 sorties of PLA aircraft, 8 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 23 out of 30 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central, southwestern and eastern ADIZ.",
+        "ja": "30 sorties of PLA aircraft, 8 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 23 out of 30 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central, southwestern and eastern ADIZ.",
+        "zh-Hant": "30 sorties of PLA aircraft, 8 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 23 out of 30 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central, southwestern and eastern ADIZ."
+      },
+      "assets": {
+        "aircraft": 30,
+        "ships": 8,
+        "official_ships": 3,
+        "median_line_sorties": 23
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88210",
+          "published_at": "2026-11-13",
+          "quote": "30 sorties of PLA aircraft, 8 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 23 out of 30 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central, southwestern and eastern ADIZ.",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88210",
+          "published_at": "2026-11-13",
+          "quote": "30 sorties of PLA aircraft, 8 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 23 out of 30 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central, southwestern and eastern ADIZ.",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "80a14706dc2c862e",
+      "occurred_at": "2026-11-15",
+      "published_at": "2026-11-16",
+      "disclosed_at": "2026-11-16",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "title": {
+        "en": "Taiwan MND: 4 PLA aircraft, all 4 across the median line",
+        "ja": "台湾国防部：共機4機、いずれも中間線越え",
+        "zh-Hant": "國防部：偵獲共機4架次（均逾越中線）"
+      },
+      "summary": {
+        "en": "迄0600時止，偵獲共機4架次（逾越中線進入中部、西南及東部空域4架次）、共艦7艘及公務船3艘，持續在臺海周邊活動。",
+        "ja": "迄0600時止，偵獲共機4架次（逾越中線進入中部、西南及東部空域4架次）、共艦7艘及公務船3艘，持續在臺海周邊活動。",
+        "zh-Hant": "迄0600時止，偵獲共機4架次（逾越中線進入中部、西南及東部空域4架次）、共艦7艘及公務船3艘，持續在臺海周邊活動。"
+      },
+      "assets": {
+        "aircraft": 4,
+        "ships": 7,
+        "official_ships": 3,
+        "median_line_sorties": 4
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/news/plaact/88216",
+          "published_at": "2026-11-16",
+          "quote": "迄0600時止，偵獲共機4架次（逾越中線進入中部、西南及東部空域4架次）、共艦7艘及公務船3艘，持續在臺海周邊活動。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/news/plaact/88216",
+          "published_at": "2026-11-16",
+          "quote": "迄0600時止，偵獲共機4架次（逾越中線進入中部、西南及東部空域4架次）、共艦7艘及公務船3艘，持續在臺海周邊活動。",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "c6d6a9fb23130c5f",
+      "occurred_at": "2026-12-02",
+      "published_at": "2026-12-03",
+      "disclosed_at": "2026-12-03",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "title": {
+        "en": "Taiwan MND (English): 7 PLA aircraft, 7 PLAN ships on 2–3 Dec",
+        "ja": "台湾国防部（英文）：12月2–3日 共機7、共艦7",
+        "zh-Hant": "國防部英文稿：12月2日至3日共機7架次、共艦7艘"
+      },
+      "summary": {
+        "en": "7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 6 out of 7 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central and southwestern ADIZ.",
+        "ja": "7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 6 out of 7 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central and southwestern ADIZ.",
+        "zh-Hant": "7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 6 out of 7 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central and southwestern ADIZ."
+      },
+      "assets": {
+        "aircraft": 7,
+        "ships": 7,
+        "official_ships": 1,
+        "median_line_sorties": 6
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88393",
+          "published_at": "2026-12-03",
+          "quote": "7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 6 out of 7 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central and southwestern ADIZ.",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/en/news/plaact/88393",
+          "published_at": "2026-12-03",
+          "quote": "7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 6 out of 7 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central and southwestern ADIZ.",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "c202a533a88e62ad",
+      "occurred_at": "2026-11-09",
+      "published_at": "2026-11-09",
+      "disclosed_at": "2026-11-09",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "outlying_island_pressure_airspace",
+      "grade": "alert",
+      "title": {
+        "en": "Taiwan CGA: 4 China Coast Guard ships entered Kinmen restricted waters",
+        "ja": "台湾海巡：中国海警局所属4隻が金門制限水域に入域",
+        "zh-Hant": "海巡署：中國海警4艘編隊進入金門限制水域"
+      },
+      "summary": {
+        "en": "Taiwan CGA reported four China Coast Guard ships entered Kinmen restricted waters on 9 November 2026 and left at 16:50.",
+        "ja": "台湾海巡署は、11月9日に中国海警局所属船4隻が金門制限水域に入り、16時50分に出域したと発表した。",
+        "zh-Hant": "海巡署指出，11月9日中國海警4艘進入金門限制水域，於16時50分航出。"
+      },
+      "assets": {
+        "ships": 4
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Coast Guard Administration",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=13437&mp=999&xItem=169470",
+          "published_at": "2026-11-09",
+          "quote": "14時50分，中國海警「14608」、「14531」、「14604」及「14530」等4艘船兩兩一組，分別自料羅東方及翟山西南方航入金門限制水域，海巡艇頂著強風大浪緊密監控其航行意圖，強勢阻擋中國海警船隊深入我國海域，並以中、英文無線電持續廣播驅離，中國海警船最終於16時50分全數航出金門限制水域。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Coast Guard Administration",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=13437&mp=999&xItem=169470",
+          "published_at": "2026-11-09",
+          "quote": "海巡署表示，中國海警船近期密集侵擾，近兩週已6度編隊進入金門水域",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "ebf440bf361b6ad2",
+      "occurred_at": "2026-11-06",
+      "published_at": "2026-11-06",
+      "disclosed_at": "2026-11-06",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "outlying_island_pressure_airspace",
+      "grade": "alert",
+      "title": {
+        "en": "Taiwan CGA: 4 China Coast Guard ships in Kinmen restricted waters (6 Nov)",
+        "ja": "台湾海巡：11月6日、中国海警4隻が金門制限水域に入域",
+        "zh-Hant": "海巡署：11月6日中國海警4艘進入金門限制水域"
+      },
+      "summary": {
+        "en": "Four named China Coast Guard ships entered Kinmen restricted waters at about 09:00 and left at 11:13, according to Taiwan CGA.",
+        "ja": "台湾海巡署によると、中国海警局所属4隻が9時頃金門制限水域に接近し、11時13分に出域した。",
+        "zh-Hant": "海巡署：中國海警4艘於9時許接近金門限制水域，11時13分全數航出。"
+      },
+      "assets": {
+        "ships": 4
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Coast Guard Administration",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=13437&mp=999&xItem=169443",
+          "published_at": "2026-11-06",
+          "quote": "今日9時許，第十二巡防區偵獲中國海警「14604」、「14530」、「14608」及「14531」等4艘海警船編隊接近金門限制水域，立即調派巡防艇前往，採取「一對一」併航監控拒止，持續利用中英文廣播喊話要求中國海警船航離。在海巡艇全程監控與積極應處之下，中國海警於11時13分全數航出金門限制水域。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Coast Guard Administration",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=13437&mp=999&xItem=169443",
+          "published_at": "2026-11-06",
+          "quote": "中國海警船今（6）日編隊進入金門限制水域",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "3fea2bc5074060b5",
+      "occurred_at": "2026-10-31",
+      "published_at": "2026-10-31",
+      "disclosed_at": "2026-10-31",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "outlying_island_pressure_airspace",
+      "grade": "alert",
+      "tags": [
+        "ais_off"
+      ],
+      "title": {
+        "en": "Taiwan CGA: China Coast Guard 3102 entered Dongsha restricted waters with AIS off",
+        "ja": "台湾海巡：中国海警3102がAISを止め東沙制限水域に入域",
+        "zh-Hant": "海巡署：中國海警3102關閉AIS進入東沙限制水域"
+      },
+      "summary": {
+        "en": "Taiwan CGA said China Coast Guard 3102 entered Dongsha restricted waters with AIS off. It reported 13 expulsions and 16 ship-times at Dongsha so far in 2026.",
+        "ja": "台湾海巡署は、中国海警3102がAISを停止して東沙制限水域に入ったとし、2026年の東沙での駆離は13回・16隻次と発表した。",
+        "zh-Hant": "海巡署：中國海警3102未開AIS進入東沙限制水域。今年迄今東沙驅離計13次、16艘次。"
+      },
+      "assets": {
+        "ships": 1
+      },
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Coast Guard Administration",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=650&mp=999&xItem=169379",
+          "published_at": "2026-10-31",
+          "quote": "海巡署東南沙分署東沙指揮部於今（31）日清晨，在東沙島西北方海域偵獲「中國海警3102」未開啟船舶自動識別系統（AIS），以暗船方式隱匿行蹤航向東沙水域",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Coast Guard Administration",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=650&mp=999&xItem=169379",
+          "published_at": "2026-10-31",
+          "quote": "海巡署強調，今（115）年迄今已於東沙水域驅離中國海警船計13次、16艘次。",
+          "published_at_zone": "UTC+8"
+        },
+        "china_stated_position": {
+          "status": "found",
+          "publisher": "China Coast Guard radio as transcribed by Taiwan CGA",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=650&mp=999&xItem=169379",
+          "published_at": "2026-10-31",
+          "quote": "中方海警船竟透過無線電廣播，片面宣稱「正在開展執法巡查任務」以及「這裡是中華人民共和國管轄海域」等統戰言論",
+          "label": "China's own stated position",
+          "note": "Recorded by a Japan, Taiwan or US primary source. Shown only as China's own stated position, never as sole evidence.",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "eb924c7b4a925be6",
+      "occurred_at": "2026-11-12",
+      "published_at": "2026-11-16",
+      "disclosed_at": "2026-11-16",
+      "direction": "china_taiwan",
+      "domain": "opinion",
+      "action_kind": "disinformation_attribution",
+      "title": {
+        "en": "Taiwan CGA: China Coast Guard 2503 radio broadcast denying the ROC, east of Taiwan",
+        "ja": "台湾海巡：中国海警2503が東部海域で「中華民国は存在しない」と放送",
+        "zh-Hant": "海巡署：中國海警2503在東部海域進行統戰廣播"
+      },
+      "summary": {
+        "en": "Taiwan CGA recorded a radio broadcast from China Coast Guard 2503 on 12 November 2026 east of Lanyu and classified it as united-front / false-message activity. CGA's own reply is also on the same page.",
+        "ja": "台湾海巡署は、11月12日に蘭嶼東方で中国海警2503の無線放送を記録し、統戦・虚偽メッセージと位置づけた。",
+        "zh-Hant": "海巡署於11月12日在蘭嶼東南方記錄中國海警2503統戰廣播，並以同一頁公布海巡回覆。"
+      },
+      "assets": {},
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Taiwan Coast Guard Administration",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169519",
+          "published_at": "2026-11-16",
+          "quote": "海巡署強調，我國在臺灣東部專屬經濟海域擁有主權權利與管轄權，中國對臺灣各海域絕無管轄權，任何企圖騷擾海上航行船舶或進行統戰等虛假訊息，純屬「假執法、真擴權」的認知作戰",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Taiwan Coast Guard Administration",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169519",
+          "published_at": "2026-11-16",
+          "quote": "海巡「花蓮艦」立即透過廣播嚴正駁斥如下：「中華民國臺灣是主權獨立的國家，與中華人民共和國互不隸屬，這是無法否認的事實與現狀。這裡是中華民國專屬經濟海域，你們在這海域不享有任何主權權利及管轄權，你的行為已經違反國際公約等規定，我要求你立即離開」",
+          "published_at_zone": "UTC+8"
+        },
+        "china_stated_position": {
+          "status": "found",
+          "publisher": "China Coast Guard radio as transcribed by Taiwan CGA",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169519",
+          "published_at": "2026-11-16",
+          "quote": "「中國臺灣CG-1006艦，這裡是中國海警2503艦，現在中國臺灣以東海域執行執法巡查任務。你所謂的中華民國不存在，世界上只有一個中國，中華人民共和國是代表全中國的唯一合法政府，臺灣是中國領土不可分割的一部分」",
+          "label": "China's own stated position",
+          "note": "Recorded by a Japan, Taiwan or US primary source. Shown only as China's own stated position, never as sole evidence.",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "1201e682ccc40b81",
+      "occurred_at": "2026-12-04",
+      "published_at": "2026-12-04",
+      "disclosed_at": "2026-12-04",
+      "direction": "china_japan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "title": {
+        "en": "Japan JSO: two Y-9 and one TB-001; JASDF scramble (4 Dec)",
+        "ja": "統幕：Y-9×2、TB-001×1、空自が緊急発進（12月4日）",
+        "zh-Hant": "日本統合幕僚監部：Y-9兩架、TB-001一架，航空自衛隊緊急起飛（12月4日）"
+      },
+      "summary": {
+        "en": "令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。 また、同日午前から午後にかけて、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間",
+        "ja": "令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。 また、同日午前から午後にかけて、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間",
+        "zh-Hant": "令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。 また、同日午前から午後にかけて、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間"
+      },
+      "assets": {
+        "aircraft": 1
+      },
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261204_01.pdf",
+          "published_at": "2026-12-04",
+          "quote": "令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。 また、同日午前から午後にかけて、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。 これらに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "JST"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261204_01.pdf",
+          "published_at": "2026-12-04",
+          "quote": "令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。 また、同日午前から午後にかけて、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。 これらに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。",
+          "published_at_zone": "JST"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "JST",
+      "published_at_zone": "JST"
+    },
+    {
+      "id": "5afc89e81645f8a6",
+      "occurred_at": "2026-12-03",
+      "published_at": "2026-12-03",
+      "disclosed_at": "2026-12-03",
+      "direction": "china_japan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "title": {
+        "en": "Japan JSO: TB-001 via Yonaguni–Taiwan gap (3 Dec)",
+        "ja": "統幕：TB-001が与那国島と台湾の間を通過（12月3日）",
+        "zh-Hant": "日本統幕：TB-001經與那國與台灣之間飛行（12月3日）"
+      },
+      "summary": {
+        "en": "令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。",
+        "ja": "令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。",
+        "zh-Hant": "令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。"
+      },
+      "assets": {
+        "aircraft": 1
+      },
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_02.pdf",
+          "published_at": "2026-12-03",
+          "quote": "令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "JST"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_02.pdf",
+          "published_at": "2026-12-03",
+          "quote": "令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。",
+          "published_at_zone": "JST"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "JST",
+      "published_at_zone": "JST"
+    },
+    {
+      "id": "b95b8da11727a37a",
+      "occurred_at": "2026-12-02",
+      "published_at": "2026-12-03",
+      "disclosed_at": "2026-12-03",
+      "direction": "china_japan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "title": {
+        "en": "Japan JSO: H-6 bomber and two Y-9; JASDF scramble (2 Dec)",
+        "ja": "統幕：H-6×1、Y-9×2、空自が緊急発進（12月2日）",
+        "zh-Hant": "日本統幕：H-6轟炸機一架、Y-9兩架，航空自衛隊緊急起飛（12月2日）"
+      },
+      "summary": {
+        "en": "令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 ",
+        "ja": "令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 ",
+        "zh-Hant": "令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 "
+      },
+      "assets": {
+        "aircraft": 1
+      },
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_01.pdf",
+          "published_at": "2026-12-03",
+          "quote": "令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 これに対し、航空自衛隊の南西航空方面隊等の戦闘機を緊急発進させ対応した。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "JST"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_01.pdf",
+          "published_at": "2026-12-03",
+          "quote": "令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 これに対し、航空自衛隊の南西航空方面隊等の戦闘機を緊急発進させ対応した。",
+          "published_at_zone": "JST"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "JST",
+      "published_at_zone": "JST"
+    },
+    {
+      "id": "3643c3452c0451aa",
+      "occurred_at": "2026-12-01",
+      "published_at": "2026-12-02",
+      "disclosed_at": "2026-12-02",
+      "direction": "china_japan",
+      "domain": "military",
+      "indicator": "naval_deployment",
+      "grade": "elevated",
+      "title": {
+        "en": "Japan JSO: Renhai, Luyang-III and Jiangkai-II southwest through Tsushima Strait",
+        "ja": "統幕：レンハイ、ルーヤンⅢ、ジャンカイⅡが対馬海峡を南西進",
+        "zh-Hant": "日本統幕：055型、052D型、054A型經對馬海峽西南進"
+      },
+      "summary": {
+        "en": "JMSDF confirmed PLAN Renhai 102, Luyang-III 117 and Jiangkai-II 546 sailing southwest through Tsushima Strait into the East China Sea on 1 December 2026.",
+        "ja": "海自は12月1日、中国海軍レンハイ級「102」、ルーヤンⅢ級「117」、ジャンカイⅡ級「546」が対馬海峡を南西進し東シナ海へ向かったと確認した。",
+        "zh-Hant": "海自於12月1日確認中國海軍055型102艦、052D型117艦、054A型546艦經對馬海峽西南進入東海。"
+      },
+      "assets": {
+        "ships": 2
+      },
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261202_01.pdf",
+          "published_at": "2026-12-02",
+          "quote": "令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０ｋｍの海域において、同海域を南西進する中国海軍レンハイ級ミサイル駆逐艦（艦番号「１０２」）を確認した。 その後、当該艦艇が対馬海峡を南西進し、東シナ海へ向けて航行したことを確認した。 また、同日、午前１１時頃、海上自衛隊は、対馬（長崎県）の北東約９０ｋｍの海域において、同海域を南西進する中国海軍ルーヤンⅢ級ミサイル駆逐艦（艦番号「１１７」）及びジャンカイⅡ級フリゲート（艦番号「５４６」）の計２隻を確認した。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "JST"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261202_01.pdf",
+          "published_at": "2026-12-02",
+          "quote": "なお、これらの艦艇は、１１月２６日（木）に対馬海峡を北東進したものと同一である。",
+          "published_at_zone": "JST"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "JST",
+      "published_at_zone": "JST"
+    },
+    {
+      "id": "30179e5a1d95dfc5",
+      "occurred_at": "2026-10-13",
+      "published_at": "2026-10-14",
+      "disclosed_at": "2026-10-14",
+      "direction": "china_japan",
+      "domain": "military",
+      "indicator": "naval_deployment",
+      "grade": "alert",
+      "tags": [
+        "carrier"
+      ],
+      "title": {
+        "en": "Japan JSO: Liaoning carrier group southeast through Miyako Strait; fighter launches",
+        "ja": "統幕：空母「遼寧」ほか3隻が宮古海峡を南東進、発着艦を確認",
+        "zh-Hant": "日本統幕：遼寧號航艦編隊經宮古海峽東南進並確認艦載機起降"
+      },
+      "summary": {
+        "en": "On 13–14 October 2026 JMSDF tracked Kuznetsov-class carrier Liaoning (16) plus three destroyers through the Okinawa–Miyako gap into the Pacific, and confirmed fighter launches/recoveries about 250 km south of Ishigaki. JASDF scrambled.",
+        "ja": "10月13–14日、海自は空母「遼寧」（16）ほか駆逐艦3隻が沖縄本島と宮古島の間を南東進し太平洋へ向かったこと、石垣島南約250kmで発着艦があったことを確認。空自戦闘機が緊急発進した。",
+        "zh-Hant": "10月13至14日，海自確認遼寧號（16）及三艘驅逐艦經沖繩本島與宮古島之間東南進入太平洋，並在石垣島以南約250公里確認艦載機起降；空自戰機緊急起飛。"
+      },
+      "assets": {
+        "ships": 4
+      },
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261014_01.pdf",
+          "published_at": "2026-10-14",
+          "quote": "令和８年１０月１３日（火）午前１１時頃、海上自衛隊は、男女群島（長崎県）の南西約３９０ｋｍの海域において、同海域を南進する中国海軍クズネツォフ級空母「遼寧」（艦番号「１６」）、レンハイ級ミサイル駆逐艦２隻（艦番号「１０３」「１０４」）及びルーヤンⅢ級ミサイル駆逐艦（艦番号「１２３」）の計４隻を確認した。 その後、１４日（水）に、これらの艦艇が沖縄本島と宮古島との間の海域を南東進し、太平洋へ向けて航行したことを確認した。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "JST"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Joint Staff Office",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261014_01.pdf",
+          "published_at": "2026-10-14",
+          "quote": "また、同日、石垣島（沖縄県）の南約２５０ｋｍの海域において、空母「遼寧」から艦載戦闘機の発着艦を確認した。",
+          "published_at_zone": "JST"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "JST",
+      "published_at_zone": "JST"
+    },
+    {
+      "id": "d374f51e977c779b",
+      "occurred_at": "2026-11-30",
+      "published_at": "2026-11-30",
+      "disclosed_at": "2026-11-30",
+      "direction": "china_japan",
+      "domain": "military",
+      "indicator": "coast_guard_activity",
+      "grade": "alert",
+      "tags": [
+        "territorial_sea"
+      ],
+      "title": {
+        "en": "Japan Coast Guard: Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets November 2026 — 113 contiguous-zone entries, 8 territorial",
+        "ja": "海上保安庁：尖閣諸島／钓鱼岛群岛／釣魚臺列嶼 2026年11月 接続水域のべ113隻、領海侵入のべ8隻",
+        "zh-Hant": "日本海上保安廳：尖閣諸島／钓鱼岛群岛／釣魚臺列嶼 2026年11月 連接水域共113艘次、領海進入共8艘次"
+      },
+      "summary": {
+        "en": "JCG monthly table for November 2026 (Reiwa 8) records 30 days / 113 ship-times in the contiguous zone and 3 days / 8 ship-times inside territorial sea around the islands.",
+        "ja": "海保の令和8年11月表は、当該諸島周辺で接続水域入域30日・のべ113隻、領海侵入3日・のべ8隻。",
+        "zh-Hant": "海保令和8年11月表：該島群周邊連接水域30日、共113艘次；領海進入3日、共8艘次。"
+      },
+      "assets": {
+        "days": 30,
+        "ships": 113
+      },
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+          "published_at": "2026-11-30",
+          "quote": "中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ ３０ 113 ３ ８",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "JST"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+          "published_at": "2026-11-30",
+          "quote": "中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ ３０ 113 ３ ８",
+          "published_at_zone": "JST"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "JST",
+      "published_at_zone": "JST"
+    },
+    {
+      "id": "fba0ae46943932f0",
+      "occurred_at": "2026-10-31",
+      "published_at": "2026-10-31",
+      "disclosed_at": "2026-10-31",
+      "direction": "china_japan",
+      "domain": "military",
+      "indicator": "coast_guard_activity",
+      "grade": "alert",
+      "tags": [
+        "territorial_sea"
+      ],
+      "title": {
+        "en": "Japan Coast Guard: Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets October 2026 — 110 contiguous-zone entries, 4 territorial",
+        "ja": "海上保安庁：尖閣諸島／钓鱼岛群岛／釣魚臺列嶼 2026年10月 接続水域のべ110隻、領海侵入のべ4隻",
+        "zh-Hant": "日本海上保安廳：尖閣諸島／钓鱼岛群岛／釣魚臺列嶼 2026年10月 連接水域共110艘次、領海進入共4艘次"
+      },
+      "summary": {
+        "en": "JCG monthly table for October 2026 records 28 days / 110 ship-times in the contiguous zone and 1 day / 4 ship-times inside territorial sea around the islands.",
+        "ja": "海保の令和8年10月表は、当該諸島周辺で接続水域入域28日・のべ110隻、領海侵入1日・のべ4隻。",
+        "zh-Hant": "海保令和8年10月表：該島群周邊連接水域28日、共110艘次；領海進入1日、共4艘次。"
+      },
+      "assets": {
+        "days": 28,
+        "ships": 110
+      },
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_10.pdf",
+          "published_at": "2026-10-31",
+          "quote": "中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年10月－ ２８ 110 １ ４",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "JST"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_10.pdf",
+          "published_at": "2026-10-31",
+          "quote": "中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年10月－ ２８ 110 １ ４",
+          "published_at_zone": "JST"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "JST",
+      "published_at_zone": "JST"
+    },
+    {
+      "id": "357d7eb5a3971ed0",
+      "occurred_at": "2026-11-10",
+      "published_at": "2026-11-13",
+      "disclosed_at": "2026-11-13",
+      "direction": "japan_china",
+      "domain": "opinion",
+      "action_kind": "official_statement",
+      "score_eligible": false,
+      "view": "record",
+      "record_kind": "multilateral_statement",
+      "tags": [
+        "g7",
+        "us_g7_perspective"
+      ],
+      "title": {
+        "en": "G7 foreign ministers (US/G7 perspective; incl. Japan): Taiwan Strait and East China Sea",
+        "ja": "G7外相（米国／G7の視点、日本を含む）：台湾海峡と東シナ海",
+        "zh-Hant": "七大工業國外交部長（美國／G7視角，含日本）：臺灣海峽與東海"
+      },
+      "summary": {
+        "en": "Recorded as a US/G7 multilateral statement in the measures-and-posture record. Not scored as Japan→China opinion pressure.",
+        "ja": "措置・態勢の記録に載せる米国／G7の多国間声明。日→中の世論圧力としては採点しない。",
+        "zh-Hant": "列為措施與態勢紀錄中的美國／G7多邊聲明。不作為日→中輿論壓力計分。"
+      },
+      "assets": {},
+      "sources": [
+        {
+          "country": "united_states",
+          "publisher": "United States Department of State (G7 joint statement)",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/joint-statement-on-the-g7-foreign-ministers-meeting-in-paris",
+          "published_at": "2026-11-13",
+          "quote": "We stressed the importance of maintaining peace and stability across the Taiwan Strait. In the context of China’s increasingly assertive activities in the waters east of Taiwan, which threaten regional stability, freedom of navigation and the safety of international shipping, we reaffirmed our opposition to any unilateral attempts to change the status quo, particularly by force or coercion, or the threat thereof.",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "ET"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "G7 Foreign Ministers including Japan",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/joint-statement-on-the-g7-foreign-ministers-meeting-in-paris",
+          "published_at": "2026-11-13",
+          "quote": "We expressed our serious concerns over the situation in the East China Sea and the South China Sea.",
+          "published_at_zone": "JST"
+        },
+        "united_states": {
+          "status": "found",
+          "publisher": "United States Department of State",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/joint-statement-on-the-g7-foreign-ministers-meeting-in-paris",
+          "published_at": "2026-11-13",
+          "quote": "We stressed the importance of maintaining peace and stability across the Taiwan Strait. In the context of China’s increasingly assertive activities in the waters east of Taiwan, which threaten regional stability, freedom of navigation and the safety of international shipping, we reaffirmed our opposition to any unilateral attempts to change the status quo, particularly by force or coercion, or the threat thereof.",
+          "published_at_zone": "ET"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "ET",
+      "published_at_zone": "ET"
+    },
+    {
+      "id": "cb296a0cca37184f",
+      "occurred_at": "2026-11-07",
+      "published_at": "2026-11-07",
+      "disclosed_at": "2026-11-07",
+      "direction": "taiwan_china",
+      "domain": "opinion",
+      "action_kind": "protest_demarche",
+      "title": {
+        "en": "Taiwan MOFA protest of China–Gabon joint statement language on Taiwan",
+        "ja": "台湾外交部：中国とガボンの共同声明における台湾記述に抗議",
+        "zh-Hant": "中華民國外交部：抗議中國與加彭聯合聲明貶損臺灣主權"
+      },
+      "summary": {
+        "en": "Taiwan MOFA issued a formal protest on 7 November 2026 against language in a China–Gabon joint statement, calling it false and an attempt to change the status quo.",
+        "ja": "台湾外交部は2026年11月7日、中国とガボンの共同声明の記述に強く抗議し、現状変更の試みだと述べた。",
+        "zh-Hant": "外交部於2026年11月7日就中國與加彭聯合聲明表達強烈抗議，指其為不實言論並企圖片面改變現狀。"
+      },
+      "assets": {},
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Ministry of Foreign Affairs, ROC (Taiwan)",
+          "url": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=123377",
+          "published_at": "2026-11-07",
+          "quote": "對於中共政府持續利用雙邊會談場合誘拉他國、發表貶損我國主權的不實論述，外交部表達強烈抗議並予以嚴厲譴責。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Ministry of Foreign Affairs, ROC (Taiwan)",
+          "url": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=123377",
+          "published_at": "2026-11-07",
+          "quote": "外交部嚴正重申，中華民國台灣是主權獨立國家，與中華人民共和國互不隸屬，中華人民共和國從未統治過台灣",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": false,
+      "view": "record",
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    },
+    {
+      "id": "969eed3ca157563d",
+      "occurred_at": "2026-11-12",
+      "published_at": "2026-11-12",
+      "disclosed_at": "2026-11-12",
+      "direction": "china_taiwan",
+      "domain": "economic",
+      "action_kind": "sanctions_export_control_ban",
+      "title": {
+        "en": "Taiwan MAC report to the Legislative Yuan: PRC economic coercion (ECFA, farm/fish bans)",
+        "ja": "陸委会の立法院報告：ECFA一部停止と農水産物の輸入手続き停止など",
+        "zh-Hant": "陸委會立法院報告：中共經貿限制（ECFA、農漁產品）"
+      },
+      "summary": {
+        "en": "In its 12 November 2026 written report, Taiwan's Mainland Affairs Council described continuing PRC trade-barrier investigations, partial ECFA tariff suspension, and suspensions of Taiwan farm and fishery exports.",
+        "ja": "2026年11月12日の陸委会書面報告は、中共による貿易障壁調査、ECFA一部早期収穫品目の関税優遇停止、台湾農水産物の輸入停止を経済的強圧として記録している。",
+        "zh-Hant": "陸委會2026年11月12日書面報告記錄中共貿易壁壘調查、片面中止ECFA部分早收關稅優惠及暫停臺灣農漁產品輸陸。"
+      },
+      "assets": {},
+      "sources": [
+        {
+          "country": "taiwan",
+          "publisher": "Mainland Affairs Council, Executive Yuan",
+          "url": "https://ws.mac.gov.tw/001/Upload/295/relfile/7681/4347/7be0a8b0-f248-4a2b-a193-1169186822d1.pdf",
+          "published_at": "2026-11-12",
+          "quote": "中共持續對臺複合性施壓，採取懲獨、經濟脅迫及促融促統統戰作為，包括單方面對臺進行貿易壁壘調查、片面中止 ECFA 部分早收項目關稅優惠及片面暫停臺灣多項農漁產品輸陸等經貿限制措施，意圖迫使臺灣接受其提出之「一中原則」與「九二共識」的政治前提。",
+          "role": "primary",
+          "quote_origin": "source",
+          "quote_lang": "source",
+          "published_at_zone": "UTC+8"
+        }
+      ],
+      "perspectives": {
+        "taiwan": {
+          "status": "found",
+          "publisher": "Mainland Affairs Council, Executive Yuan",
+          "url": "https://ws.mac.gov.tw/001/Upload/295/relfile/7681/4347/7be0a8b0-f248-4a2b-a193-1169186822d1.pdf",
+          "published_at": "2026-11-12",
+          "quote": "本會將持續針對陸方對臺經貿施壓脅迫，評估對臺經濟安全等影響，並配合相關主管機關政策措施，協助我業者妥適應處。",
+          "published_at_zone": "UTC+8"
+        },
+        "japan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "added_at": "2026-12-05T00:00:00+01:00",
+      "updated_at": "2026-12-05T00:00:00+01:00",
+      "secondary_sources": [],
+      "date_basis": "official_publication",
+      "master_lang": "ja",
+      "score_eligible": true,
+      "title_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "summary_origin": {
+        "ja": "master",
+        "en": "translation",
+        "zh-Hant": "translation"
+      },
+      "occurred_at_zone": "UTC+8",
+      "published_at_zone": "UTC+8"
+    }
+  ]
+}

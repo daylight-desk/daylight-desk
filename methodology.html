@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Daylight Desk">
+  <title>方法 — 圧力モニター</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="method">
+  <div class="wrap">
+    <header id="chrome"></header>
+    <article class="box">
+      <h2 data-i18n="navMethod"></h2>
+      <p data-i18n="methodLead"></p>
+      <p data-i18n="methodTz"></p>
+      <p data-i18n="disclaimer"></p>
+      <p data-i18n="methodMaster"></p>
+      <p data-i18n="methodIslands"></p>
+      <div class="geo-block">
+        <div class="map-layer">
+          <div class="map-layer-label" data-i18n="geoLayer"></div>
+          <div class="map-layer-canvas" aria-hidden="true"></div>
+        </div>
+        <div class="map-legend">
+          <div class="map-legend-k" data-i18n="geoLegendLabel"></div>
+          <div data-i18n="islandsTriple"></div>
+          <div class="map-legend-note" data-i18n="geoLegendNote"></div>
+        </div>
+      </div>
+      <h3>rolling_30d_v1</h3>
+      <p data-i18n="methodFormula"></p>
+      <pre>index(t) = min(100, round( Σ  magnitude(e) × recency(t − occurred_at(e)) ))</pre>
+      <p data-i18n="methodRecency"></p>
+      <p data-i18n="methodObs"></p>
+      <p data-i18n="methodMil"></p>
+      <p data-i18n="methodEcon"></p>
+      <p data-i18n="methodOpinion"></p>
+      <p data-i18n="methodAuthority"></p>
+      <p data-i18n="methodGate"></p>
+      <h3 data-i18n="indicators"></h3>
+      <p data-i18n="methodIndicators"></p>
+      <h3 data-i18n="v1Scope"></h3>
+      <p data-i18n="methodRecord"></p>
+      <p data-i18n="methodG7"></p>
+      <p data-i18n="methodEmpty"></p>
+      <p data-i18n="methodChinaRecord"></p>
+      <p data-i18n="methodJcgDaily"></p>
+      <p data-i18n="methodDraft"></p>
+    </article>
+    <footer class="footer"></footer>
+  </div>
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script>mountChrome("method");</script>
+</body>
+</html>

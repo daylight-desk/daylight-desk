@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Daylight Desk">
+  <title>事象 — 圧力モニター</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="wrap">
+    <header id="chrome"></header>
+    <div class="filters">
+      <input id="q" type="search" data-i18n-placeholder="search">
+      <select id="dir"></select>
+      <select id="dom"></select>
+      <select id="cty">
+        <option value="">Source</option>
+        <option value="japan">Japan</option>
+        <option value="taiwan">Taiwan</option>
+        <option value="united_states">United States</option>
+      </select>
+      <button type="button" id="reset" data-i18n="reset"></button>
+      <span id="count"></span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th data-i18n="occurred"></th>
+          <th data-i18n="filterDirection"></th>
+          <th data-i18n="filterDomain"></th>
+          <th></th>
+          <th data-i18n="sources"></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <footer class="footer"></footer>
+  </div>
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

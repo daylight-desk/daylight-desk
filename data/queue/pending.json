@@ -1,0 +1,885 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "c0d0e685a741b4e7",
+      "url": "https://www.mnd.gov.tw/en/news/plaact/88389",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "occurred_at": "2026-12-02",
+      "published_at": "2026-12-02",
+      "assets": {
+        "aircraft": 7,
+        "ships": 8,
+        "official_ships": 1,
+        "median_line_sorties": 6
+      },
+      "quote": "7 sorties of PLA aircraft, 8 PLAN ships and 1 official ship",
+      "publisher": "Taiwan Ministry of National Defense",
+      "country": "taiwan",
+      "needs_review": true,
+      "queued_at": "2026-12-05T11:29:18+01:00",
+      "status": "pending",
+      "collector": "taiwan_mnd"
+    },
+    {
+      "id": "ae90a680987a8094",
+      "url": "https://www.mnd.gov.tw/news/plaact/88389",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "occurred_at": "2026-12-02",
+      "published_at": "2026-12-02",
+      "assets": {
+        "aircraft": 7,
+        "ships": 8,
+        "official_ships": 1,
+        "median_line_sorties": 6
+      },
+      "quote": "7 sorties of PLA aircraft, 8 PLAN ships and 1 official ship",
+      "publisher": "Taiwan Ministry of National Defense",
+      "country": "taiwan",
+      "needs_review": true,
+      "queued_at": "2026-12-05T11:29:18+01:00",
+      "status": "pending",
+      "collector": "taiwan_mnd"
+    },
+    {
+      "id": "a0c568ee3a5b097f",
+      "url": "https://www.mnd.gov.tw/en/news/plaact/88393",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "occurred_at": "2026-12-03",
+      "published_at": "2026-12-03",
+      "assets": {
+        "aircraft": 7,
+        "ships": 7,
+        "official_ships": 1,
+        "median_line_sorties": 6
+      },
+      "quote": "7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship",
+      "publisher": "Taiwan Ministry of National Defense",
+      "country": "taiwan",
+      "needs_review": true,
+      "queued_at": "2026-12-05T11:29:18+01:00",
+      "status": "pending",
+      "collector": "taiwan_mnd"
+    },
+    {
+      "id": "9e6e47a6d7969d47",
+      "url": "https://www.mnd.gov.tw/news/plaact/88393",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "indicator": "adiz_activity",
+      "grade": "elevated",
+      "occurred_at": "2026-12-03",
+      "published_at": "2026-12-03",
+      "assets": {
+        "aircraft": 7,
+        "ships": 7,
+        "official_ships": 1,
+        "median_line_sorties": 6
+      },
+      "quote": "7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship",
+      "publisher": "Taiwan Ministry of National Defense",
+      "country": "taiwan",
+      "needs_review": true,
+      "queued_at": "2026-12-05T11:29:18+01:00",
+      "status": "pending",
+      "collector": "taiwan_mnd"
+    },
+    {
+      "id": "cnjp-20261026-01",
+      "occurred_at": "2026-10-26",
+      "published_at": "2026-10-28",
+      "disclosed_at": "2026-10-28",
+      "direction": "china_japan",
+      "domain": "opinion",
+      "title": {
+        "ja": "中国の国連常駐代表は国連本部での東京裁判開廷80周年の写真展で、日本に軍国主義との決別を求め、憲法、武器輸出、集団的自衛権を批判したと述べた。",
+        "en": "At a UN headquarters photo exhibition marking the 80th anniversary of the Tokyo Trial, the PRC permanent representative to the UN urged Japan to break with militarism and criticised its constitution, arms exports and collective self-defense.",
+        "zh-Hant": "中國常駐聯合國代表在聯合國總部舉行的東京審判開庭80週年圖片展上，要求日本與軍國主義決裂，並批評其憲法、武器出口及集體自衛權。"
+      },
+      "summary": {
+        "ja": "中国の国連常駐代表は国連本部での東京裁判開廷80周年の写真展で、日本に軍国主義との決別を求め、憲法、武器輸出、集団的自衛権を批判したと述べた。",
+        "en": "At a UN headquarters photo exhibition marking the 80th anniversary of the Tokyo Trial, the PRC permanent representative to the UN urged Japan to break with militarism and criticised its constitution, arms exports and collective self-defense.",
+        "zh-Hant": "中國常駐聯合國代表在聯合國總部舉行的東京審判開庭80週年圖片展上，要求日本與軍國主義決裂，並批評其憲法、武器出口及集體自衛權。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "china",
+          "publisher": "Permanent Mission of the PRC to the United Nations",
+          "url": "https://un.china-mission.gov.cn/eng/czthd/202610/t20261026_12046605.htm",
+          "published_at": "2026-10-28",
+          "quote": "中国の国連常駐代表は国連本部での東京裁判開廷80周年の写真展で、日本に軍国主義との決別を求め、憲法、武器輸出、集団的自衛権を批判したと述べた。",
+          "role": "china_stated_position",
+          "label": "China's own stated position",
+          "quote_origin": "machine_draft",
+          "quote_lang": "source"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "none"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "found",
+          "publisher": "Permanent Mission of the PRC to the United Nations",
+          "url": "https://un.china-mission.gov.cn/eng/czthd/202610/t20261026_12046605.htm",
+          "published_at": "2026-10-28",
+          "quote": "中国の国連常駐代表は国連本部での東京裁判開廷80周年の写真展で、日本に軍国主義との決別を求め、憲法、武器輸出、集団的自衛権を批判したと述べた。",
+          "label": "China's own stated position",
+          "note": "China's own stated position. Not a Japan, Taiwan or US primary source."
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [],
+      "report_dates": [
+        "2026-10-28",
+        "2026-10-29"
+      ],
+      "url": "https://un.china-mission.gov.cn/eng/czthd/202610/t20261026_12046605.htm",
+      "verified": false,
+      "checked_at": "2026-12-05T12:51:36+01:00",
+      "notes": "Date of the remarks was not confirmed on the opened page (no 24/25/26 Oct date match); kept as unverified. Report note: The report does not state the exhibition date explicitly; the date used is the one embedded in the cited mission URL, while the media reports are dated October 27. The report also files this under D4. No concrete measure was announced.",
+      "dimension": "D3",
+      "inbox_source_type": "中方自述",
+      "score_eligible": true,
+      "allow_china_position_record": true,
+      "date_basis": "official_publication",
+      "action_kind": "official_statement",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "review_note": "unverified; left in queue"
+    },
+    {
+      "id": "cnjp-20261109-02",
+      "occurred_at": "2026-11-09",
+      "published_at": "2026-11-09",
+      "disclosed_at": "2026-11-09",
+      "direction": "china_japan",
+      "domain": "military",
+      "title": {
+        "ja": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 4 vessels belonging to the China Coast Guard entered the territorial sea around the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets on 9 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月9日有中國海警局所屬船隻4艘進入尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周邊領海。"
+      },
+      "summary": {
+        "ja": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が当該諸島周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 4 vessels belonging to the China Coast Guard entered the territorial sea around the islands on 9 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月9日有中國海警局所屬船隻4艘進入該島群周邊領海。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+          "published_at": "2026-11-09",
+          "quote": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+          "role": "primary",
+          "quote_origin": "machine_draft",
+          "quote_lang": "ja"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+          "published_at": "2026-11-09",
+          "quote": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [],
+      "report_dates": [],
+      "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+      "verified": true,
+      "checked_at": "2026-12-05T12:57:00+01:00",
+      "notes": "Parsed from the JCG monthly table; contiguous-zone entries that day: 4. Month totals reconcile with the PDF footer. Replaces five SI drafts (one for 11-01 was not supported by the table).",
+      "dimension": "D1",
+      "inbox_source_type": "JP_gov",
+      "score_eligible": true,
+      "allow_china_position_record": false,
+      "date_basis": "official_publication",
+      "grade": "alert",
+      "tags": [
+        "territorial_sea"
+      ],
+      "indicator": "coast_guard_activity",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "deduped": true,
+      "review_note": "duplicate of existing seed or JCG monthly territorial-sea slice"
+    },
+    {
+      "id": "cnjp-20261121-01",
+      "occurred_at": "2026-11-21",
+      "published_at": "2026-11-22",
+      "disclosed_at": "2026-11-22",
+      "direction": "china_japan",
+      "domain": "economic",
+      "title": {
+        "ja": "中国商務部は11月21日付Q&Aで、10月19日の公告に基づく盾構機等の輸出管理と浚渫船関連措置の最終実施日が11月18日であると説明した。",
+        "en": "In a Q&A dated November 21, the PRC Ministry of Commerce explained that export controls on shield machines and dredger-related measures under its October 19 announcement took final effect on November 18.",
+        "zh-Hant": "中國商務部在11月21日的答記者問中說明，依10月19日公告實施的盾構機等出口管制及挖泥船相關措施，最終實施日為11月18日。"
+      },
+      "summary": {
+        "ja": "中国商務部は11月21日付Q&Aで、10月19日の公告に基づく盾構機等の輸出管理と浚渫船関連措置の最終実施日が11月18日であると説明した。",
+        "en": "In a Q&A dated November 21, the PRC Ministry of Commerce explained that export controls on shield machines and dredger-related measures under its October 19 announcement took final effect on November 18.",
+        "zh-Hant": "中國商務部在11月21日的答記者問中說明，依10月19日公告實施的盾構機等出口管制及挖泥船相關措施，最終實施日為11月18日。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "china",
+          "publisher": "Ministry of Commerce of the PRC",
+          "url": "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2026/art_04c8ce0972654780970297982ce598d2.html",
+          "published_at": "2026-11-22",
+          "quote": "中国商務部は11月21日付Q&Aで、10月19日の公告に基づく盾構機等の輸出管理と浚渫船関連措置の最終実施日が11月18日であると説明した。",
+          "role": "china_stated_position",
+          "label": "China's own stated position",
+          "quote_origin": "machine_draft",
+          "quote_lang": "source"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "none"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "found",
+          "publisher": "Ministry of Commerce of the PRC",
+          "url": "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2026/art_04c8ce0972654780970297982ce598d2.html",
+          "published_at": "2026-11-22",
+          "quote": "中国商務部は11月21日付Q&Aで、10月19日の公告に基づく盾構機等の輸出管理と浚渫船関連措置の最終実施日が11月18日であると説明した。",
+          "label": "China's own stated position",
+          "note": "China's own stated position. Not a Japan, Taiwan or US primary source."
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [
+        "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_e6e636a37bff4e69a9ce115e96b4c980.html",
+        "https://www.mofcom.gov.cn/syxwfb/art/2026/art_9b5963dea9e34cb586b693e2e576f2c1.html"
+      ],
+      "report_dates": [
+        "2026-11-22"
+      ],
+      "url": "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2026/art_04c8ce0972654780970297982ce598d2.html",
+      "verified": false,
+      "checked_at": "2026-12-05T12:51:40+01:00",
+      "notes": "The Q&A page for 21 November could not be matched to the stated date or facts; the 19 October notice No. 50 itself is listed as a separate verified event. Report note: Applicability to Japan is unconfirmed: the Q&A names no target country or company, and the announcement gives no list of countries or licence results for Japanese firms. The English Q&A body could not be retrieved (only search-index date and summary were checked), and its exact posting time is unconfirmed. It re-explains an existing measure; it is not a new announcement.",
+      "dimension": "D6",
+      "inbox_source_type": "中方自述",
+      "score_eligible": true,
+      "allow_china_position_record": true,
+      "date_basis": "official_publication",
+      "action_kind": "sanctions_export_control_ban",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "review_note": "unverified; left in queue"
+    },
+    {
+      "id": "cnjp-20261126-02",
+      "occurred_at": "2026-11-26",
+      "published_at": "2026-11-26",
+      "disclosed_at": "2026-11-26",
+      "direction": "china_japan",
+      "domain": "military",
+      "title": {
+        "ja": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 2 vessels belonging to the China Coast Guard entered the territorial sea around the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets on 26 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月26日有中國海警局所屬船隻2艘進入尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周邊領海。"
+      },
+      "summary": {
+        "ja": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が当該諸島周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 2 vessels belonging to the China Coast Guard entered the territorial sea around the islands on 26 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月26日有中國海警局所屬船隻2艘進入該島群周邊領海。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+          "published_at": "2026-11-26",
+          "quote": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+          "role": "primary",
+          "quote_origin": "machine_draft",
+          "quote_lang": "ja"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+          "published_at": "2026-11-26",
+          "quote": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [],
+      "report_dates": [],
+      "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+      "verified": true,
+      "checked_at": "2026-12-05T12:57:00+01:00",
+      "notes": "Parsed from the JCG monthly table; contiguous-zone entries that day: 4. Month totals reconcile with the PDF footer. Replaces five SI drafts (one for 11-01 was not supported by the table).",
+      "dimension": "D1",
+      "inbox_source_type": "JP_gov",
+      "score_eligible": true,
+      "allow_china_position_record": false,
+      "date_basis": "official_publication",
+      "grade": "alert",
+      "tags": [
+        "territorial_sea"
+      ],
+      "indicator": "coast_guard_activity",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "deduped": true,
+      "review_note": "duplicate of existing seed or JCG monthly territorial-sea slice"
+    },
+    {
+      "id": "cnjp-20261127-01",
+      "occurred_at": "2026-11-27",
+      "published_at": "2026-11-27",
+      "disclosed_at": "2026-11-27",
+      "direction": "china_japan",
+      "domain": "military",
+      "title": {
+        "ja": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 2 vessels belonging to the China Coast Guard entered the territorial sea around the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets on 27 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月27日有中國海警局所屬船隻2艘進入尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周邊領海。"
+      },
+      "summary": {
+        "ja": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が当該諸島周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 2 vessels belonging to the China Coast Guard entered the territorial sea around the islands on 27 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月27日有中國海警局所屬船隻2艘進入該島群周邊領海。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+          "published_at": "2026-11-27",
+          "quote": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+          "role": "primary",
+          "quote_origin": "machine_draft",
+          "quote_lang": "ja"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Japan Coast Guard",
+          "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+          "published_at": "2026-11-27",
+          "quote": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [],
+      "report_dates": [],
+      "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
+      "verified": true,
+      "checked_at": "2026-12-05T12:57:00+01:00",
+      "notes": "Parsed from the JCG monthly table; contiguous-zone entries that day: 4. Month totals reconcile with the PDF footer. Replaces five SI drafts (one for 11-01 was not supported by the table).",
+      "dimension": "D1",
+      "inbox_source_type": "JP_gov",
+      "score_eligible": true,
+      "allow_china_position_record": false,
+      "date_basis": "official_publication",
+      "grade": "alert",
+      "tags": [
+        "territorial_sea"
+      ],
+      "indicator": "coast_guard_activity",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "deduped": true,
+      "review_note": "duplicate of existing seed or JCG monthly territorial-sea slice"
+    },
+    {
+      "id": "cnjp-20261201-01",
+      "occurred_at": "2026-12-01",
+      "published_at": "2026-12-03",
+      "disclosed_at": "2026-12-03",
+      "direction": "china_japan",
+      "domain": "military",
+      "title": {
+        "ja": "統合幕僚監部によれば、12月1日08時・11時頃に中国海軍艦艇3隻が対馬東方等を南西進し、対馬海峡を通過して東シナ海へ向かった。",
+        "en": "Japan's Joint Staff reported that around 08:00 and 11:00 on 1 December three PRC navy vessels sailed southwest east of Tsushima and elsewhere, passing through the Tsushima Strait toward the East China Sea.",
+        "zh-Hant": "日本統合幕僚監部表示，12月1日08時、11時左右，中國海軍艦艇3艘在對馬以東等海域向西南航行，通過對馬海峽駛向東海。"
+      },
+      "summary": {
+        "ja": "統合幕僚監部によれば、12月1日08時・11時頃に中国海軍艦艇3隻が対馬東方等を南西進し、対馬海峡を通過して東シナ海へ向かった。",
+        "en": "Japan's Joint Staff reported that around 08:00 and 11:00 on 1 December three PRC navy vessels sailed southwest east of Tsushima and elsewhere, passing through the Tsushima Strait toward the East China Sea.",
+        "zh-Hant": "日本統合幕僚監部表示，12月1日08時、11時左右，中國海軍艦艇3艘在對馬以東等海域向西南航行，通過對馬海峽駛向東海。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Joint Staff, Ministry of Defense of Japan",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261202_01.pdf",
+          "published_at": "2026-12-03",
+          "quote": "統合幕僚監部によれば、12月1日08時・11時頃に中国海軍艦艇3隻が対馬東方等を南西進し、対馬海峡を通過して東シナ海へ向かった。",
+          "role": "primary",
+          "quote_origin": "machine_draft",
+          "quote_lang": "ja"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Joint Staff, Ministry of Defense of Japan",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261202_01.pdf",
+          "published_at": "2026-12-03",
+          "quote": "統合幕僚監部によれば、12月1日08時・11時頃に中国海軍艦艇3隻が対馬東方等を南西進し、対馬海峡を通過して東シナ海へ向かった。"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [],
+      "report_dates": [
+        "2026-12-03"
+      ],
+      "url": "https://www.mod.go.jp/js/pdf/2026/p20261202_01.pdf",
+      "verified": true,
+      "checked_at": "2026-12-05T12:51:40+01:00",
+      "notes": "Report note: The report says this includes the movement of the same vessels that sailed northeast on 11/26 and does not count it as a new action.",
+      "dimension": "D1",
+      "inbox_source_type": "JP_gov",
+      "score_eligible": true,
+      "allow_china_position_record": false,
+      "date_basis": "official_publication",
+      "grade": "elevated",
+      "tags": [],
+      "indicator": "naval_deployment",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "deduped": true,
+      "review_note": "duplicate of existing seed or JCG monthly territorial-sea slice"
+    },
+    {
+      "id": "cnjp-20261202-02",
+      "occurred_at": "2026-12-02",
+      "published_at": "2026-12-04",
+      "disclosed_at": "2026-12-04",
+      "direction": "china_japan",
+      "domain": "military",
+      "title": {
+        "ja": "統合幕僚監部によれば、12/2午後にH-6爆撃機1機とY-9情報収集機2機が東シナ海を飛行し、航空自衛隊が緊急発進した。",
+        "en": "Japan's Joint Staff reported that on the afternoon of 12/2 one H-6 bomber and two Y-9 intelligence-gathering aircraft flew over the East China Sea and the Air Self-Defense Force scrambled.",
+        "zh-Hant": "日本統合幕僚監部表示，12/2下午H-6轟炸機1架與Y-9情報蒐集機2架在東海飛行，航空自衛隊緊急升空。"
+      },
+      "summary": {
+        "ja": "統合幕僚監部によれば、12/2午後にH-6爆撃機1機とY-9情報収集機2機が東シナ海を飛行し、航空自衛隊が緊急発進した。",
+        "en": "Japan's Joint Staff reported that on the afternoon of 12/2 one H-6 bomber and two Y-9 intelligence-gathering aircraft flew over the East China Sea and the Air Self-Defense Force scrambled.",
+        "zh-Hant": "日本統合幕僚監部表示，12/2下午H-6轟炸機1架與Y-9情報蒐集機2架在東海飛行，航空自衛隊緊急升空。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Joint Staff, Ministry of Defense of Japan",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_01.pdf",
+          "published_at": "2026-12-04",
+          "quote": "統合幕僚監部によれば、12/2午後にH-6爆撃機1機とY-9情報収集機2機が東シナ海を飛行し、航空自衛隊が緊急発進した。",
+          "role": "primary",
+          "quote_origin": "machine_draft",
+          "quote_lang": "ja"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Joint Staff, Ministry of Defense of Japan",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_01.pdf",
+          "published_at": "2026-12-04",
+          "quote": "統合幕僚監部によれば、12/2午後にH-6爆撃機1機とY-9情報収集機2機が東シナ海を飛行し、航空自衛隊が緊急発進した。"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [],
+      "report_dates": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_01.pdf",
+      "verified": true,
+      "checked_at": "2026-12-05T12:51:40+01:00",
+      "notes": "Report note: The release gives no exact time or time zone. No 30-day frequency baseline for air activity is available.",
+      "dimension": "D1",
+      "inbox_source_type": "JP_gov",
+      "score_eligible": true,
+      "allow_china_position_record": false,
+      "date_basis": "official_publication",
+      "grade": "elevated",
+      "tags": [],
+      "indicator": "adiz_activity",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "deduped": true,
+      "review_note": "duplicate of existing seed or JCG monthly territorial-sea slice"
+    },
+    {
+      "id": "cnjp-20261203-01",
+      "occurred_at": "2026-12-03",
+      "published_at": "2026-12-04",
+      "disclosed_at": "2026-12-04",
+      "direction": "china_japan",
+      "domain": "military",
+      "title": {
+        "ja": "統合幕僚監部によれば、12/3午後にTB-001偵察・攻撃型無人機1機が与那国島・台湾間を通過して太平洋へ進出し、石垣島沖で反転して戻った。",
+        "en": "Japan's Joint Staff reported that on the afternoon of 12/3 one TB-001 reconnaissance/attack unmanned aircraft passed between Yonaguni Island and Taiwan into the Pacific, flew to waters off Ishigaki Island, and returned.",
+        "zh-Hant": "日本統合幕僚監部表示，12/3下午TB-001偵察攻擊型無人機1架通過與那國島與臺灣之間進入太平洋，飛至石垣島外海後折返。"
+      },
+      "summary": {
+        "ja": "統合幕僚監部によれば、12/3午後にTB-001偵察・攻撃型無人機1機が与那国島・台湾間を通過して太平洋へ進出し、石垣島沖で反転して戻った。",
+        "en": "Japan's Joint Staff reported that on the afternoon of 12/3 one TB-001 reconnaissance/attack unmanned aircraft passed between Yonaguni Island and Taiwan into the Pacific, flew to waters off Ishigaki Island, and returned.",
+        "zh-Hant": "日本統合幕僚監部表示，12/3下午TB-001偵察攻擊型無人機1架通過與那國島與臺灣之間進入太平洋，飛至石垣島外海後折返。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Joint Staff, Ministry of Defense of Japan",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_02.pdf",
+          "published_at": "2026-12-04",
+          "quote": "統合幕僚監部によれば、12/3午後にTB-001偵察・攻撃型無人機1機が与那国島・台湾間を通過して太平洋へ進出し、石垣島沖で反転して戻った。",
+          "role": "primary",
+          "quote_origin": "machine_draft",
+          "quote_lang": "ja"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Joint Staff, Ministry of Defense of Japan",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_02.pdf",
+          "published_at": "2026-12-04",
+          "quote": "統合幕僚監部によれば、12/3午後にTB-001偵察・攻撃型無人機1機が与那国島・台湾間を通過して太平洋へ進出し、石垣島沖で反転して戻った。"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [],
+      "report_dates": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "url": "https://www.mod.go.jp/js/pdf/2026/p20261203_02.pdf",
+      "verified": true,
+      "checked_at": "2026-12-05T12:51:41+01:00",
+      "notes": "Report note: The release gives no exact time or time zone. The Air Self-Defense Force scrambled.",
+      "dimension": "D1",
+      "inbox_source_type": "JP_gov",
+      "score_eligible": true,
+      "allow_china_position_record": false,
+      "date_basis": "official_publication",
+      "grade": "elevated",
+      "tags": [],
+      "indicator": "adiz_activity",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "deduped": true,
+      "review_note": "duplicate of existing seed or JCG monthly territorial-sea slice"
+    },
+    {
+      "id": "cnjp-20261204-01",
+      "occurred_at": "2026-12-04",
+      "published_at": "2026-12-05",
+      "disclosed_at": "2026-12-05",
+      "direction": "china_japan",
+      "domain": "military",
+      "title": {
+        "ja": "統合幕僚監部によれば、12/4にY-9情報収集機2機が沖縄本島・宮古島間、TB-001偵察・攻撃型無人機1機が与那国島・台湾間を通過し太平洋へ進出した。",
+        "en": "Japan's Joint Staff reported that on 12/4 two Y-9 intelligence-gathering aircraft passed between Okinawa Island and Miyako Island and one TB-001 unmanned aircraft passed between Yonaguni Island and Taiwan into the Pacific.",
+        "zh-Hant": "日本統合幕僚監部表示，12/4有Y-9情報蒐集機2架通過沖繩本島與宮古島之間、TB-001偵察攻擊型無人機1架通過與那國島與臺灣之間進入太平洋。"
+      },
+      "summary": {
+        "ja": "統合幕僚監部によれば、12/4にY-9情報収集機2機が沖縄本島・宮古島間、TB-001偵察・攻撃型無人機1機が与那国島・台湾間を通過し太平洋へ進出した。",
+        "en": "Japan's Joint Staff reported that on 12/4 two Y-9 intelligence-gathering aircraft passed between Okinawa Island and Miyako Island and one TB-001 unmanned aircraft passed between Yonaguni Island and Taiwan into the Pacific.",
+        "zh-Hant": "日本統合幕僚監部表示，12/4有Y-9情報蒐集機2架通過沖繩本島與宮古島之間、TB-001偵察攻擊型無人機1架通過與那國島與臺灣之間進入太平洋。"
+      },
+      "master_lang": "ja",
+      "title_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "summary_origin": {
+        "ja": "machine_draft",
+        "en": "machine_draft",
+        "zh-Hant": "machine_draft"
+      },
+      "needs_human_review": true,
+      "draft_note": "machine draft, needs human review",
+      "assets": {},
+      "sources": [
+        {
+          "country": "japan",
+          "publisher": "Joint Staff, Ministry of Defense of Japan",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261204_01.pdf",
+          "published_at": "2026-12-05",
+          "quote": "統合幕僚監部によれば、12/4にY-9情報収集機2機が沖縄本島・宮古島間、TB-001偵察・攻撃型無人機1機が与那国島・台湾間を通過し太平洋へ進出した。",
+          "role": "primary",
+          "quote_origin": "machine_draft",
+          "quote_lang": "ja"
+        }
+      ],
+      "perspectives": {
+        "japan": {
+          "status": "found",
+          "publisher": "Joint Staff, Ministry of Defense of Japan",
+          "url": "https://www.mod.go.jp/js/pdf/2026/p20261204_01.pdf",
+          "published_at": "2026-12-05",
+          "quote": "統合幕僚監部によれば、12/4にY-9情報収集機2機が沖縄本島・宮古島間、TB-001偵察・攻撃型無人機1機が与那国島・台湾間を通過し太平洋へ進出した。"
+        },
+        "taiwan": {
+          "status": "none"
+        },
+        "united_states": {
+          "status": "none"
+        },
+        "china_stated_position": {
+          "status": "none",
+          "label": "China's own stated position"
+        }
+      },
+      "secondary_sources": [],
+      "additional_source_urls": [],
+      "report_dates": [
+        "2026-12-05"
+      ],
+      "url": "https://www.mod.go.jp/js/pdf/2026/p20261204_01.pdf",
+      "verified": true,
+      "checked_at": "2026-12-05T12:51:40+01:00",
+      "notes": "Report note: The release gives no exact time or time zone. The Air Self-Defense Force scrambled; no airspace violation is confirmed from the release.",
+      "dimension": "D1",
+      "inbox_source_type": "JP_gov",
+      "score_eligible": true,
+      "allow_china_position_record": false,
+      "date_basis": "official_publication",
+      "grade": "elevated",
+      "tags": [],
+      "indicator": "adiz_activity",
+      "needs_review": true,
+      "import_source": "cn_jp_seed",
+      "queued_at": "2026-12-05T13:00:45+01:00",
+      "status": "pending",
+      "collector": "cn_jp_seed",
+      "deduped": true,
+      "review_note": "duplicate of existing seed or JCG monthly territorial-sea slice"
+    }
+  ],
+  "updated_at": "2026-12-05T17:47:46+01:00"
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Daylight Desk">
+  <title>圧力モニター</title>
+  <link rel="alternate" type="application/rss+xml" href="feed.xml">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="wrap">
+    <header id="chrome"></header>
+    <p id="asof" class="brand-kicker"></p>
+    <h2 data-i18n="indicators"></h2>
+    <div id="indicators" class="indicators"></div>
+    <h2 data-i18n="navMatrix"></h2>
+    <div id="geo-note" class="geo-block"></div>
+    <div id="matrix" class="matrix"></div>
+    <div class="panel">
+      <div class="box">
+        <h3 id="sel-title" data-i18n="selected"></h3>
+        <p id="coverage" class="brand-kicker"></p>
+        <div class="k" id="trend-label" data-i18n="trend"></div>
+        <div id="trend" class="trend"></div>
+        <div class="k" data-i18n="heat"></div>
+        <div id="heat" class="heat"></div>
+        <div id="jcg-block" hidden>
+          <div class="k" data-i18n="jcgDaily"></div>
+          <div id="jcg-chart" class="jcg-chart"></div>
+        </div>
+      </div>
+      <div class="box">
+        <h3 data-i18n="latest"></h3>
+        <div id="recent"></div>
+      </div>
+    </div>
+    <footer class="footer"></footer>
+  </div>
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/matrix.js"></script>
+</body>
+</html>

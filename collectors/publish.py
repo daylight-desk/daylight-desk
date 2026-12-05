@@ -1,0 +1,249 @@
+"""Atomic static export. Approved queue + seed → events.json, scores, RSS, health, sources."""
+
+from __future__ import annotations
+
+import csv
+import json
+from datetime import date
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+from collectors.authority import score_sources
+from collectors.httputil import dump_json
+from collectors.queue import APPROVED, _load
+from collectors.schema import COPYRIGHT_LINE, CORRECTIONS_CONTACT, EDITORIAL, MASTER_LANG, V1_DIRECTIONS
+from collectors.score import FORMULA_VERSION, build_scores, event_observation_level
+from collectors.timeutil import (
+    SITE_TZ_NAME,
+    assert_build_clocks,
+    attach_source_zones,
+    now_iso,
+    now_rfc2822,
+    rewrite_obj_timestamps,
+    source_date_label,
+)
+from collectors.validate import Reject, validate_event
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+AS_OF_DEFAULT = date(2026, 12, 5)
+
+
+def load_approved() -> list[dict]:
+    items = []
+    seed = DATA / "seed_events.json"
+    if seed.exists():
+        items.extend(json.loads(seed.read_text(encoding="utf-8")).get("events", []))
+    items.extend(_load(APPROVED).get("items", []))
+    # Prefer canonical event records over raw queue candidates.
+    by_id = {}
+    for item in items:
+        if item.get("status") == "pending":
+            continue
+        eid = item.get("id")
+        if eid:
+            by_id[eid] = item
+    return list(by_id.values())
+
+
+def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = None) -> dict:
+    as_of = as_of or AS_OF_DEFAULT
+    accepted = []
+    rejected = []
+    for event in load_approved():
+        try:
+            validate_event(event)
+        except Reject as exc:
+            rejected.append({"id": event.get("id"), "reason": str(exc)})
+            continue
+        score, label = score_sources(event.get("sources") or [])
+        event = dict(event)
+        event["confidence_score"] = score
+        event["confidence"] = label
+        event.setdefault("master_lang", MASTER_LANG)
+        event["observation_level"] = event_observation_level(event)
+        event = attach_source_zones(rewrite_obj_timestamps(event))
+        accepted.append(event)
+
+    accepted.sort(key=lambda e: (e.get("occurred_at") or "", e.get("id") or ""), reverse=True)
+    dates = [e.get("occurred_at") for e in accepted if e.get("occurred_at")]
+    payload = {
+        "schema_version": 1,
+        "master_lang": MASTER_LANG,
+        "publisher": dict(EDITORIAL),
+        "copyright": COPYRIGHT_LINE,
+        "confidence_policy": "source_priority_v1",
+        "formula_version": FORMULA_VERSION,
+        "scoring_policy": "record_view_v1",
+        "v1_directions": list(V1_DIRECTIONS),
+        "timezone": SITE_TZ_NAME,
+        "updated_at": now_iso(),
+        "as_of": as_of.isoformat(),
+        "as_of_timezone": SITE_TZ_NAME,
+        "total": len(accepted),
+        "date_range": {
+            "start": min(dates) if dates else None,
+            "end": max(dates) if dates else None,
+        },
+        "disclaimer": (
+            "Every published event cites an official government URL. Japan, Taiwan and "
+            "United States records are primary evidence. PRC government texts are labelled "
+            "中方表态 / PRC statement and are not treated as verified facts. "
+            "Numbers appear in a verbatim quote from that source. The index measures "
+            "recorded official evidence, not intent or truth. v1 covers China→Japan and "
+            "China→Taiwan only. Government data keeps each source's own terms "
+            "(for example PDL1.0 for Japan Joint Staff and Japan Coast Guard)."
+        ),
+        "events": accepted,
+        "aliases": {},
+    }
+    dump_json(DATA / "events.json", payload)
+    _write_events_csv(accepted)
+    _write_sources_json(accepted)
+    jcg_path = DATA / "jcg_daily.json"
+    jcg_daily = None
+    if jcg_path.exists():
+        jcg_daily = json.loads(jcg_path.read_text(encoding="utf-8")).get("daily")
+    dump_json(DATA / "scores.json", build_scores(accepted, as_of, jcg_daily=jcg_daily))
+    _write_rss([e for e in accepted if e.get("direction") in V1_DIRECTIONS], payload["updated_at"])
+    dump_json(
+        DATA / "health.json",
+        {
+            "schema_version": 1,
+            "timezone": SITE_TZ_NAME,
+            "collector_success_at": now_iso(),
+            "as_of": as_of.isoformat(),
+            "as_of_timezone": SITE_TZ_NAME,
+            "published_events": len(accepted),
+            "v1_published_events": len([e for e in accepted if e.get("direction") in V1_DIRECTIONS]),
+            "rejected_at_publish": rejected,
+            "collector_notes": collector_notes or [],
+        },
+    )
+    if not (DATA / "sources.json").exists():
+        raise SystemExit("data/sources.json is missing")
+    assert_build_clocks(ROOT)
+    return {"published": len(accepted), "rejected": rejected}
+
+
+def _write_events_csv(events: list[dict]) -> None:
+    path = DATA / "events.csv"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(
+            [
+                "id",
+                "occurred_at",
+                "published_at",
+                "direction",
+                "domain",
+                "title_ja",
+                "official_url",
+                "source_country",
+                "source_role",
+                "prc_statement",
+                "dimension",
+            ]
+        )
+        for event in events:
+            src = (event.get("sources") or [{}])[0]
+            writer.writerow(
+                [
+                    event.get("id") or "",
+                    event.get("occurred_at") or "",
+                    event.get("published_at") or "",
+                    event.get("direction") or "",
+                    event.get("domain") or "",
+                    (event.get("title") or {}).get("ja") or "",
+                    src.get("url") or "",
+                    src.get("country") or "",
+                    src.get("role") or "",
+                    "yes" if event.get("prc_statement") or event.get("allow_china_position_record") else "",
+                    event.get("dimension") or "",
+                ]
+            )
+
+
+def _write_sources_json(events: list[dict]) -> None:
+    from collectors.catalog import SOURCES
+
+    rows = []
+    for spec in SOURCES:
+        n = sum(1 for e in events if e.get("source_id") == spec["id"] or e.get("collector") == spec["collector"])
+        rows.append(
+            {
+                "id": spec["id"],
+                "name": spec["name"],
+                "url": spec["url"],
+                "group": spec["country"] if spec["country"] != "china" else "china_stated_position",
+                "sector": spec["sector"],
+                "type": "official",
+                "role": spec["role"],
+                "stance": spec.get("stance"),
+                "terms": spec.get("terms"),
+                "published_events": n,
+            }
+        )
+    dump_json(
+        DATA / "sources.json",
+        {
+            "schema_version": 1,
+            "publisher": dict(EDITORIAL),
+            "copyright": COPYRIGHT_LINE,
+            "updated_at": now_iso(),
+            "timezone": SITE_TZ_NAME,
+            "total": len(rows),
+            "groups": {
+                "taiwan": sum(1 for r in rows if r["group"] == "taiwan"),
+                "japan": sum(1 for r in rows if r["group"] == "japan"),
+                "china_stated_position": sum(1 for r in rows if r["group"] == "china_stated_position"),
+            },
+            "sources": rows,
+            "downloads": {
+                "events_json": "data/events.json",
+                "events_csv": "data/events.csv",
+                "scores_json": "data/scores.json",
+                "sources_status": "data/sources_status.json",
+            },
+        },
+    )
+
+
+def _write_rss(events: list[dict], updated_at: str) -> None:
+    items = []
+    for event in events:
+        title = (event.get("title") or {}).get("ja") or (event.get("title") or {}).get("en") or event.get("id")
+        link = ""
+        for src in event.get("sources") or []:
+            if src.get("role") in ("primary", "china_stated_position") and src.get("url"):
+                link = src.get("url") or ""
+                if src.get("role") == "primary":
+                    break
+        summary = escape((event.get("summary") or {}).get("ja") or (event.get("summary") or {}).get("en") or "")
+        pub = source_date_label(event.get("occurred_at") or "", event.get("occurred_at_zone") or "")
+        items.append(
+            f"""    <item>
+      <title>{escape(title)}</title>
+      <link>{escape(link)}</link>
+      <guid isPermaLink="false">pressure-monitor:{escape(event.get('id') or '')}</guid>
+      <pubDate>{escape(pub)}</pubDate>
+      <category>{escape(event.get('direction') or '')}</category>
+      <category>{escape(event.get('domain') or '')}</category>
+      <description>{summary}</description>
+    </item>"""
+        )
+    xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>圧力モニター（{escape(EDITORIAL["ja"])}）</title>
+    <link>./</link>
+    <description>編集：{escape(EDITORIAL["ja"])}（{escape(EDITORIAL["en"])}）。第1版は中→日と中→台のみ。日本・台湾・米国政府の一次公表に基づく観測記録。訂正：{escape(CORRECTIONS_CONTACT)}</description>
+    <copyright>{escape(COPYRIGHT_LINE)}</copyright>
+    <language>ja</language>
+    <lastBuildDate>{escape(now_rfc2822())}</lastBuildDate>
+{chr(10).join(items)}
+  </channel>
+</rss>
+"""
+    (ROOT / "feed.xml").write_text(xml, encoding="utf-8")

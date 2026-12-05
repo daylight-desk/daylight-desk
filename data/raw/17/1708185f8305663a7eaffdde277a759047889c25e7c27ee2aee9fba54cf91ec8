@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="Shift_JIS"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja" xmlns:og="http://ogp.me/ns#" xmlns:fb="http://www.facebook.com/2008/fbml">
+<!--=========== /twitter,facebook ===========-->
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script type="text/javascript" src="/common2018/js/viewportchangetarget.js" charset="Shift_JIS"></script>
+<script type="text/javascript" src="/common2018/js/viewportchange.js" charset="Shift_JIS"></script>
+<meta name="format-detection" content="telephone=no" />
+
+
+
+<!-- [財務省貿易統計]トップページ -->
+<title>財務省貿易統計 Trade Statistics of Japan</title>
+<meta name="copyright" content="Copyright (C) 財務省 Ministry of Finance, The Japanese Government" />
+<meta name="robots" content="INDEX,FOLLOW" />
+
+
+
+
+
+<!-- CSS -->
+<link rel="stylesheet" type="text/css" media="screen, print" href="/toukei/common2018/css/import.css" />
+<link rel="stylesheet" type="text/css" media="screen, print" href="/toukei/common2018/css/smartphone.css" />
+<link rel="stylesheet" type="text/css" media="print" href="/toukei/common2018/css/print.css" />
+<link rel="stylesheet" type="text/css" media="screen, print" href="/toukei/common2018/css/toukei.css" />
+
+
+<!-- JavaScript -->
+<script type="text/javascript" src="/assets/js/jquery-3.5.1.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="/toukei/common2018/js/jquery.cmn.js" charset="Shift_JIS"></script>
+<script type="text/javascript" src="/toukei/common2018/js/rollover.js" charset="Shift_JIS"></script>
+<script type="text/javascript" src="/common2018/js/sendKeyword.js" charset="UTF-8"></script>
+
+
+
+
+</head>
+<body>
+
+<noscript><p class="jsBlock">このサイトではJavascript機能をONにしてご利用ください。</p></noscript>
+
+<div id="container">
+<a name="top" id="top"><!-- top of page --></a>
+
+
+<div id="head" class="headTop">
+
+<div class="blockskip"><p><a href="#contentsArea" tabindex="1" id="blockskip">このページの本文へ</a></p></div>
+
+
+<div class="headerSp">
+
+<h1 class="headLogo">
+
+<a href="/toukei/info/index.htm" tabindex="2"><img src="/toukei/common2018/img/head-logo.jpg" alt="財務省貿易統計 Trade Statistics of Japan" width="280" height="57" /></a>
+
+<a href="/toukei/info/index.htm" id="spTop" tabindex="2"><img src="/toukei/common2018/img/head-logo-sp.png" alt="財務省貿易統計 Trade Statistics of Japan" width="444" height="100" /></a>
+
+</h1>
+
+<div class="gNaviButton"><button type="button"><span>メニュー</span></button></div>
+</div><!-- /headerSp -->
+
+<div class="gNaviSp">
+	<ul class="mainNavi">
+		<li><a href="/toukei/srch/index.htm">貿易統計検索ページ</a></li>
+		<li><a href="/toukei/info/tsdl.htm">統計表一覧</a></li>
+		<li><a href="/toukei/shinbun/happyou.htm">報道発表資料</a></li>
+		<li><a href="/toukei/sankou/howto/faq.htm">よくある質問</a></li>
+		<li><a href="/index.htm">税関ホームページ</a></li>
+	</ul>
+	<ul class="subNavi">
+		<li><a href="/toukei/info/index_e.htm" lang="en" xml:lang="en">English</a></li>
+	</ul>
+</div><!-- /gNaviSp -->
+
+<div class="headMenu">
+<ul class="clearfix">
+<li><a href="/toukei/info/index_e.htm" tabindex="4" lang="en" xml:lang="en">English</a></li>
+</ul>
+<!-- /headMenu --></div>
+
+<div id="fontsize">
+<dl class="clearfix">
+<dt><img src="/toukei/common2018/img/head-fontsize-top.jpg" alt="文字サイズ" width="68" height="22" /></dt>
+<dd><a href="#" id="font_s" tabindex="5"><img src="/toukei/common2018/img/head-fontsizeL.gif" alt="大きく" width="70" height="22" class="imgover" /></a></dd>
+<dd><a href="#" id="font_m" tabindex="6"><img src="/toukei/common2018/img/head-fontsizeM.gif" alt="元に戻す" width="70" height="22" class="imgover" /></a></dd>
+<dd><a href="#" id="font_l" tabindex="7"><img src="/toukei/common2018/img/head-fontsizeS.gif" alt="小さく" width="70" height="22" class="imgover" /></a></dd>
+</dl>
+<!-- /fontsize --></div>
+
+<div id="headSearch">
+<div id="log_siteallj" name="get_kw_log">
+<script async src="https://cse.google.com/cse.js?cx=d5d0eea4210b6e8aa"></script>
+<div class="gcse-searchbox-only"></div>
+</div>
+<!-- /headSearch --></div>
+
+<!--=========== /head =============--></div>
+
+
+
+
+
+<div id="gNavi">
+
+
+<ul class="clearfix">
+<li class="naviTop"><a href="/toukei/info/index.htm"><img src="/toukei/common2018/img/gnavi-toppage.gif" alt="トップページ" width="160" height="40" class="imgover" /></a></li>
+<li><a href="/toukei/srch/index.htm"><img src="/toukei/common2018/img/gnavi-search.gif" alt="貿易統計検索ページ" width="164" height="40" class="imgover" /></a></li>
+<li><a href="/toukei/info/tsdl.htm"><img src="/toukei/common2018/img/gnavi-statistic-list.gif" alt="統計表一覧" width="164" height="40" class="imgover" /></a></li>
+<li><a href="/toukei/shinbun/happyou.htm"><img src="/toukei/common2018/img/gnavi-pr.gif" alt="報道発表資料" width="164" height="40" class="imgover" /></a></li>
+<li><a href="/toukei/sankou/howto/faq.htm"><img src="/toukei/common2018/img/gnavi-faq.gif" alt="よくある質問" width="164" height="40" class="imgover" /></a></li>
+<li><a href="/index.htm"><img src="/toukei/common2018/img/gnavi-customs.gif" alt="税関ホームページ" width="164" height="40" class="imgover" /></a></li>
+</ul>
+
+
+<!--=========== /gNavi ============--></div>
+
+<a name="skipmain" id="skipmain" title="ここから本文です"><!-- content of page --></a>
+
+<div class="readBlock">
+	<p>日本の貿易統計（日本から外国への輸出及び外国から日本への輸入についての統計）のデータなどを提供しています。</p>
+</div>
+
+<div id="contentsArea" class="clearfix">
+
+<div id="topMain">
+
+
+
+
+
+
+
+<div class="commonFrame">
+<div class="cmnBg">
+<h2 class="clearfix"><span class="cmnRss">新着情報</span></h2>
+<div class="cmnInner pb05">
+
+<div class="newsList">
+<ul>
+
+
+
+<li><dl class="clearfix"><dt><span class="newsDate">11月27日</span></dt><dd><a href="../latest/index.htm">令和8年11月上旬分速報発表</a></dd></dl></li><li><dl class="clearfix"><dt><span class="newsDate">11月06日</span></dt><dd><a href="../sankou/sonotai/20261106.html">貿易統計ホームページにおける公表形式の変更について</a></dd></dl></li><li><dl class="clearfix"><dt><span class="newsDate">08月07日</span></dt><dd><a href="../sankou/sonotai/oj20260730.html">（更新）貿易統計におけるASEANの貿易指数について</a></dd></dl></li><li><dl class="clearfix"><dt><span class="newsDate">07月30日</span></dt><dd><a href="../sankou/sonotai/20260730.html">財務省貿易統計の令和8年6月分（e-Stat掲載）の一部掲載の遅延解消について</a></dd></dl></li>
+
+
+
+
+
+
+</ul>
+</div>
+
+<div class="moreNews clearfix"><p class="floatright"><a href="/toukei/info/news.htm">過去の新着情報一覧へ</a></p></div>
+
+<!-- /cmnInner --></div>
+<!-- /cmnBg --></div>
+<!--=========== /commonFrame =========--></div>
+
+
+<div class="commonFrame">
+<div class="cmnBg">
+<h2><span>報道発表</span></h2>
+<div class="cmnInner">
+
+
+<p style="margin-left: 30px;">令和8年10月の貿易総額（速報値）<a href="/toukei/latest/index.htm">詳細な資料はこちら</a></p>
+<ul style="list-style-type: disc;">
+<ul style="list-style-type: disc; text-align: right;">
+<li style="text-align: left;">輸出額&nbsp; &nbsp; &nbsp; 11兆7,688億円（前年同月比　　20.5％）</li>
+<li style="text-align: left;">輸入額&nbsp; &nbsp; &nbsp; 12兆2,453億円（前年同月比　&nbsp; &nbsp;21.6％）</li>
+<li style="text-align: left;">差引額　&nbsp; ▲4,765億円</li>
+</ul>
+</ul>
+<p>&nbsp;</p>
+<p style="margin-left: 30px;">次回公表予定日　12月16日</p>
+<p style="margin-left: 30px;"><a href="/toukei/calendar/calend.htm">詳細な公表予定日はこちら</a></p>
+
+
+<!-- /cmnInner --></div>
+<!-- /cmnBg --></div>
+<!--=========== /commonFrame =========--></div>
+
+
+
+<div class="pickup">
+<div class="pickupBg">
+<h2><span>ピックアップ</span></h2>
+
+<div class="pickupInner clearfix">
+
+
+<div class="pickupLeft"><!-- pickupBox -->
+<div class="pickupBox">
+<div class="pickupBoxLine clearfix">
+<h3>統計の概要</h3>
+<ul>
+<li><a href="/toukei/sankou/howto/gaiyou.htm">統計の目的</a></li>
+<li><a href="https://www.customs.go.jp/kaisei/zeikantsutatsu/kihon/TU-S59k1048.pdf">外国貿易等に関する統計基本通達</a></li>
+</ul>
+</div>
+</div>
+<!-- /pickupBox --><!-- pickupBox -->
+<div class="pickupBox">
+<div class="pickupBoxLine clearfix">
+<h3>貿易統計検索</h3>
+<div class="inner">
+<h4>検索ページ</h4>
+<ul>
+<li>
+<h5><a href="/toukei/search/futsu1.htm">普通貿易統計</a></h5>
+<ul class="listItem">
+<li><a title="新しいウィンドウを開きます" href="https://www.customs.go.jp/toukei/srch/index.htm?M=23&P=0" target="_blank" rel="noopener">国別総額表</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif"></li>
+<li><a title="新しいウィンドウを開きます" href="https://www.customs.go.jp/toukei/srch/index.htm?M=29&P=0" target="_blank" rel="noopener">統計品別表</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif"></li>
+<li><a title="新しいウィンドウを開きます" href="https://www.customs.go.jp/toukei/srch/index.htm?M=01&P=0" target="_blank" rel="noopener">品別国別表</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif"></li>
+</ul>
+</li>
+</ul>
+<p><a href="/toukei/srch/index.htm">他の統計表で検索したい場合はこちら</a></p>
+<p><a href="/toukei/sankou/corr/seigo_futsuu.htm">正誤情報</a></p>
+<ul>
+<li><a href="/toukei/search/tokusyu.htm">特殊貿易統計</a></li>
+<li><a href="/toukei/search/senkou.htm">船舶・航空機統計</a></li>
+</ul>
+</div>
+</div>
+</div>
+<!-- /pickupBox --><!-- pickupBox -->
+<div class="pickupBox">
+<div class="pickupBoxLine clearfix">
+<h3>参考資料</h3>
+<ul>
+<li><a href="/toukei/suii/html/nenbet.htm">年別輸出入総額の推移表（1950年以降）</a></li>
+<li><a href="/toukei/suii/html/time.htm">輸出入額の推移（地域（国）別･主要商品別）（1979年以降）</a></li>
+<li><a href="/toukei/suii/index.htm">貿易統計過去データ（1970年～1987年）</a></li>
+<li><a href="../shinbun/tuukahappyou.html">貿易取引通貨別比率</a></li>
+<li><a href="/toukei/sankou/sonotai/sonota_shihyo.htm">その他統計指標</a></li>
+</ul>
+</div>
+</div>
+<!-- /pickupBox --><!-- pickupLeft --></div>
+
+
+<div class="pickupRight"><!-- pickupBox -->
+<div class="pickupBox">
+<div class="pickupBoxLine clearfix">
+<h3>各税関の貿易統計</h3>
+<ul>
+<li><a href="/hakodate/12toukei/index.html">函館</a>、<a href="/tokyo/etu/index.htm">東京</a>、<a href="/yokohama/toukei/info.htm">横浜</a>、<a href="/nagoya/boueki/index.htm">名古屋</a>、<a href="/osaka/toukei/index.html">大阪</a>、<a href="/kobe/boueki/00boueki_top.htm">神戸</a>、<a href="/moji/moji_toukei/bussi.html">門司</a>、<a href="/nagasaki/toukei/nagasaki_top.htm">長崎</a>、<a href="/okinawa/07_tokei/index.htm">沖縄</a></li>
+</ul>
+</div>
+</div>
+<!-- pickupBox -->
+<div class="pickupBox">
+<div class="pickupBoxLine clearfix">
+<h3>参考情報</h3>
+<ul>
+<li><a href="/tetsuzuki/kawase/index.htm">外国為替相場</a></li>
+<li><a href="/tariff/kaisetu/index.htm">関税率表解説・分類例規</a></li>
+<li><a href="/kyotsu/yogosyu.htm">税関関係用語集</a></li>
+</ul>
+</div>
+</div>
+<!-- pickupBox -->
+<div class="pickupBox">
+<div class="pickupBoxLine clearfix">
+<h3>貿易統計関連リンク</h3>
+<ul>
+<li><a title="新しいウィンドウを開きます" href="http://www.mof.go.jp/international_policy/reference/balance_of_payments/index.htm" target="_blank" rel="noopener">対外の貸借と国際収支〔国際収支統計〕</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif">（財務省）</li>
+<li><a title="新しいウィンドウを開きます" href="http://www.boj.or.jp/statistics/br/index.htm/" target="_blank" rel="noopener">日銀統計〔国際収支、実質輸出入〕</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif"><br>（日本銀行）</li>
+<li><a title="新しいウィンドウを開きます" href="http://www5.cao.go.jp/keizai/index.html" target="_blank" rel="noopener">経済政策〔月例経済報告、景気動向等〕</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif">（内閣府）</li>
+<li><a title="新しいウィンドウを開きます" href="http://www.maff.go.jp/j/tokei/index.html" target="_blank" rel="noopener">農林水産統計〔農林水産物の輸出入等〕</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif">（農林水産省）</li>
+<li><a title="新しいウィンドウを開きます" href="http://www.meti.go.jp/statistics/index.html" target="_blank" rel="noopener">経済産業省所管統計</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif">（経済産業省）</li>
+<li><a title="新しいウィンドウを開きます" href="http://www.stat.go.jp/" target="_blank" rel="noopener">統計局〔各種統計〕</a><img width="16" height="16" class="fileIcon" alt="" src="/common/img/parts-open-window.gif">（総務省）</li>
+</ul>
+</div>
+</div>
+<!-- /pickupBox --><!-- pickupRight --></div>
+
+
+<!-- /pickupInner --></div>
+<!-- /pickupBg --></div>
+<!--=========== /pickup ==============--></div>
+
+
+
+
+<!--=========== /main ================--></div>
+
+
+<div id="sideNavi">
+
+
+<div class="subMenu">
+<div class="subMenuInner">
+<div class="subMenuTitle"><h2 class="iconEtc"><span>各種コード</span></h2></div>
+<ul>
+<li><a href="/yusyutu/index.htm">輸出統計品目表</a></li>
+<li><a href="/tariff/index.htm">輸入統計品目表<br />（実行関税率表）</a></li>
+<li><a href="/toukei/sankou/code/code.htm#gaikyou">概況品コード</a></li>
+<li><a href="/toukei/sankou/dgorder/a1.htm">統計国名符号表</a></li>
+<li><a href="/toukei/sankou/code/code.htm#tokusyu">その他のコード</a></li>
+</ul>
+<!-- /subMenuInner --></div>
+<!--=========== /subMenu ==========--></div>
+
+<div class="subMenu">
+<div class="subMenuInner">
+<div class="subMenuTitle"><h2 class="iconPolicy"><span>貿易統計ホ-ムペ-ジの使い方</span></h2></div>
+<ul>
+<li><a href="/toukei/sankou/howto/krei.htm">検索機能の使い方</a></li>
+<li><a href="/toukei/sankou/howto/riyou.htm">利用上の注意</a></li>
+</ul>
+<!-- /subMenuInner --></div>
+<!--=========== /subMen ==========--></div>
+
+<div class="subMenu">
+<div class="subMenuInner">
+<div class="subMenuTitle"><h2 class="iconContactus"><span>お問合せ</span></h2></div>
+<ul>
+<li><a href="/toukei/info/contac.htm">お問合せについて</a></li>
+<li><a href="/toukei/sankou/eturan/eturan2.htm">統計閲覧場所のご案内</a></li>
+</ul>
+<!-- /subMenuInner --></div>
+<!--=========== /subMen ==========--></div>
+
+
+<!--=========== /sideNavi ==========--></div>
+
+
+<!--=========== /contents =========--></div>
+
+
+<div id="pageNavitop">
+<div class="clearfix">
+	<p class="pcTop"><a href="#blockskip" class="topofpage">ページの先頭へ</a></p>
+	<p class="spTop"><a href="#spTop" class="topofpage">ページの先頭へ</a></p>
+</div>
+<!--=========== /pageNavi =========--></div>
+
+
+
+
+<div id="foot">
+<div class="footNavi">
+<ul>
+<li><a href="/copyright.htm">著作権等</a></li>
+<li><a href="/indemnity.htm">免責事項</a></li>
+<li><a href="/news/kojinjoho.htm">プライバシーポリシー</a></li>
+<li><a href="/kyotsu/accessibility.htm">ウェブアクセシビリティ方針</a></li>
+<li><a href="/kyotsu/faq.htm">よくある質問</a></li>
+<li><a href="/question1.htm">お問合せ</a></li>
+</ul>
+<!-- /footNavi --></div>
+
+<div class="add">
+<address><span>〒100-8940&nbsp;東京都千代田区霞が関3-1-1（財務省関税局）</span><a href="/kyotsu/map/kyoku/kanzeikyoku_m.htm"><img src="/toukei/common2018/img/foot-btn-map.gif" alt="財務省案内図" width="112" height="19" /></a></address>
+<p><span lang="en" xml:lang="en">Copyright(C)</span>&nbsp;財務省</p>
+<!-- /add --></div>
+
+<!--=========== /foot =============--></div>
+
+
+<!--=========== /container ========--></div>
+</body>
+</html>
+<!--iSign_HMAC_AES_SHA1-BEGIN:6D523747C5FDCFBF1567193A8FDBE937DF4991610633E25CEABEDA26F880363C:iSign_HMAC_AES_SHA1-END-->

@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+export TZ=Europe/Zurich
+cd "$(git rev-parse --show-toplevel)"
+python3 -m collectors check-tz

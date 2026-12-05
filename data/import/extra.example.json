@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "note": "Same event schema as data/seed_events.json. Load with: python3 -m collectors import --file data/import/extra.example.json — rows go to the review queue only.",
+  "events": []
+}
