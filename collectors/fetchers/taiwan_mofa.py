@@ -59,7 +59,7 @@ def run() -> tuple[list[dict], dict]:
                 "published_at": pub,
                 "quote": quote,
                 "title": {
-                    "ja": f"台湾外交部：{clip(title, 80)}（台方表态）",
+                    "ja": f"台湾外交部：{clip(title, 80)}（台湾側の公式立場）",
                     "en": f"Taiwan MOFA: {clip(title, 80)} (Taiwan statement)",
                     "zh-Hant": f"臺灣外交部：{clip(title, 80)}（台方表態）",
                 },

@@ -52,7 +52,7 @@ def run() -> tuple[list[dict], dict]:
                 "published_at": published,
                 "quote": quote,
                 "title": {
-                    "ja": f"農水省：対華の輸入規制ページ（{published}、日方表态）",
+                    "ja": f"農水省：対華の輸入規制ページ（{published}、日本側の公式立場）",
                     "en": f"Japan MAFF: PRC import-restriction page ({published}, Japan statement)",
                     "zh-Hant": f"日本農林水產省：對華輸入規制頁（{published}、日方表態）",
                 },

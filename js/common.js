@@ -60,6 +60,7 @@ function obsFromGrade(g) {
 
 const INDEX_MAX = 100;
 const OBS_LEVEL_MAX = 4;
+const CONFIDENCE_MAX = 90;
 
 function heatBucket(magnitude) {
   const m = Number(magnitude);
@@ -137,4 +138,14 @@ function safeUrl(url) {
     if (u.protocol === "http:" || u.protocol === "https:") return u.href;
   } catch (e) { /* ignore */ }
   return null;
+}
+
+function fillMsg(key, n) {
+  return t(key).replace("{n}", String(n));
+}
+
+function sourceFieldLabel(kind, value) {
+  const key = kind + "_" + (value || "");
+  const label = t(key);
+  return label && label !== key ? label : (value || "");
 }

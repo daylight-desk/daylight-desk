@@ -33,7 +33,7 @@ def parse_page(url: str, html: str) -> dict | None:
         return None
     quote = clip(m.group(0), 500)
     title = {
-        "ja": f"台湾国防部：共機{aircraft}架次、共艦{ships}艘（{published}、台方表态）",
+        "ja": f"台湾国防部：共機{aircraft}架次、共艦{ships}艘（{published}、台湾側の公式立場）",
         "en": f"Taiwan MND: {aircraft} PLA aircraft sorties, {ships} PLAN ships ({published}, Taiwan statement)",
         "zh-Hant": f"臺灣國防部：共機{aircraft}架次、共艦{ships}艘（{published}、台方表態）",
     }

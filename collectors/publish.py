@@ -23,6 +23,7 @@ from collectors.timeutil import (
     rewrite_obj_timestamps,
     source_date_label,
 )
+from collectors.titles import FEED_LANGS, polish_titles, short_title
 from collectors.validate import Reject, validate_event
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -66,6 +67,7 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
         event = attach_source_zones(rewrite_obj_timestamps(event))
         event.pop("draft_note", None)
         event.pop("needs_human_review", None)
+        event = polish_titles(event)
         accepted.append(event)
 
     accepted.sort(key=lambda e: (e.get("occurred_at") or "", e.get("id") or ""), reverse=True)
@@ -91,7 +93,7 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
         "disclaimer": (
             "Every published event cites an official government URL. Japan, Taiwan and "
             "United States records are primary evidence. PRC government texts are labelled "
-            "中方表态 / PRC statement and are not treated as verified facts. "
+            "China's own stated position (PRC statement) and are not treated as verified facts. "
             "Numbers appear in a verbatim quote from that source. The index measures "
             "recorded official evidence, not intent or truth. v1 covers China→Japan and "
             "China→Taiwan only. Government data keeps each source's own terms "
@@ -184,6 +186,7 @@ def _write_sources_json(events: list[dict]) -> None:
         rows.append(
             {
                 "id": spec["id"],
+                "collector": spec["collector"],
                 "name": spec["name"],
                 "url": spec["url"],
                 "group": spec["country"] if spec["country"] != "china" else "china_stated_position",
@@ -220,7 +223,66 @@ def _write_sources_json(events: list[dict]) -> None:
     )
 
 
-def _rss_wrap(title: str, link: str, description: str, items: list[str]) -> str:
+FEED_CHANNEL = {
+    "ja": {
+        "events_title": f"圧力モニター（{EDITORIAL['ja']}）",
+        "weekly_title": f"圧力モニター 週次要約（{EDITORIAL['ja']}）",
+        "events_desc": (
+            f"編集：{EDITORIAL['ja']}。第1版は中→日と中→台のみ。"
+            f"日本・台湾・米国政府の一次公表に基づく観測記録。通知は本サイトとRSSのみ。"
+            f"訂正：{CORRECTIONS_CONTACT}"
+        ),
+        "weekly_desc": (
+            f"編集：{EDITORIAL['ja']}。週次要約。RSSを自分でメールに変換できる。"
+            f"本サイトはメールを送らない。訂正：{CORRECTIONS_CONTACT}"
+        ),
+        "events_file": "feed.xml",
+        "weekly_file": "weekly.xml",
+    },
+    "zh-Hant": {
+        "events_title": f"壓力監測（{EDITORIAL['zh-Hant']}）",
+        "weekly_title": f"壓力監測 每週摘要（{EDITORIAL['zh-Hant']}）",
+        "events_desc": (
+            f"編輯：{EDITORIAL['zh-Hant']}。第1版僅涵蓋中→日與中→臺。"
+            f"依據日本、臺灣與美國政府一次公布的觀測紀錄。通知僅在本站與RSS。"
+            f"更正：{CORRECTIONS_CONTACT}"
+        ),
+        "weekly_desc": (
+            f"編輯：{EDITORIAL['zh-Hant']}。每週摘要。可自行將RSS轉成郵件。"
+            f"本站不寄送郵件。更正：{CORRECTIONS_CONTACT}"
+        ),
+        "events_file": "feed-zh-Hant.xml",
+        "weekly_file": "weekly-zh-Hant.xml",
+    },
+    "en": {
+        "events_title": f"Pressure Monitor ({EDITORIAL['en']})",
+        "weekly_title": f"Pressure Monitor weekly summary ({EDITORIAL['en']})",
+        "events_desc": (
+            f"Edited by {EDITORIAL['en']}. Version 1 covers China→Japan and China→Taiwan only. "
+            f"A record of official publications by the governments of Japan, Taiwan and the United States. "
+            f"Notices appear only on this site and in RSS. Corrections: {CORRECTIONS_CONTACT}"
+        ),
+        "weekly_desc": (
+            f"Edited by {EDITORIAL['en']}. Weekly summary. You can turn the RSS feed into email yourself. "
+            f"This site does not send email. Corrections: {CORRECTIONS_CONTACT}"
+        ),
+        "events_file": "feed-en.xml",
+        "weekly_file": "weekly-en.xml",
+    },
+}
+
+DIR_CAT = {
+    "china_taiwan": {"ja": "中 → 台", "en": "China → Taiwan", "zh-Hant": "中 → 臺"},
+    "china_japan": {"ja": "中 → 日", "en": "China → Japan", "zh-Hant": "中 → 日"},
+}
+DOM_CAT = {
+    "military": {"ja": "軍事", "en": "Military", "zh-Hant": "軍事"},
+    "economic": {"ja": "経済", "en": "Economic", "zh-Hant": "經濟"},
+    "opinion": {"ja": "世論／情報", "en": "Opinion / information", "zh-Hant": "輿論／資訊"},
+}
+
+
+def _rss_wrap(title: str, link: str, description: str, items: list[str], language: str) -> str:
     body = "\n".join(items)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
@@ -229,7 +291,7 @@ def _rss_wrap(title: str, link: str, description: str, items: list[str]) -> str:
     <link>{escape(link)}</link>
     <description>{escape(description)}</description>
     <copyright>{escape(COPYRIGHT_LINE)}</copyright>
-    <language>ja</language>
+    <language>{escape(language)}</language>
     <lastBuildDate>{escape(now_rfc2822())}</lastBuildDate>
 {body}
   </channel>
@@ -237,64 +299,57 @@ def _rss_wrap(title: str, link: str, description: str, items: list[str]) -> str:
 """
 
 
+def _event_link(event: dict) -> str:
+    for src in event.get("sources") or []:
+        if src.get("role") == "primary" and src.get("url"):
+            return src.get("url") or ""
+    for src in event.get("sources") or []:
+        if src.get("role") == "china_stated_position" and src.get("url"):
+            return src.get("url") or ""
+    return ""
+
+
 def _write_rss(events: list[dict]) -> None:
-    items = []
-    for event in events:
-        title = (event.get("title") or {}).get("ja") or (event.get("title") or {}).get("en") or event.get("id")
-        link = ""
-        for src in event.get("sources") or []:
-            if src.get("role") in ("primary", "china_stated_position") and src.get("url"):
-                link = src.get("url") or ""
-                if src.get("role") == "primary":
-                    break
-        summary = escape((event.get("summary") or {}).get("ja") or (event.get("summary") or {}).get("en") or "")
-        pub = source_date_label(event.get("occurred_at") or "", event.get("occurred_at_zone") or "")
-        items.append(
-            f"""    <item>
+    for lang in FEED_LANGS:
+        meta = FEED_CHANNEL[lang]
+        items = []
+        for event in events:
+            title = short_title(event, lang)
+            summary = escape((event.get("summary") or {}).get(lang) or (event.get("title") or {}).get(lang) or "")
+            pub = source_date_label(event.get("occurred_at") or "", event.get("occurred_at_zone") or "")
+            direction = DIR_CAT.get(event.get("direction") or "", {}).get(lang) or event.get("direction") or ""
+            domain = DOM_CAT.get(event.get("domain") or "", {}).get(lang) or event.get("domain") or ""
+            items.append(
+                f"""    <item>
       <title>{escape(title)}</title>
-      <link>{escape(link)}</link>
+      <link>{escape(_event_link(event))}</link>
       <guid isPermaLink="false">pressure-monitor:{escape(event.get('id') or '')}</guid>
       <pubDate>{escape(pub)}</pubDate>
-      <category>{escape(event.get('direction') or '')}</category>
-      <category>{escape(event.get('domain') or '')}</category>
+      <category>{escape(direction)}</category>
+      <category>{escape(domain)}</category>
       <description>{summary}</description>
     </item>"""
-        )
-    xml = _rss_wrap(
-        f"圧力モニター（{EDITORIAL['ja']}）",
-        "./",
-        (
-            f"編集：{EDITORIAL['ja']}（{EDITORIAL['en']}）。第1版は中→日と中→台のみ。"
-            f"日本・台湾・米国政府の一次公表に基づく観測記録。通知は本サイトとRSSのみ。"
-            f"訂正：{CORRECTIONS_CONTACT}"
-        ),
-        items,
-    )
-    (ROOT / "feed.xml").write_text(xml, encoding="utf-8")
+            )
+        xml = _rss_wrap(meta["events_title"], "./", meta["events_desc"], items, lang)
+        (ROOT / meta["events_file"]).write_text(xml, encoding="utf-8")
 
 
 def _write_weekly_rss(weekly: dict) -> None:
-    items = []
-    for week in weekly.get("weeks") or []:
-        title = (week.get("title") or {}).get("ja") or week.get("id")
-        summary = escape((week.get("summary") or {}).get("ja") or "")
-        end = date.fromisoformat(week["end"])
-        items.append(
-            f"""    <item>
+    for lang in FEED_LANGS:
+        meta = FEED_CHANNEL[lang]
+        items = []
+        for week in weekly.get("weeks") or []:
+            title = (week.get("title") or {}).get(lang) or week.get("id")
+            summary = escape((week.get("summary") or {}).get(lang) or "")
+            end = date.fromisoformat(week["end"])
+            items.append(
+                f"""    <item>
       <title>{escape(title)}</title>
       <link>./weekly.html#{escape(week.get('id') or '')}</link>
       <guid isPermaLink="false">pressure-monitor-week:{escape(week.get('id') or '')}</guid>
       <pubDate>{escape(week_end_rfc(end))}</pubDate>
       <description>{summary}</description>
     </item>"""
-        )
-    xml = _rss_wrap(
-        f"圧力モニター 週次要約（{EDITORIAL['ja']}）",
-        "./weekly.html",
-        (
-            f"編集：{EDITORIAL['ja']}（{EDITORIAL['en']}）。週次要約。RSSを自分でメールに変換できる。"
-            f"本サイトはメールを送らない。訂正：{CORRECTIONS_CONTACT}"
-        ),
-        items,
-    )
-    (ROOT / "weekly.xml").write_text(xml, encoding="utf-8")
+            )
+        xml = _rss_wrap(meta["weekly_title"], "./weekly.html", meta["weekly_desc"], items, lang)
+        (ROOT / meta["weekly_file"]).write_text(xml, encoding="utf-8")

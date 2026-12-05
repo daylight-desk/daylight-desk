@@ -1,7 +1,4 @@
 function card(title, persp) {
-  if (!persp || persp.status !== "found") {
-    return `<section class="card"><h3>${title}</h3><p class="missing">${t("none")}</p></section>`;
-  }
   const href = safeUrl(persp.url);
   return `<section class="card ${persp.label ? "china" : ""}">
     <h3>${title}</h3>
@@ -44,22 +41,32 @@ async function boot() {
       recordBits.push(`<span class="chip">${t("usG7")}</span>`);
     }
     const obs = event.observation_level || obsFromGrade(event.grade);
+    const usTitle = (event.tags || []).includes("g7") ? t("usG7") : t("united_states");
+    const sides = [
+      [t("japan"), p.japan],
+      [t("taiwan"), p.taiwan],
+      [usTitle, p.united_states],
+      [t("chinaLabel"), p.china_stated_position],
+    ];
+    const found = sides.filter(([, persp]) => persp && persp.status === "found");
+    const missing = sides.some(([, persp]) => !persp || persp.status !== "found");
+    const sideHtml = found.map(([title, persp]) => card(title, persp)).join("");
+    const rest = missing ? `<p class="other-sides">${t("otherSides")}</p>` : "";
+    const conf = event.confidence_score
+      ? `<span class="chip metric-chip">${t("confidence")} ${formatScale(event.confidence_score, CONFIDENCE_MAX)} ${metricHint("confidence-hint", t("confidenceHelp"))}</span>`
+      : "";
+    const levelChip = event.score_eligible === false || !event.grade
+      ? ""
+      : `<span class="chip metric-chip ${obsClass(obs)}">${t("eventLevel")} ${formatScale(obs, OBS_LEVEL_MAX)} ${metricHint("event-level-hint", t("eventLevelHelp"))}</span>`;
     root.innerHTML = `
       <p class="brand-kicker">${t("dir_" + event.direction)} · ${t("domain_" + event.domain)} · ${formatSourceDate(event.occurred_at, event.occurred_at_zone)}</p>
       <h2>${locText(event.title)}</h2>
       ${titleMark ? `<p class="meta origin-mark">${titleMark}</p>` : ""}
       <p>${locText(event.summary)}</p>
       ${summaryMark ? `<p class="meta origin-mark">${summaryMark}</p>` : ""}
-      <p>${recordBits.join(" ")}
-         ${event.confidence_score ? `<span class="chip">${t("confidence")} ${event.confidence_score}</span>` : ""}
-         ${event.indicator ? `<span class="chip">${indicatorLabel(event.indicator)}</span>` : ""}
-         ${event.score_eligible === false || !event.grade ? "" : `<span class="chip ${obsClass(obs)}">${obsLabel(obs)}</span>`}</p>
-      <div class="perspectives">
-        ${card(t("japan"), p.japan)}
-        ${card(t("taiwan"), p.taiwan)}
-        ${card((event.tags || []).includes("g7") ? t("usG7") : t("united_states"), p.united_states)}
-        ${card(t("chinaLabel"), p.china_stated_position)}
-      </div>
+      <div class="event-chips">${recordBits.join(" ")}${conf}${event.indicator ? `<span class="chip">${indicatorLabel(event.indicator)}</span>` : ""}${levelChip}</div>
+      <div class="perspectives">${sideHtml}</div>
+      ${rest}
       ${primaries.length ? `<h2>${t("sources")}</h2><ul>${primaries.map(srcLine).join("")}</ul>` : ""}
       ${chinaSrcs.length ? `<h2>${t("chinaLabel")}</h2><ul>${chinaSrcs.map(srcLine).join("")}</ul>` : ""}
       ${otherSrcs.length ? `<ul>${otherSrcs.map(srcLine).join("")}</ul>` : ""}
@@ -77,6 +84,7 @@ async function boot() {
           : ""
       }
     `;
+    bindHintButtons(root);
   };
   draw();
   document.addEventListener("pm-lang", draw);

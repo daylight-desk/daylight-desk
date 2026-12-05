@@ -1,4 +1,4 @@
-"""CN-03 Taiwan Affairs Office press conferences. Labelled 中方表态 / PRC statement."""
+"""CN-03 Taiwan Affairs Office press conferences. Labelled as a PRC statement."""
 
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ def parse_article(url: str, html: str) -> dict | None:
         idx = text.find("两岸")
     quote = clip(text, 500, start=max(0, idx))
     title = {
-        "ja": f"中方表态：国台办新闻发布会（{published}）",
+        "ja": f"中国側の公式立場：国務院台湾弁公室の記者会見（{published}）",
         "en": f"PRC statement: TAO press conference ({published})",
         "zh-Hant": f"中方表態：國台辦新聞發布會（{published}）",
     }

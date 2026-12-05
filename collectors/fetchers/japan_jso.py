@@ -27,7 +27,7 @@ def parse_pdf_text(url: str, text: str) -> dict | None:
         return None
     quote = clip(text, 700)
     title = {
-        "ja": f"統幕：中国{'軍機' if kind == 'air' else '艦艇'}の動向（{published}、日方表态）",
+        "ja": f"統幕：中国{'軍機' if kind == 'air' else '艦艇'}の動向（{published}、日本側の公式立場）",
         "en": f"Japan Joint Staff: PRC {'aircraft' if kind == 'air' else 'naval'} activity ({published}, Japan statement)",
         "zh-Hant": f"日本統合幕僚監部：中國{'軍機' if kind == 'air' else '艦艇'}動向（{published}、日方表態）",
     }

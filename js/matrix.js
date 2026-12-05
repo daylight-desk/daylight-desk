@@ -34,6 +34,14 @@ function renderMatrix() {
       renderAll();
     });
   });
+  let note = document.getElementById("matrix-legend");
+  if (!note) {
+    note = document.createElement("p");
+    note.id = "matrix-legend";
+    note.className = "matrix-legend";
+    root.insertAdjacentElement("afterend", note);
+  }
+  note.textContent = t("matrixLegend");
 }
 
 function renderIndicators() {
@@ -41,26 +49,12 @@ function renderIndicators() {
   const status = currentIndicators(DATA.events, SCORES.as_of);
   box.innerHTML = INDICATORS.map(([id]) => {
     const g = status[id];
-    const when = g.date ? ` · ${g.date}` : "";
-    return `<div class="ind"><div class="${obsClass(g.level)}">${obsLabel(g.level)}</div><div>${indicatorLabel(id)}</div><div class="meta">${when}</div></div>`;
+    const empty = !g.date;
+    const when = empty ? t("evidenceNone") : g.date;
+    return `<div class="ind"><div class="${obsClass(g.level)}">${t("obsLevel")} ${formatScale(g.level || 1, OBS_LEVEL_MAX)}</div><div>${indicatorLabel(id)}</div><div class="meta">${when}</div></div>`;
   }).join("");
 }
 
-function renderGeo() {
-  const el = document.getElementById("geo-note");
-  if (!el) return;
-  el.innerHTML = `
-    <div class="map-layer">
-      <div class="map-layer-label">${t("geoLayer")}</div>
-      <div class="map-layer-canvas" aria-hidden="true"></div>
-    </div>
-    <div class="map-legend">
-      <div class="map-legend-k">${t("geoLegendLabel")}</div>
-      <div>${t("islandsTriple")}</div>
-      <div class="map-legend-note">${t("islandsAlso")}</div>
-      <div class="map-legend-note">${t("geoLegendNote")}</div>
-    </div>`;
-}
 
 function renderDetail() {
   const cell = cellOf(SCORES, selected.direction, selected.domain);
@@ -231,7 +225,6 @@ function renderNoticesStrip() {
 function renderAll() {
   document.getElementById("asof").textContent = `${t("asOf")} ${formatAsOf(SCORES.as_of, SCORES.as_of_timezone || DATA.as_of_timezone)} · ${t("updated")} ${formatSiteStamp(DATA.updated_at)}`;
   renderNoticesStrip();
-  renderGeo();
   renderMatrix();
   renderIndicators();
   renderDetail();

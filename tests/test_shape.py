@@ -44,7 +44,7 @@ class ShapeTests(unittest.TestCase):
             }
         )
         self.assertTrue(event["allow_china_position_record"])
-        self.assertIn("中方表态", event["title"]["ja"])
+        self.assertIn("中国側の公式立場", event["title"]["ja"])
         validate_event(event)
 
     def test_dimension_copies_through(self):

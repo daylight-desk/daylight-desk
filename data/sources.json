@@ -6,7 +6,7 @@
     "zh-Hant": "Daylight Desk"
   },
   "copyright": "© Daylight Desk",
-  "updated_at": "2026-12-05T20:15:25+01:00",
+  "updated_at": "2026-12-05T20:53:34+01:00",
   "timezone": "Europe/Zurich",
   "total": 11,
   "groups": {
@@ -17,6 +17,7 @@
   "sources": [
     {
       "id": "TW-01",
+      "collector": "taiwan_mnd",
       "name": {
         "ja": "台湾国防部 即時軍事動態",
         "en": "Taiwan MND PLA activities",
@@ -33,6 +34,7 @@
     },
     {
       "id": "JP-05",
+      "collector": "japan_jcg",
       "name": {
         "ja": "海上保安庁 当該諸島周辺の動向",
         "en": "Japan Coast Guard waters around the islands",
@@ -49,6 +51,7 @@
     },
     {
       "id": "JP-03",
+      "collector": "japan_jso",
       "name": {
         "ja": "統合幕僚監部 報道発表",
         "en": "Japan Joint Staff Office press releases",
@@ -65,6 +68,7 @@
     },
     {
       "id": "TW-04",
+      "collector": "taiwan_cga",
       "name": {
         "ja": "台湾海巡署 海巡新聞",
         "en": "Taiwan Coast Guard news",
@@ -81,6 +85,7 @@
     },
     {
       "id": "JP-08",
+      "collector": "japan_maff",
       "name": {
         "ja": "農林水産省 対華規制ページ",
         "en": "Japan MAFF pages on PRC import rules",
@@ -97,6 +102,7 @@
     },
     {
       "id": "TW-05",
+      "collector": "taiwan_mofa",
       "name": {
         "ja": "台湾外交部 声明及び応答",
         "en": "Taiwan MOFA statements",
@@ -113,6 +119,7 @@
     },
     {
       "id": "JP-09",
+      "collector": "japan_customs",
       "name": {
         "ja": "財務省貿易統計",
         "en": "Japan Customs trade statistics",
@@ -129,6 +136,7 @@
     },
     {
       "id": "TW-08-alt",
+      "collector": "taiwan_mof",
       "name": {
         "ja": "台湾財政部 輸出貿易値 CSV",
         "en": "Taiwan MOF export-value CSV",
@@ -145,8 +153,9 @@
     },
     {
       "id": "CN-01",
+      "collector": "china_mfa",
       "name": {
-        "ja": "中国外交部 例行记者会（中方表态）",
+        "ja": "中国外交部 定例記者会見（中国側の公式立場）",
         "en": "PRC MFA regular press conference (PRC statement)",
         "zh-Hant": "中國外交部例行記者會（中方表態）"
       },
@@ -161,8 +170,9 @@
     },
     {
       "id": "CN-03",
+      "collector": "china_tao",
       "name": {
-        "ja": "国台办 新闻发布会（中方表态）",
+        "ja": "国務院台湾弁公室 記者会見（中国側の公式立場）",
         "en": "TAO press conference (PRC statement)",
         "zh-Hant": "國台辦新聞發布會（中方表態）"
       },
@@ -177,8 +187,9 @@
     },
     {
       "id": "CN-04",
+      "collector": "china_mofcom",
       "name": {
-        "ja": "商務部 新闻发布（中方表态）",
+        "ja": "商務部 報道発表（中国側の公式立場）",
         "en": "PRC MOFCOM news (PRC statement)",
         "zh-Hant": "商務部新聞發布（中方表態）"
       },

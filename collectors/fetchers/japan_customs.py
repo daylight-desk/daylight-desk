@@ -50,7 +50,7 @@ def run() -> tuple[list[dict], dict]:
             "published_at": published,
             "quote": quote if "貿易" in quote or "統計" in quote else clip(text, 500),
             "title": {
-                "ja": f"財務省貿易統計：{month_label}（日方表态）",
+                "ja": f"財務省貿易統計：{month_label}（日本側の公式立場）",
                 "en": f"Japan Customs trade statistics: {month_label} (Japan statement)",
                 "zh-Hant": f"日本財務省貿易統計：{month_label}（日方表態）",
             },

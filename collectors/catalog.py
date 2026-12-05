@@ -124,7 +124,7 @@ SOURCES = [
         "collector": "china_mfa",
         "country": "china",
         "name": {
-            "ja": "中国外交部 例行记者会（中方表态）",
+            "ja": "中国外交部 定例記者会見（中国側の公式立場）",
             "en": "PRC MFA regular press conference (PRC statement)",
             "zh-Hant": "中國外交部例行記者會（中方表態）",
         },
@@ -138,7 +138,7 @@ SOURCES = [
         "collector": "china_tao",
         "country": "china",
         "name": {
-            "ja": "国台办 新闻发布会（中方表态）",
+            "ja": "国務院台湾弁公室 記者会見（中国側の公式立場）",
             "en": "TAO press conference (PRC statement)",
             "zh-Hant": "國台辦新聞發布會（中方表態）",
         },
@@ -152,7 +152,7 @@ SOURCES = [
         "collector": "china_mofcom",
         "country": "china",
         "name": {
-            "ja": "商務部 新闻发布（中方表态）",
+            "ja": "商務部 報道発表（中国側の公式立場）",
             "en": "PRC MOFCOM news (PRC statement)",
             "zh-Hant": "商務部新聞發布（中方表態）",
         },

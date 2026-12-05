@@ -5,12 +5,9 @@ from __future__ import annotations
 from collectors.schema import MASTER_LANG, TEXT_ORIGIN, event_id, is_china_position_url, is_primary_url
 from collectors.textutil import clip
 from collectors.timeutil import SEED_STAMP, zone_for_country
+from collectors.titles import STANCE, polish_titles
 
-PRC_LABEL = {
-    "ja": "中方表态",
-    "en": "PRC statement",
-    "zh-Hant": "中方表態",
-}
+PRC_LABEL = STANCE["china"]
 
 
 def _loc(text: str, *, ja: str | None = None, en: str | None = None, zh: str | None = None) -> dict:
@@ -167,4 +164,4 @@ def shape_event(cand: dict) -> dict | None:
         event["kind"] = cand["kind"]
     if cand.get("dimension"):
         event["dimension"] = cand["dimension"]
-    return event
+    return polish_titles(event)

@@ -24,15 +24,22 @@ function apply() {
       <td><a href="event.html?id=${encodeURIComponent(e.id)}">${locText(e.title)}</a></td>
       <td>${href ? `<a href="${href}" rel="noopener noreferrer">${src.publisher || ""}</a>` : ""}</td>
     </tr>`;
-  }).join("") || `<tr><td colspan="5">${t("empty")}</td></tr>`;
+  }).join("") || `<tr><td colspan="5">${t("listEmpty")}</td></tr>`;
   document.getElementById("count").textContent = String(rows.length);
 }
 
 function fillSelects() {
   const dir = document.getElementById("dir");
   const dom = document.getElementById("dom");
+  const cty = document.getElementById("cty");
   dir.innerHTML = `<option value="">${t("all")}</option>` + DIRS.map((d) => `<option value="${d}">${t("dir_" + d)}</option>`).join("");
   dom.innerHTML = `<option value="">${t("all")}</option>` + DOMS.map((d) => `<option value="${d}">${t("domain_" + d)}</option>`).join("");
+  if (cty) {
+    const cur = cty.value;
+    cty.innerHTML = `<option value="">${t("filterCountry")}</option>`
+      + ["japan", "taiwan", "united_states"].map((c) => `<option value="${c}">${t(c)}</option>`).join("");
+    cty.value = cur;
+  }
 }
 
 async function boot() {

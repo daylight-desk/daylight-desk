@@ -1,3 +1,12 @@
+function fetchReason(st) {
+  const http = st.http || [];
+  const robots = http.some((h) => h.skipped === "robots" || /robots/i.test(h.error || ""));
+  if (robots || st.status === "blocked") return robots ? t("fetchRobots") : t("statusBlocked");
+  if (st.status === "partial") return t("statusPartial");
+  if (st.status === "opened") return t("statusOpened");
+  return t("statusBlocked");
+}
+
 async function boot() {
   mountChrome("sources");
   const data = await loadJSON("data/sources.json");
@@ -22,32 +31,22 @@ async function boot() {
       united_states: t("united_states"),
       china_stated_position: t("prcStatement"),
     };
-    const statusLabel = (code) => {
-      if (code === "opened") return t("statusOpened");
-      if (code === "partial") return t("statusPartial");
-      return t("statusBlocked");
-    };
     document.getElementById("src").innerHTML = Object.keys(groups)
       .map((g) => {
         const cards = groups[g]
           .map((s) => {
             const href = safeUrl(s.url);
             const st = byId[s.id] || {};
-            const http = (st.http || [])
-              .slice(0, 6)
-              .map((h) => {
-                const code = h.status == null ? "—" : h.status;
-                return `<li>${code} ${h.bytes || 0}B ${h.error || ""}</li>`;
-              })
-              .join("");
-            const stance = s.role === "china_stated_position" ? `<p>${t("prcStatement")}</p>` : "";
+            const meta = [
+              sourceFieldLabel("sector", s.sector),
+              sourceFieldLabel("type", s.type),
+              sourceFieldLabel("role", s.role),
+            ].filter(Boolean).join(" · ");
             return `<div class="card">
               <h3>${locText(s.name)}</h3>
-              <p>${s.sector || ""} · ${s.type || ""} · ${s.role || ""} · ${statusLabel(st.status || s.status)}</p>
-              ${stance}
+              <p>${meta}</p>
+              <p>${fetchReason(st)}</p>
               ${href ? `<p><a href="${href}" rel="noopener noreferrer">${href}</a></p>` : ""}
-              <p>${t("httpEvidence")}</p>
-              <ul>${http || "<li>—</li>"}</ul>
             </div>`;
           })
           .join("");

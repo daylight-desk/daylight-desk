@@ -28,7 +28,7 @@ def parse_article(url: str, html: str) -> dict | None:
     idx = min((i for i in (text.find("日本"), text.find("台湾"), text.find("台灣")) if i >= 0), default=0)
     quote = clip(text, 500, start=idx)
     title = {
-        "ja": f"中方表态：商务部（{published}）",
+        "ja": f"中国側の公式立場：商務部（{published}）",
         "en": f"PRC statement: MOFCOM ({published})",
         "zh-Hant": f"中方表態：商務部（{published}）",
     }

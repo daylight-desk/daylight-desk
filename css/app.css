@@ -274,3 +274,26 @@ td .chip { white-space: nowrap; margin-top: 4px; }
   .metric-v { font-size: 22px; }
   .heat { gap: 2px; }
 }
+
+.matrix-legend { max-width: 920px; margin: 10px 0 0; font-size: 13px; color: var(--ink-soft); line-height: 1.45; }
+.event-chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; margin: 8px 0 16px; }
+.chip.metric-chip { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: 100%; }
+.chip.metric-chip .hint,
+.event-chips .hint {
+  flex-basis: 100%;
+  margin: 6px 0 0;
+  padding: 8px 10px;
+  border-left: 3px solid var(--accent);
+  background: var(--paper-2);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.45;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.other-sides { color: var(--ink-soft); font-size: 14px; margin: 8px 0 18px; }
+#health .perspectives { margin-top: 16px; }
+.formula { padding: 10px 12px; background: var(--paper-2); border-left: 3px solid var(--accent); font-size: 14px; }
+
+.matrix-how { max-width: 920px; margin: 0 0 12px; font-size: 14px; color: var(--ink); line-height: 1.5; }
+.place-note { margin: 10px 0 0; font-size: 12px; color: var(--ink-soft); line-height: 1.5; }

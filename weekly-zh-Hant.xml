@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>壓力監測 每週摘要（Daylight Desk）</title>
+    <link>./weekly.html</link>
+    <description>編輯：Daylight Desk。每週摘要。可自行將RSS轉成郵件。本站不寄送郵件。更正：daylight.editor@proton.me</description>
+    <copyright>© Daylight Desk</copyright>
+    <language>zh-Hant</language>
+    <lastBuildDate>Sat, 05 Dec 2026 20:53:34 +0100</lastBuildDate>
+    <item>
+      <title>2026年11月30日〜12月6日的每週摘要</title>
+      <link>./weekly.html#2026-W49</link>
+      <guid isPermaLink="false">pressure-monitor-week:2026-W49</guid>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0100</pubDate>
+      <description>中→日與中→臺已公布事件共30則。中 → 臺 · 軍事 9則。中 → 臺 · 輿論／資訊 3則。中 → 日 · 軍事 10則。中 → 日 · 經濟 4則。中 → 日 · 輿論／資訊 4則。</description>
+    </item>
+    <item>
+      <title>2026年11月23日〜11月29日的每週摘要</title>
+      <link>./weekly.html#2026-W48</link>
+      <guid isPermaLink="false">pressure-monitor-week:2026-W48</guid>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 +0100</pubDate>
+      <description>中→日與中→臺已公布事件共17則。中 → 臺 · 軍事 2則。中 → 日 · 軍事 11則。中 → 日 · 輿論／資訊 4則。</description>
+    </item>
+    <item>
+      <title>2026年11月16日〜11月22日的每週摘要</title>
+      <link>./weekly.html#2026-W47</link>
+      <guid isPermaLink="false">pressure-monitor-week:2026-W47</guid>
+      <pubDate>Sun, 22 Nov 2026 18:00:00 +0100</pubDate>
+      <description>中→日與中→臺已公布事件共12則。中 → 臺 · 軍事 2則。中 → 臺 · 輿論／資訊 2則。中 → 日 · 軍事 3則。中 → 日 · 經濟 1則。中 → 日 · 輿論／資訊 4則。</description>
+    </item>
+    <item>
+      <title>2026年11月9日〜11月15日的每週摘要</title>
+      <link>./weekly.html#2026-W46</link>
+      <guid isPermaLink="false">pressure-monitor-week:2026-W46</guid>
+      <pubDate>Sun, 15 Nov 2026 18:00:00 +0100</pubDate>
+      <description>中→日與中→臺已公布事件共18則。中 → 臺 · 軍事 5則。中 → 臺 · 經濟 1則。中 → 臺 · 輿論／資訊 2則。中 → 日 · 軍事 5則。中 → 日 · 經濟 1則。中 → 日 · 輿論／資訊 4則。</description>
+    </item>
+    <item>
+      <title>2026年11月2日〜11月8日的每週摘要</title>
+      <link>./weekly.html#2026-W45</link>
+      <guid isPermaLink="false">pressure-monitor-week:2026-W45</guid>
+      <pubDate>Sun, 08 Nov 2026 18:00:00 +0100</pubDate>
+      <description>中→日與中→臺已公布事件共16則。中 → 臺 · 軍事 5則。中 → 臺 · 輿論／資訊 3則。中 → 日 · 軍事 4則。中 → 日 · 經濟 2則。中 → 日 · 輿論／資訊 2則。</description>
+    </item>
+    <item>
+      <title>2026年10月26日〜11月1日的每週摘要</title>
+      <link>./weekly.html#2026-W44</link>
+      <guid isPermaLink="false">pressure-monitor-week:2026-W44</guid>
+      <pubDate>Sun, 01 Nov 2026 18:00:00 +0100</pubDate>
+      <description>中→日與中→臺已公布事件共22則。中 → 臺 · 軍事 3則。中 → 臺 · 輿論／資訊 1則。中 → 日 · 軍事 13則。中 → 日 · 輿論／資訊 5則。</description>
+    </item>
+    <item>
+      <title>2026年10月19日〜10月25日的每週摘要</title>
+      <link>./weekly.html#2026-W43</link>
+      <guid isPermaLink="false">pressure-monitor-week:2026-W43</guid>
+      <pubDate>Sun, 25 Oct 2026 18:00:00 +0100</pubDate>
+      <description>中→日與中→臺已公布事件共11則。中 → 臺 · 輿論／資訊 1則。中 → 日 · 軍事 4則。中 → 日 · 經濟 4則。中 → 日 · 輿論／資訊 2則。</description>
+    </item>
+    <item>
+      <title>2026年10月12日〜10月18日的每週摘要</title>
+      <link>./weekly.html#2026-W42</link>
+      <guid isPermaLink="false">pressure-monitor-week:2026-W42</guid>
+      <pubDate>Sun, 18 Oct 2026 18:00:00 +0200</pubDate>
+      <description>中→日與中→臺已公布事件共15則。中 → 臺 · 輿論／資訊 2則。中 → 日 · 軍事 7則。中 → 日 · 經濟 2則。中 → 日 · 輿論／資訊 4則。</description>
+    </item>
+  </channel>
+</rss>

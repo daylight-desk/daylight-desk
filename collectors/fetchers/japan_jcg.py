@@ -34,7 +34,7 @@ def parse_month(url: str, text: str, year: int, month: int) -> dict | None:
         quote += f"；領海侵入 {days_terr}日 のべ{ships_terr}隻"
     quote = clip(quote + " " + text, 400)
     title = {
-        "ja": f"海保：接続水域のべ{ships_contig}隻（{year}-{month:02d}、日方表态）",
+        "ja": f"海保：接続水域のべ{ships_contig}隻（{year}-{month:02d}、日本側の公式立場）",
         "en": f"Japan Coast Guard: {ships_contig} contiguous-zone ship-days ({year}-{month:02d}, Japan statement)",
         "zh-Hant": f"海上保安廳：接續水域共計{ships_contig}艘次（{year}-{month:02d}、日方表態）",
     }

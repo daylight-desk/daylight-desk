@@ -15,7 +15,7 @@
     "china_japan"
   ],
   "timezone": "Europe/Zurich",
-  "updated_at": "2026-12-05T20:15:25+01:00",
+  "updated_at": "2026-12-05T20:53:34+01:00",
   "as_of": "2026-12-05",
   "as_of_timezone": "Europe/Zurich",
   "total": 147,
@@ -23,7 +23,7 @@
     "start": "2025-06-30",
     "end": "2026-12-05"
   },
-  "disclaimer": "Every published event cites an official government URL. Japan, Taiwan and United States records are primary evidence. PRC government texts are labelled 中方表态 / PRC statement and are not treated as verified facts. Numbers appear in a verbatim quote from that source. The index measures recorded official evidence, not intent or truth. v1 covers China→Japan and China→Taiwan only. Government data keeps each source's own terms (for example PDL1.0 for Japan Joint Staff and Japan Coast Guard).",
+  "disclaimer": "Every published event cites an official government URL. Japan, Taiwan and United States records are primary evidence. PRC government texts are labelled China's own stated position (PRC statement) and are not treated as verified facts. Numbers appear in a verbatim quote from that source. The index measures recorded official evidence, not intent or truth. v1 covers China→Japan and China→Taiwan only. Government data keeps each source's own terms (for example PDL1.0 for Japan Joint Staff and Japan Coast Guard).",
   "events": [
     {
       "id": "52b369eb14f6e145",
@@ -35,9 +35,9 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "農水省：対華の輸入規制ページ（2026-12-05、日方表态）",
-        "en": "Japan MAFF: PRC import-restriction page (2026-12-05, Japan statement)",
-        "zh-Hant": "日本農林水產省：對華輸入規制頁（2026-12-05、日方表態）"
+        "ja": "農水省：対華の輸入規制ページ（2026-12-05、日本側の公式立場）",
+        "zh-Hant": "日本農林水產省：對華輸入規制頁（2026-12-05、日方表態）",
+        "en": "Japan MAFF: PRC import-restriction page (2026-12-05, Japan statement)"
       },
       "summary": {
         "ja": "東京電力福島第一原子力発電所事故及びALPS処理水の海洋放出に伴う諸外国・地域の輸入規制への対応 2011年3月11日に発生した東京電力福島第一原子力発電所事故及び2023年8月24日に開始したALPS処理水の海洋放出に伴い、日本の食品に対し放射性物質に係る規制を実施している国・地域があります。",
@@ -118,9 +118,9 @@
       "indicator": null,
       "grade": "normal",
       "title": {
-        "ja": "財務省貿易統計：令和8年6月分（日方表态）",
-        "en": "Japan Customs trade statistics: 令和8年6月分 (Japan statement)",
-        "zh-Hant": "日本財務省貿易統計：令和8年6月分（日方表態）"
+        "ja": "財務省貿易統計：令和8年6月分（日本側の公式立場）",
+        "zh-Hant": "日本財務省貿易統計：令和8年6月分（日方表態）",
+        "en": "Japan Customs trade statistics: 令和8年6月分 (Japan statement)"
       },
       "summary": {
         "ja": "財務省貿易統計 Trade Statistics of Japan。新着情報 11月27日 令和8年11月上旬分速報発表 11月06日 貿易統計ホームページにおける公表形式の変更について 08月07日 （更新）貿易統計におけるASEANの貿易指数について 07月30日 財務省貿易統計の令和8年6月分（e-Stat掲載）の一部掲載の遅延解消について 過去の新着情報一覧へ 報道発表 令和8年10月の貿易総額（速報値） 詳細な資料はこちら 輸出額 11兆7,688億円（前年同月比 20.5％） 輸入額 12兆2,453億円（前年同月比 21.6％）",
@@ -201,9 +201,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權（台方表态）",
-        "en": "Taiwan CGA: 中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權（台方表態）"
+        "ja": "台湾海巡署：中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權（台方表態）",
+        "en": "Taiwan CGA: 中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權 (Taiwan statement)"
       },
       "summary": {
         "ja": "中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權。 中國海警於我國九合一選舉過後接連發布兩則公告，宣稱於臺灣東部及金門周邊海域巡查，已遭海巡嚴正駁斥，惟中國海警未停止侵擾行為，於今（4）日再度編隊進入金門限制水域，海巡全程監控、強勢驅離。 今日8時許，第十二巡防區透過情監偵系統，偵獲中國海警「14608」、「14531」、「14604」及「14530」等4艘船於金門限制水域外有編隊情事，立即調度巡防艇前推應處。9時，4艘中國海警船兩兩一組，分別自料羅東方及翟山西南方航入金門限制水域。",
@@ -284,14 +284,14 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：外交部例行记者会（2026-12-04、台湾）",
-        "en": "PRC statement: MFA regular press conference (2026-12-04, 台湾)",
-        "zh-Hant": "中方表態：外交部例行記者會（2026-12-04、台湾）"
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-12-04、台湾）",
+        "zh-Hant": "中方表態：外交部例行記者會（2026-12-04、臺灣）",
+        "en": "PRC statement: MFA regular press conference (2026-12-04, Taiwan)"
       },
       "summary": {
-        "ja": "中方表态：外交部例行记者会（2026-12-04、台湾）",
-        "en": "PRC statement: MFA regular press conference (2026-12-04, 台湾)",
-        "zh-Hant": "中方表態：外交部例行記者會（2026-12-04、台湾）"
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-12-04、台湾）",
+        "en": "PRC statement: MFA regular press conference (2026-12-04, Taiwan)",
+        "zh-Hant": "中方表態：外交部例行記者會（2026-12-04、臺灣）"
       },
       "assets": {},
       "sources": [
@@ -367,14 +367,14 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "en": "Japan JSO: two Y-9 and one TB-001; JASDF scramble (4 Dec)",
         "ja": "統幕：Y-9×2、TB-001×1、空自が緊急発進（12月4日）",
-        "zh-Hant": "日本統合幕僚監部：Y-9兩架、TB-001一架，航空自衛隊緊急起飛（12月4日）"
+        "zh-Hant": "Japan Joint Staff Office（2026-12-04）",
+        "en": "Japan JSO: two Y-9 and one TB-001; JASDF scramble (4 Dec)"
       },
       "summary": {
-        "en": "令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。",
-        "ja": "令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。",
-        "zh-Hant": "令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。"
+        "en": "Japan JSO: two Y-9 and one TB-001; JASDF scramble (4 Dec)",
+        "ja": "統幕：Y-9×2、TB-001×1、空自が緊急発進（12月4日）",
+        "zh-Hant": "Japan Joint Staff Office（2026-12-04）"
       },
       "assets": {
         "aircraft": 1
@@ -444,14 +444,14 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "ja": "令和８年１２月 ３ 日 統合幕僚監部 （お知らせ） 中国軍機の動向について 令和８年１２月３日（ 木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１） ×１機が",
-        "en": "令和８年１２月 ３ 日 統合幕僚監部 （お知らせ） 中国軍機の動向について 令和８年１２月３日（ 木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１） ×１機が",
-        "zh-Hant": "令和８年１２月 ３ 日 統合幕僚監部 （お知らせ） 中国軍機の動向について 令和８年１２月３日（ 木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１） ×１機が"
+        "ja": "統合幕僚監部 報道発表（2026-12-03）",
+        "zh-Hant": "統合幕僚監部 報道發表（2026-12-03）",
+        "en": "Japan Joint Staff Office press releases (2026-12-03)"
       },
       "summary": {
-        "ja": "令和８年１２月 ３ 日 統合幕僚監部 （お知らせ） 中国軍機の動向について 令和８年１２月３日（ 木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１） ×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石 垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面 に向けて飛行したことを確認した。 これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。 行 動 概 要 ：ＴＢ－００１偵察／攻撃型無人機×１機 対 象 機 （ＴＢ－００１偵察／攻撃型無人機） 航空自衛隊撮影",
-        "en": "令和８年１２月 ３ 日 統合幕僚監部 （お知らせ） 中国軍機の動向について 令和８年１２月３日（ 木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１） ×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石 垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面 に向けて飛行したことを確認した。 これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。 行 動 概 要 ：ＴＢ－００１偵察／攻撃型無人機×１機 対 象 機 （ＴＢ－００１偵察／攻撃型無人機） 航空自衛隊撮影",
-        "zh-Hant": "令和８年１２月 ３ 日 統合幕僚監部 （お知らせ） 中国軍機の動向について 令和８年１２月３日（ 木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１） ×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石 垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面 に向けて飛行したことを確認した。 これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。 行 動 概 要 ：ＴＢ－００１偵察／攻撃型無人機×１機 対 象 機 （ＴＢ－００１偵察／攻撃型無人機） 航空自衛隊撮影"
+        "ja": "統合幕僚監部 報道発表（2026-12-03）",
+        "en": "Japan Joint Staff Office press releases (2026-12-03)",
+        "zh-Hant": "統合幕僚監部 報道發表（2026-12-03）"
       },
       "assets": {},
       "sources": [
@@ -527,12 +527,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は12/3の会見で、日本の「最近の侵害活動・挑発」をめぐり中国が申し入れを行ったと述べた。",
-        "en": "The PRC MFA spokesperson stated at the 12/3 press conference that China had lodged representations over what it called Japan's recent infringement activities and provocations.",
-        "zh-Hant": "中國外交部發言人在12/3記者會上表示，中方已就日本「近期的侵權活動與挑釁」提出交涉。"
+        "zh-Hant": "中國外交部發言人在12/3記者會上表示，中方已就日本「近期的侵權活動與挑釁」提出交涉。",
+        "en": "The PRC MFA spokesperson stated at the 12/3 press conference that China had"
       },
       "summary": {
         "ja": "中国外交部報道官は12/3の会見で、日本の「最近の侵害活動・挑発」をめぐり中国が申し入れを行ったと述べた。",
-        "en": "The PRC MFA spokesperson stated at the 12/3 press conference that China had lodged representations over what it called Japan's recent infringement activities and provocations.",
+        "en": "The PRC MFA spokesperson stated at the 12/3 press conference that China had",
         "zh-Hant": "中國外交部發言人在12/3記者會上表示，中方已就日本「近期的侵權活動與挑釁」提出交涉。"
       },
       "master_lang": "ja",
@@ -620,13 +620,13 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "ja": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
-        "en": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
-        "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘"
+        "ja": "台湾国防部 即時軍事動態（2026-12-03）",
+        "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
+        "en": "Taiwan MND PLA activities (2026-12-03)"
       },
       "summary": {
-        "ja": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
-        "en": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
+        "ja": "台湾国防部 即時軍事動態（2026-12-03）",
+        "en": "Taiwan MND PLA activities (2026-12-03)",
         "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘"
       },
       "assets": {
@@ -708,13 +708,13 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "ja": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
-        "en": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
-        "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘"
+        "ja": "台湾国防部 即時軍事動態（2026-12-03）",
+        "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
+        "en": "Taiwan MND PLA activities (2026-12-03)"
       },
       "summary": {
-        "ja": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
-        "en": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘",
+        "ja": "台湾国防部 即時軍事動態（2026-12-03）",
+        "en": "Taiwan MND PLA activities (2026-12-03)",
         "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘"
       },
       "assets": {
@@ -796,14 +796,14 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
+        "ja": "統幕：TB-001が与那国島と台湾の間を通過（12月3日）",
+        "zh-Hant": "日本統幕：TB-001經與那國與台灣之間飛行（12月3日）",
+        "en": "Japan JSO: TB-001 via Yonaguni–Taiwan gap (3 Dec)"
+      },
+      "summary": {
         "en": "Japan JSO: TB-001 via Yonaguni–Taiwan gap (3 Dec)",
         "ja": "統幕：TB-001が与那国島と台湾の間を通過（12月3日）",
         "zh-Hant": "日本統幕：TB-001經與那國與台灣之間飛行（12月3日）"
-      },
-      "summary": {
-        "en": "令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。",
-        "ja": "令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。",
-        "zh-Hant": "令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。"
       },
       "assets": {
         "aircraft": 1
@@ -873,13 +873,13 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：外交部例行记者会（2026-12-02、日本）",
-        "en": "PRC statement: MFA regular press conference (2026-12-02, 日本)",
-        "zh-Hant": "中方表態：外交部例行記者會（2026-12-02、日本）"
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-12-02、日本）",
+        "zh-Hant": "中方表態：外交部例行記者會（2026-12-02、日本）",
+        "en": "PRC statement: MFA regular press conference (2026-12-02, Japan)"
       },
       "summary": {
-        "ja": "中方表态：外交部例行记者会（2026-12-02、日本）",
-        "en": "PRC statement: MFA regular press conference (2026-12-02, 日本)",
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-12-02、日本）",
+        "en": "PRC statement: MFA regular press conference (2026-12-02, Japan)",
         "zh-Hant": "中方表態：外交部例行記者會（2026-12-02、日本）"
       },
       "assets": {},
@@ -956,14 +956,14 @@
       "indicator": "naval_deployment",
       "grade": "elevated",
       "title": {
-        "ja": "令和８年１２月２日 統 合 幕 僚 監 部 （お知らせ） 中国海軍艦艇の動向について 令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０",
-        "en": "令和８年１２月２日 統 合 幕 僚 監 部 （お知らせ） 中国海軍艦艇の動向について 令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０",
-        "zh-Hant": "令和８年１２月２日 統 合 幕 僚 監 部 （お知らせ） 中国海軍艦艇の動向について 令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０"
+        "ja": "統合幕僚監部 報道発表（2026-12-02）",
+        "zh-Hant": "統合幕僚監部 報道發表（2026-12-02）",
+        "en": "Japan Joint Staff Office press releases (2026-12-02)"
       },
       "summary": {
-        "ja": "令和８年１２月２日 統 合 幕 僚 監 部 （お知らせ） 中国海軍艦艇の動向について 令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０ ｋｍの海域において、同海域を南西進する中国海軍レンハイ級ミサイル駆逐艦（艦 番号「１０２」）を確認した。 その後、当該艦艇が対馬海峡を南西進し、東シナ海へ向けて航行したことを確認し た。",
-        "en": "令和８年１２月２日 統 合 幕 僚 監 部 （お知らせ） 中国海軍艦艇の動向について 令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０ ｋｍの海域において、同海域を南西進する中国海軍レンハイ級ミサイル駆逐艦（艦 番号「１０２」）を確認した。 その後、当該艦艇が対馬海峡を南西進し、東シナ海へ向けて航行したことを確認し た。",
-        "zh-Hant": "令和８年１２月２日 統 合 幕 僚 監 部 （お知らせ） 中国海軍艦艇の動向について 令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０ ｋｍの海域において、同海域を南西進する中国海軍レンハイ級ミサイル駆逐艦（艦 番号「１０２」）を確認した。 その後、当該艦艇が対馬海峡を南西進し、東シナ海へ向けて航行したことを確認し た。"
+        "ja": "統合幕僚監部 報道発表（2026-12-02）",
+        "en": "Japan Joint Staff Office press releases (2026-12-02)",
+        "zh-Hant": "統合幕僚監部 報道發表（2026-12-02）"
       },
       "assets": {},
       "sources": [
@@ -1040,12 +1040,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：国台办新闻发布会（2026-12-02）",
-        "en": "PRC statement: TAO press conference (2026-12-02)",
-        "zh-Hant": "中方表態：國台辦新聞發布會（2026-12-02）"
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-12-02）",
+        "zh-Hant": "中方表態：國台辦新聞發布會（2026-12-02）",
+        "en": "PRC statement: TAO press conference (2026-12-02)"
       },
       "summary": {
-        "ja": "中方表态：国台办新闻发布会（2026-12-02）",
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-12-02）",
         "en": "PRC statement: TAO press conference (2026-12-02)",
         "zh-Hant": "中方表態：國台辦新聞發布會（2026-12-02）"
       },
@@ -1122,12 +1122,12 @@
       "domain": "military",
       "title": {
         "ja": "中国国防部は12月2日、東部戦区の航空部隊が「近日」東シナ海の関連空域で戦備巡航を実施したと発表した。",
-        "en": "The PRC Ministry of National Defense announced on 2 December that Eastern Theater Command air units had recently conducted combat-readiness patrols in relevant airspace over the East China Sea.",
-        "zh-Hant": "中國國防部12月2日發布，東部戰區航空兵部隊「近日」在東海相關空域實施戰備巡航。"
+        "zh-Hant": "中國國防部12月2日發布，東部戰區航空兵部隊「近日」在東海相關空域實施戰備巡航。",
+        "en": "The PRC Ministry of National Defense announced on 2 December that Eastern"
       },
       "summary": {
         "ja": "中国国防部は12月2日、東部戦区の航空部隊が「近日」東シナ海の関連空域で戦備巡航を実施したと発表した。",
-        "en": "The PRC Ministry of National Defense announced on 2 December that Eastern Theater Command air units had recently conducted combat-readiness patrols in relevant airspace over the East China Sea.",
+        "en": "The PRC Ministry of National Defense announced on 2 December that Eastern",
         "zh-Hant": "中國國防部12月2日發布，東部戰區航空兵部隊「近日」在東海相關空域實施戰備巡航。"
       },
       "master_lang": "ja",
@@ -1220,9 +1220,9 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "en": "Taiwan MND (English): 7 PLA aircraft, 7 PLAN ships on 2–3 Dec",
-        "ja": "台湾国防部（英文）：12月2–3日 共機7、共艦7",
-        "zh-Hant": "國防部英文稿：12月2日至3日共機7架次、共艦7艘"
+        "ja": "Taiwan Ministry of National Defense（2026-12-02）",
+        "zh-Hant": "國防部英文稿：12月2日至3日共機7架次、共艦7艘",
+        "en": "Taiwan MND (English): 7 PLA aircraft, 7 PLAN ships on 2–3 Dec"
       },
       "summary": {
         "en": "7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 6 out of 7 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central and southwestern ADIZ.",
@@ -1300,14 +1300,14 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
+        "ja": "統幕：H-6×1、Y-9×2、空自が緊急発進（12月2日）",
+        "zh-Hant": "日本統幕：H-6轟炸機一架、Y-9兩架，航空自衛隊緊急起飛（12月2日）",
+        "en": "Japan JSO: H-6 bomber and two Y-9; JASDF scramble (2 Dec)"
+      },
+      "summary": {
         "en": "Japan JSO: H-6 bomber and two Y-9; JASDF scramble (2 Dec)",
         "ja": "統幕：H-6×1、Y-9×2、空自が緊急発進（12月2日）",
         "zh-Hant": "日本統幕：H-6轟炸機一架、Y-9兩架，航空自衛隊緊急起飛（12月2日）"
-      },
-      "summary": {
-        "en": "令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。",
-        "ja": "令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。",
-        "zh-Hant": "令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。"
       },
       "assets": {
         "aircraft": 1
@@ -1377,13 +1377,13 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "ja": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
-        "en": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
-        "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘"
+        "ja": "台湾国防部 即時軍事動態（2026-12-02）",
+        "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
+        "en": "Taiwan MND PLA activities (2026-12-02)"
       },
       "summary": {
-        "ja": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
-        "en": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
+        "ja": "台湾国防部 即時軍事動態（2026-12-02）",
+        "en": "Taiwan MND PLA activities (2026-12-02)",
         "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘"
       },
       "assets": {
@@ -1465,13 +1465,13 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "ja": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
-        "en": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
-        "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘"
+        "ja": "台湾国防部 即時軍事動態（2026-12-02）",
+        "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
+        "en": "Taiwan MND PLA activities (2026-12-02)"
       },
       "summary": {
-        "ja": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
-        "en": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘",
+        "ja": "台湾国防部 即時軍事動態（2026-12-02）",
+        "en": "Taiwan MND PLA activities (2026-12-02)",
         "zh-Hant": "偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘"
       },
       "assets": {
@@ -1553,13 +1553,13 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：外交部例行记者会（2026-12-01、日本）",
-        "en": "PRC statement: MFA regular press conference (2026-12-01, 日本)",
-        "zh-Hant": "中方表態：外交部例行記者會（2026-12-01、日本）"
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-12-01、日本）",
+        "zh-Hant": "中方表態：外交部例行記者會（2026-12-01、日本）",
+        "en": "PRC statement: MFA regular press conference (2026-12-01, Japan)"
       },
       "summary": {
-        "ja": "中方表态：外交部例行记者会（2026-12-01、日本）",
-        "en": "PRC statement: MFA regular press conference (2026-12-01, 日本)",
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-12-01、日本）",
+        "en": "PRC statement: MFA regular press conference (2026-12-01, Japan)",
         "zh-Hant": "中方表態：外交部例行記者會（2026-12-01、日本）"
       },
       "assets": {},
@@ -1636,9 +1636,9 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "en": "Taiwan MND: 7 PLA aircraft, 8 PLAN ships around Taiwan",
         "ja": "台湾国防部：共機7機、共艦8隻を確認",
-        "zh-Hant": "國防部：偵獲共機7架次、共艦8艘"
+        "zh-Hant": "國防部：偵獲共機7架次、共艦8艘",
+        "en": "Taiwan MND: 7 PLA aircraft, 8 PLAN ships around Taiwan"
       },
       "summary": {
         "en": "迄0600時止，偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘，持續在臺海周邊活動。",
@@ -1715,12 +1715,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は12月1日の定例会見で、長崎原爆資料館の南京表記をめぐる質問に、歴史の「歪曲や曖昧化」を許さないと述べた。",
-        "en": "The PRC MFA spokesperson stated at the 1 December regular press conference, answering a question on the Nagasaki Atomic Bomb Museum's Nanjing wording, that distorting or blurring history would not be allowed.",
-        "zh-Hant": "中國外交部發言人在12月1日例行記者會上，就長崎原爆資料館南京相關表述的提問表示，不容許對歷史「歪曲或模糊化」。"
+        "zh-Hant": "中國外交部發言人在12月1日例行記者會上，就長崎原爆資料館南京相關表述的提問表示，不容許對歷史「歪曲或模糊化」。",
+        "en": "The PRC MFA spokesperson stated at the 1 December regular press conference,"
       },
       "summary": {
         "ja": "中国外交部報道官は12月1日の定例会見で、長崎原爆資料館の南京表記をめぐる質問に、歴史の「歪曲や曖昧化」を許さないと述べた。",
-        "en": "The PRC MFA spokesperson stated at the 1 December regular press conference, answering a question on the Nagasaki Atomic Bomb Museum's Nanjing wording, that distorting or blurring history would not be allowed.",
+        "en": "The PRC MFA spokesperson stated at the 1 December regular press conference,",
         "zh-Hant": "中國外交部發言人在12月1日例行記者會上，就長崎原爆資料館南京相關表述的提問表示，不容許對歷史「歪曲或模糊化」。"
       },
       "master_lang": "ja",
@@ -1808,9 +1808,9 @@
       "indicator": "naval_deployment",
       "grade": "elevated",
       "title": {
-        "en": "Japan JSO: Renhai, Luyang-III and Jiangkai-II southwest through Tsushima Strait",
         "ja": "統幕：レンハイ、ルーヤンⅢ、ジャンカイⅡが対馬海峡を南西進",
-        "zh-Hant": "日本統幕：055型、052D型、054A型經對馬海峽西南進"
+        "zh-Hant": "日本統幕：055型、052D型、054A型經對馬海峽西南進",
+        "en": "Japan JSO: Renhai, Luyang-III and Jiangkai-II southwest through Tsushima Strait"
       },
       "summary": {
         "en": "JMSDF confirmed PLAN Renhai 102, Luyang-III 117 and Jiangkai-II 546 sailing southwest through Tsushima Strait into the East China Sea on 1 December 2026.",
@@ -1888,13 +1888,13 @@
         "territorial_sea"
       ],
       "title": {
-        "en": "Japan Coast Guard: Diaoyutai / Senkaku Islands November 2026 — 113 contiguous-zone entries, 8 territorial",
         "ja": "海上保安庁：尖閣諸島 2026年11月 接続水域のべ113隻、領海侵入のべ8隻",
-        "zh-Hant": "日本海上保安廳：釣魚臺列嶼 2026年11月 連接水域共113艘次、領海進入共8艘次"
+        "zh-Hant": "日本海上保安廳：釣魚臺列嶼 2026年11月 連接水域共113艘次、領海進入共8艘次",
+        "en": "Japan Coast Guard: Diaoyutai / Senkaku Islands November 2026 — 113"
       },
       "summary": {
         "en": "JCG monthly table for November 2026 (Reiwa 8) records 30 days / 113 ship-times in the contiguous zone and 3 days / 8 ship-times inside territorial sea around the islands.",
-        "ja": "海保の令和8年11月表は、当該諸島周辺で接続水域入域30日・のべ113隻、領海侵入3日・のべ8隻。",
+        "ja": "海上保安庁：尖閣諸島 2026年11月 接続水域のべ113隻、領海侵入のべ8隻",
         "zh-Hant": "海保令和8年11月表：該島群周邊連接水域30日、共113艘次；領海進入3日、共8艘次。"
       },
       "assets": {
@@ -1964,14 +1964,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によれば、11月30日にY-9情報収集機1機が東シナ海を往復飛行し、航空自衛隊機が緊急発進した。",
-        "en": "Japan's Joint Staff reported that on 30 November one Y-9 intelligence-gathering aircraft flew a round trip over the East China Sea and Air Self-Defense Force aircraft scrambled.",
-        "zh-Hant": "日本統合幕僚監部表示，11月30日Y-9情報蒐集機1架在東海往返飛行，航空自衛隊機緊急升空。"
+        "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-30）",
+        "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-30）",
+        "en": "Japan's Joint Staff reported that on 30 November one Y-9 intelligence-gathering"
       },
       "summary": {
-        "ja": "統合幕僚監部によれば、11月30日にY-9情報収集機1機が東シナ海を往復飛行し、航空自衛隊機が緊急発進した。",
-        "en": "Japan's Joint Staff reported that on 30 November one Y-9 intelligence-gathering aircraft flew a round trip over the East China Sea and Air Self-Defense Force aircraft scrambled.",
-        "zh-Hant": "日本統合幕僚監部表示，11月30日Y-9情報蒐集機1架在東海往返飛行，航空自衛隊機緊急升空。"
+        "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-30）",
+        "en": "Japan's Joint Staff reported that on 30 November one Y-9 intelligence-gathering",
+        "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-30）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -2057,12 +2057,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。",
-        "en": "PRC Ministry of Commerce and General Administration of Customs Announcement No. 63 applies export controls from 29 December to legged robots of certain specifications, joints, and related software and technology.",
-        "zh-Hant": "中國商務部、海關總署以第63號公告，自12月29日起對特定規格的足式機器人、關節及相關軟體、技術實施出口管制。"
+        "zh-Hant": "中國商務部、海關總署以第63號公告，自12月29日起對特定規格的足式機器人、關節及相關軟體、技術實施出口管制。",
+        "en": "PRC Ministry of Commerce and General Administration of Customs Announcement No."
       },
       "summary": {
         "ja": "中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。",
-        "en": "PRC Ministry of Commerce and General Administration of Customs Announcement No. 63 applies export controls from 29 December to legged robots of certain specifications, joints, and related software and technology.",
+        "en": "PRC Ministry of Commerce and General Administration of Customs Announcement No.",
         "zh-Hant": "中國商務部、海關總署以第63號公告，自12月29日起對特定規格的足式機器人、關節及相關軟體、技術實施出口管制。"
       },
       "master_lang": "ja",
@@ -2151,12 +2151,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部は公告2026年第62号で、日本を含む4か国産PPSへの反ダンピング措置を2026年12月1日から5年間継続すると決定した。",
-        "en": "PRC Ministry of Commerce Announcement No. 62 of 2026 decided to continue anti-dumping measures on PPS from four countries including Japan for five years from 1 December 2026.",
-        "zh-Hant": "中國商務部以2026年第62號公告決定，對包括日本在內4國產PPS的反傾銷措施自2026年12月1日起繼續實施5年。"
+        "zh-Hant": "中國商務部以2026年第62號公告決定，對包括日本在內4國產PPS的反傾銷措施自2026年12月1日起繼續實施5年。",
+        "en": "PRC Ministry of Commerce Announcement No."
       },
       "summary": {
         "ja": "中国商務部は公告2026年第62号で、日本を含む4か国産PPSへの反ダンピング措置を2026年12月1日から5年間継続すると決定した。",
-        "en": "PRC Ministry of Commerce Announcement No. 62 of 2026 decided to continue anti-dumping measures on PPS from four countries including Japan for five years from 1 December 2026.",
+        "en": "PRC Ministry of Commerce Announcement No.",
         "zh-Hant": "中國商務部以2026年第62號公告決定，對包括日本在內4國產PPS的反傾銷措施自2026年12月1日起繼續實施5年。"
       },
       "master_lang": "ja",
@@ -2248,14 +2248,14 @@
       "indicator": "coast_guard_activity",
       "grade": "alert",
       "title": {
-        "ja": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9",
-        "en": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9",
-        "zh-Hant": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9"
+        "ja": "海上保安庁 当該諸島周辺の動向（2026-11-30）",
+        "zh-Hant": "海上保安廳 該島群周邊動向（2026-11-30）",
+        "en": "Japan Coast Guard waters around the islands (2026-11-30)"
       },
       "summary": {
-        "ja": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数)",
-        "en": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数)",
-        "zh-Hant": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数)"
+        "ja": "海上保安庁 当該諸島周辺の動向（2026-11-30）",
+        "en": "Japan Coast Guard waters around the islands (2026-11-30)",
+        "zh-Hant": "海上保安廳 該島群周邊動向（2026-11-30）"
       },
       "assets": {
         "days": 30,
@@ -2338,9 +2338,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下：（台方表态）",
-        "en": "Taiwan CGA: 針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下： (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下：（台方表態）"
+        "ja": "台湾海巡署：針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」",
+        "zh-Hant": "臺灣海巡署：針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」",
+        "en": "Taiwan CGA: 針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」"
       },
       "summary": {
         "ja": "針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下：。 針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下： 一、去（114）年中國海警船假借「執法巡查」名義穿越金門限制水域計46次，本（115）年度迄今已達43次；從實際航行態樣分析，就是「常態騷擾」、絕非「執法巡查」，不僅嚴重衝擊兩岸氛圍，更公然破壞區域的和平與穩定。",
@@ -2421,9 +2421,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如（台方表态）",
-        "en": "Taiwan CGA: 針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如（台方表態）"
+        "ja": "台湾海巡署：針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」",
+        "zh-Hant": "臺灣海巡署：針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」",
+        "en": "Taiwan CGA: 針對中國海警今（30）日聲稱「朱家尖艦編隊位中國Taiwan島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，"
       },
       "summary": {
         "ja": "針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下。 針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下： 一、海巡運用聯合情監偵手段，全程嚴密掌握中國海警船動態，今（30）日13時許，中國海警「虎獅艦」及「三門艦」分別位於綠島東方186浬、蘭嶼東方53浬，目前由海巡「吉安艦」等艦艇持續監控中。",
@@ -2504,14 +2504,14 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：外交部例行记者会（2026-11-30、台湾）",
-        "en": "PRC statement: MFA regular press conference (2026-11-30, 台湾)",
-        "zh-Hant": "中方表態：外交部例行記者會（2026-11-30、台湾）"
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-11-30、台湾）",
+        "zh-Hant": "中方表態：外交部例行記者會（2026-11-30、臺灣）",
+        "en": "PRC statement: MFA regular press conference (2026-11-30, Taiwan)"
       },
       "summary": {
-        "ja": "中方表态：外交部例行记者会（2026-11-30、台湾）",
-        "en": "PRC statement: MFA regular press conference (2026-11-30, 台湾)",
-        "zh-Hant": "中方表態：外交部例行記者會（2026-11-30、台湾）"
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-11-30、台湾）",
+        "en": "PRC statement: MFA regular press conference (2026-11-30, Taiwan)",
+        "zh-Hant": "中方表態：外交部例行記者會（2026-11-30、臺灣）"
       },
       "assets": {},
       "sources": [
@@ -2587,9 +2587,9 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "en": "Taiwan MND: 3 PLA aircraft, 7 PLAN ships, 3 official ships",
-        "ja": "台湾国防部：共機3機、艦艇7、公船3",
-        "zh-Hant": "國防部：偵獲共機3架次、共艦7艘、公務船3艘"
+        "ja": "Taiwan Ministry of National Defense（2026-11-29）",
+        "zh-Hant": "國防部：偵獲共機3架次、共艦7艘、公務船3艘",
+        "en": "Taiwan MND: 3 PLA aircraft, 7 PLAN ships, 3 official ships"
       },
       "summary": {
         "en": "3 sorties of PLA aircraft, 7 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 2 out of 3 sorties entered Taiwan’s northern ADIZ.",
@@ -2665,14 +2665,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部の資料は、11月28日の別の飛行を記載している。",
-        "en": "A Japan Joint Staff release records a separate flight on 28 November.",
-        "zh-Hant": "日本統合幕僚監部資料記載了11月28日的另一次飛行。"
+        "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-28）",
+        "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-28）",
+        "en": "A Japan Joint Staff release records a separate flight on 28 November."
       },
       "summary": {
-        "ja": "統合幕僚監部の資料は、11月28日の別の飛行を記載している。",
+        "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-28）",
         "en": "A Japan Joint Staff release records a separate flight on 28 November.",
-        "zh-Hant": "日本統合幕僚監部資料記載了11月28日的另一次飛行。"
+        "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-28）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -2760,14 +2760,14 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "ja": "統幕：中国軍機の動向（2026-11-28、日方表态）",
-        "en": "Japan Joint Staff: PRC aircraft activity (2026-11-28, Japan statement)",
-        "zh-Hant": "日本統合幕僚監部：中國軍機動向（2026-11-28、日方表態）"
+        "ja": "統幕：中国軍機の動向（2026-11-28、日本側の公式立場）",
+        "zh-Hant": "統合幕僚監部 報道發表（2026-11-28）",
+        "en": "Japan Joint Staff: PRC aircraft activity (2026-11-28, Japan statement)"
       },
       "summary": {
-        "ja": "統幕：中国軍機の動向（2026-11-28、日方表态）",
+        "ja": "統幕：中国軍機の動向（2026-11-28、日本側の公式立場）",
         "en": "Japan Joint Staff: PRC aircraft activity (2026-11-28, Japan statement)",
-        "zh-Hant": "日本統合幕僚監部：中國軍機動向（2026-11-28、日方表態）"
+        "zh-Hant": "統合幕僚監部 報道發表（2026-11-28）"
       },
       "assets": {},
       "sources": [
@@ -2844,12 +2844,12 @@
       "indicator": "coast_guard_activity",
       "grade": "alert",
       "title": {
-        "ja": "海保：接続水域のべ113隻（2026-11、日方表态）",
-        "en": "Japan Coast Guard: 113 contiguous-zone ship-days (2026-11, Japan statement)",
-        "zh-Hant": "海上保安廳：接續水域共計113艘次（2026-11、日方表態）"
+        "ja": "海保：接続水域のべ113隻（2026-11、日本側の公式立場）",
+        "zh-Hant": "海上保安廳：接續水域共計113艘次（2026-11、日方表態）",
+        "en": "Japan Coast Guard: 113 contiguous-zone ship-days (2026-11, Japan statement)"
       },
       "summary": {
-        "ja": "海保：接続水域のべ113隻（2026-11、日方表态）",
+        "ja": "海保：接続水域のべ113隻（2026-11、日本側の公式立場）",
         "en": "Japan Coast Guard: 113 contiguous-zone ship-days (2026-11, Japan statement)",
         "zh-Hant": "海上保安廳：接續水域共計113艘次（2026-11、日方表態）"
       },
@@ -2934,9 +2934,9 @@
       "indicator": "adiz_activity",
       "grade": "alert",
       "title": {
-        "en": "Taiwan MND: 33 PLA aircraft, 27 median-line sorties",
-        "ja": "台湾国防部：共機33機、中間線27機",
-        "zh-Hant": "國防部：偵獲共機33架次（逾越中線27架次）"
+        "ja": "Taiwan Ministry of National Defense（2026-11-27）",
+        "zh-Hant": "國防部：偵獲共機33架次（逾越中線27架次）",
+        "en": "Taiwan MND: 33 PLA aircraft, 27 median-line sorties"
       },
       "summary": {
         "en": "迄0600時止，偵獲共機33架次（逾越中線進入北部、中部、西南及東部空域計27架次）、共艦8艘及公務船4艘，持續在臺海周邊活動。",
@@ -3012,14 +3012,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、11月27日に推定中国無人機が与那国島と台湾の間を通過した事案（計3機）を公表し、航空自衛隊が緊急発進したと発表した。",
-        "en": "Japan's Joint Staff announced that presumed PRC unmanned aircraft (three entries in total) passed between Yonaguni Island and Taiwan on 27 November, and JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部公布，11月27日推定為中國的無人機（共3架次）通過與那國島與台灣之間，航空自衛隊緊急升空因應。"
+        "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-27）",
+        "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-27）",
+        "en": "Japan's Joint Staff announced that presumed PRC unmanned aircraft"
       },
       "summary": {
-        "ja": "統合幕僚監部は、11月27日に推定中国無人機が与那国島と台湾の間を通過した事案（計3機）を公表し、航空自衛隊が緊急発進したと発表した。",
-        "en": "Japan's Joint Staff announced that presumed PRC unmanned aircraft (three entries in total) passed between Yonaguni Island and Taiwan on 27 November, and JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部公布，11月27日推定為中國的無人機（共3架次）通過與那國島與台灣之間，航空自衛隊緊急升空因應。"
+        "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-27）",
+        "en": "Japan's Joint Staff announced that presumed PRC unmanned aircraft",
+        "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-27）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -3105,14 +3105,14 @@
       "indicator": "naval_deployment",
       "grade": "elevated",
       "title": {
-        "ja": "統幕：中国艦艇の動向（2026-11-27、日方表态）",
-        "en": "Japan Joint Staff: PRC naval activity (2026-11-27, Japan statement)",
-        "zh-Hant": "日本統合幕僚監部：中國艦艇動向（2026-11-27、日方表態）"
+        "ja": "統幕：中国艦艇の動向（2026-11-27、日本側の公式立場）",
+        "zh-Hant": "統合幕僚監部 報道發表（2026-11-27）",
+        "en": "Japan Joint Staff: PRC naval activity (2026-11-27, Japan statement)"
       },
       "summary": {
-        "ja": "統幕：中国艦艇の動向（2026-11-27、日方表态）",
+        "ja": "統幕：中国艦艇の動向（2026-11-27、日本側の公式立場）",
         "en": "Japan Joint Staff: PRC naval activity (2026-11-27, Japan statement)",
-        "zh-Hant": "日本統合幕僚監部：中國艦艇動向（2026-11-27、日方表態）"
+        "zh-Hant": "統合幕僚監部 報道發表（2026-11-27）"
       },
       "assets": {},
       "sources": [
@@ -3188,8 +3188,8 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部は11/26、日本船舶が尖閣諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
-        "en": "The PRC MFA stated on 11/26 that a Japanese vessel had entered the territorial sea of the Diaoyutai / Senkaku Islands and that it had lodged solemn representations.",
-        "zh-Hant": "中國外交部11/26表示，日本船舶侵入釣魚臺列嶼領海，中方已提出嚴正交涉。"
+        "zh-Hant": "中國外交部11/26表示，日本船舶侵入釣魚臺列嶼領海，中方已提出嚴正交涉。",
+        "en": "The PRC MFA stated on 11/26 that a Japanese vessel had entered the territorial"
       },
       "summary": {
         "ja": "中国外交部は11/26、日本船舶が当該諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
@@ -3279,8 +3279,8 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は11月26日、尖閣諸島周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
-        "en": "On November 26, the PRC MFA spokesperson stated that Japanese vessels had entered Chinese territorial waters near the Diaoyutai / Senkaku Islands and that China had lodged solemn representations.",
-        "zh-Hant": "中國外交部發言人11月26日表示，日方船隻在釣魚臺列嶼周邊侵入中國領海，中方已提出「嚴正交涉」。"
+        "zh-Hant": "中國外交部發言人11月26日表示，日方船隻在釣魚臺列嶼周邊侵入中國領海，中方已提出「嚴正交涉」。",
+        "en": "On November 26,"
       },
       "summary": {
         "ja": "中国外交部報道官は11月26日、当該諸島周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
@@ -3370,12 +3370,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国国防部報道官は11月26日の定例会見で、日本の防衛研究と対フィリピン支援を批判し、日本が南シナ海の緊張を高めていると主張した。",
-        "en": "At its November 26 regular press conference, the PRC MND spokesperson criticised Japan's defence research report and its support to the Philippines, stating that Japan was raising tensions in the South China Sea.",
-        "zh-Hant": "中國國防部發言人在11月26日例行記者會上批評日本的防衛研究及對菲律賓支援，並稱日本升高南海緊張。"
+        "zh-Hant": "中國國防部發言人在11月26日例行記者會上批評日本的防衛研究及對菲律賓支援，並稱日本升高南海緊張。",
+        "en": "At its November 26 regular press conference,"
       },
       "summary": {
         "ja": "中国国防部報道官は11月26日の定例会見で、日本の防衛研究と対フィリピン支援を批判し、日本が南シナ海の緊張を高めていると主張した。",
-        "en": "At its November 26 regular press conference, the PRC MND spokesperson criticised Japan's defence research report and its support to the Philippines, stating that Japan was raising tensions in the South China Sea.",
+        "en": "At its November 26 regular press conference,",
         "zh-Hant": "中國國防部發言人在11月26日例行記者會上批評日本的防衛研究及對菲律賓支援，並稱日本升高南海緊張。"
       },
       "master_lang": "ja",
@@ -3460,14 +3460,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によれば、11/26 09:00頃、対馬南西約60kmで中国海軍艦艇3隻が北東進し、対馬海峡を経て日本海へ向かった。",
-        "en": "Japan's Joint Staff reported that around 09:00 on 11/26, three PRC navy vessels sailed northeast about 60 km southwest of Tsushima and proceeded via the Tsushima Strait toward the Sea of Japan.",
-        "zh-Hant": "日本統合幕僚監部表示，11/26 09:00左右，中國海軍艦艇3艘在對馬西南約60km海域向東北航行，經對馬海峽駛向日本海。"
+        "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-26）",
+        "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-26）",
+        "en": "Japan's Joint Staff reported that around 09:00 on 11/26,"
       },
       "summary": {
-        "ja": "統合幕僚監部によれば、11/26 09:00頃、対馬南西約60kmで中国海軍艦艇3隻が北東進し、対馬海峡を経て日本海へ向かった。",
-        "en": "Japan's Joint Staff reported that around 09:00 on 11/26, three PRC navy vessels sailed northeast about 60 km southwest of Tsushima and proceeded via the Tsushima Strait toward the Sea of Japan.",
-        "zh-Hant": "日本統合幕僚監部表示，11/26 09:00左右，中國海軍艦艇3艘在對馬西南約60km海域向東北航行，經對馬海峽駛向日本海。"
+        "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-26）",
+        "en": "Japan's Joint Staff reported that around 09:00 on 11/26,",
+        "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-26）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -3558,8 +3558,8 @@
       "domain": "military",
       "title": {
         "ja": "中国海警局報道官は、日本漁船が木曜日に尖閣諸島の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
-        "en": "A China Coast Guard spokesperson stated that a Japanese fishing boat entered the territorial sea of the Diaoyutai / Senkaku Islands on Thursday and that its vessels warned it and drove it away.",
-        "zh-Hant": "中國海警局發言人表示，日本漁船於週四進入釣魚臺列嶼領海，中國海警船採取警告、驅離措施。"
+        "zh-Hant": "中國海警局發言人表示，日本漁船於週四進入釣魚臺列嶼領海，中國海警船採取警告、驅離措施。",
+        "en": "A China Coast Guard spokesperson stated that a Japanese fishing boat entered"
       },
       "summary": {
         "ja": "中国海警局報道官は、日本漁船が木曜日に当該諸島の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
@@ -3656,13 +3656,13 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：外交部例行记者会（2026-11-26、日本）",
-        "en": "PRC statement: MFA regular press conference (2026-11-26, 日本)",
-        "zh-Hant": "中方表態：外交部例行記者會（2026-11-26、日本）"
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-11-26、日本）",
+        "zh-Hant": "中方表態：外交部例行記者會（2026-11-26、日本）",
+        "en": "PRC statement: MFA regular press conference (2026-11-26, Japan)"
       },
       "summary": {
-        "ja": "中方表态：外交部例行记者会（2026-11-26、日本）",
-        "en": "PRC statement: MFA regular press conference (2026-11-26, 日本)",
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-11-26、日本）",
+        "en": "PRC statement: MFA regular press conference (2026-11-26, Japan)",
         "zh-Hant": "中方表態：外交部例行記者會（2026-11-26、日本）"
       },
       "assets": {},
@@ -3739,14 +3739,14 @@
       "indicator": "naval_deployment",
       "grade": "elevated",
       "title": {
-        "ja": "統幕：中国艦艇の動向（2026-11-26、日方表态）",
-        "en": "Japan Joint Staff: PRC naval activity (2026-11-26, Japan statement)",
-        "zh-Hant": "日本統合幕僚監部：中國艦艇動向（2026-11-26、日方表態）"
+        "ja": "統幕：中国艦艇の動向（2026-11-26、日本側の公式立場）",
+        "zh-Hant": "統合幕僚監部 報道發表（2026-11-26）",
+        "en": "Japan Joint Staff: PRC naval activity (2026-11-26, Japan statement)"
       },
       "summary": {
-        "ja": "統幕：中国艦艇の動向（2026-11-26、日方表态）",
+        "ja": "統幕：中国艦艇の動向（2026-11-26、日本側の公式立場）",
         "en": "Japan Joint Staff: PRC naval activity (2026-11-26, Japan statement)",
-        "zh-Hant": "日本統合幕僚監部：中國艦艇動向（2026-11-26、日方表態）"
+        "zh-Hant": "統合幕僚監部 報道發表（2026-11-26）"
       },
       "assets": {},
       "sources": [
@@ -3821,14 +3821,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部の発表によると、中国海軍情報収集艦「東調」796が11月25日19時頃に喜界島の南東約150kmで北西進し、26日に奄美大島と横当島の間を南西進した。",
-        "en": "According to the Japan Joint Staff, PRC Navy intelligence-gathering ship Dongdiao 796 sailed northwest about 150km southeast of Kikai Island around 19:00 on November 25, then southwest between Amami Oshima and Yokoate Island on November 26.",
-        "zh-Hant": "日本統合幕僚監部發表稱，中國海軍情報蒐集艦「東調」796於11月25日19時左右在喜界島東南約150km處向西北航行，26日在奄美大島與橫當島之間向西南航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-25）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-25）",
+        "en": "According to the Japan Joint Staff,"
       },
       "summary": {
-        "ja": "統合幕僚監部の発表によると、中国海軍情報収集艦「東調」796が11月25日19時頃に喜界島の南東約150kmで北西進し、26日に奄美大島と横当島の間を南西進した。",
-        "en": "According to the Japan Joint Staff, PRC Navy intelligence-gathering ship Dongdiao 796 sailed northwest about 150km southeast of Kikai Island around 19:00 on November 25, then southwest between Amami Oshima and Yokoate Island on November 26.",
-        "zh-Hant": "日本統合幕僚監部發表稱，中國海軍情報蒐集艦「東調」796於11月25日19時左右在喜界島東南約150km處向西北航行，26日在奄美大島與橫當島之間向西南航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-25）",
+        "en": "According to the Japan Joint Staff,",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-25）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -3912,14 +3912,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部の発表によると、11月25日午後、中国軍のY-9情報収集機1機とTB-001無人機1機が東シナ海上を男女群島沖まで飛行し、空自戦闘機が緊急発進した。",
-        "en": "According to the Japan Joint Staff, on the afternoon of November 25 one PRC Y-9 intelligence-gathering aircraft and one TB-001 drone flew over the East China Sea to waters off the Danjo Islands; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部發表稱，11月25日下午，中國軍方Y-9情報蒐集機1架與TB-001無人機1架在東海上空飛行至男女群島外海，航空自衛隊戰鬥機緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-25）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-25）",
+        "en": "According to the Japan Joint Staff,"
       },
       "summary": {
-        "ja": "統合幕僚監部の発表によると、11月25日午後、中国軍のY-9情報収集機1機とTB-001無人機1機が東シナ海上を男女群島沖まで飛行し、空自戦闘機が緊急発進した。",
-        "en": "According to the Japan Joint Staff, on the afternoon of November 25 one PRC Y-9 intelligence-gathering aircraft and one TB-001 drone flew over the East China Sea to waters off the Danjo Islands; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部發表稱，11月25日下午，中國軍方Y-9情報蒐集機1架與TB-001無人機1架在東海上空飛行至男女群島外海，航空自衛隊戰鬥機緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-25）",
+        "en": "According to the Japan Joint Staff,",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-25）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -4003,14 +4003,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部の発表によると、11月24日04:00 JST頃、都井岬南東約70kmで中国海軍4隻が確認され、その後大隅海峡を西進して東シナ海へ向かった。",
-        "en": "According to the Japan Joint Staff, 4 PRC Navy vessels were confirmed about 70km southeast of Cape Toi around 04:00 JST on November 24, then sailed west through the Osumi Strait toward the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部發表稱，11月24日04:00 JST左右，在都井岬東南約70km處確認中國海軍4艘艦艇，其後向西通過大隅海峽駛往東海。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-24）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-24）",
+        "en": "According to the Japan Joint Staff,"
       },
       "summary": {
-        "ja": "統合幕僚監部の発表によると、11月24日04:00 JST頃、都井岬南東約70kmで中国海軍4隻が確認され、その後大隅海峡を西進して東シナ海へ向かった。",
-        "en": "According to the Japan Joint Staff, 4 PRC Navy vessels were confirmed about 70km southeast of Cape Toi around 04:00 JST on November 24, then sailed west through the Osumi Strait toward the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部發表稱，11月24日04:00 JST左右，在都井岬東南約70km處確認中國海軍4艘艦艇，其後向西通過大隅海峽駛往東海。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-24）",
+        "en": "According to the Japan Joint Staff,",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-24）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -4096,9 +4096,9 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "en": "Taiwan MND: 24 PLA aircraft, 11 PLAN ships, 2 balloons",
-        "ja": "台湾国防部：共機24機、共艦11隻、気球2",
-        "zh-Hant": "國防部：偵獲共機24架次、共艦11艘、空飄氣球2顆"
+        "ja": "Taiwan Ministry of National Defense（2026-11-21）",
+        "zh-Hant": "國防部：偵獲共機24架次、共艦11艘、空飄氣球2顆",
+        "en": "Taiwan MND: 24 PLA aircraft, 11 PLAN ships, 2 balloons"
       },
       "summary": {
         "en": "迄0600時止，偵獲共機24架次（逾越中線進入中部及西南空域計17架次）、共艦11艘及公務船1艘，持續在臺海周邊活動。 三、中共空飄氣球活動： 中共空飄氣球計偵獲2顆。",
@@ -4187,12 +4187,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部は11月20日の定例会見で、台湾問題に関して日本に対する要求を述べた。",
-        "en": "At its November 20 regular press conference, the PRC MFA stated demands directed at Japan concerning the Taiwan question.",
-        "zh-Hant": "中國外交部於11月20日例行記者會上，就臺灣問題向日本提出要求。"
+        "zh-Hant": "中國外交部於11月20日例行記者會上，就臺灣問題向日本提出要求。",
+        "en": "At its November 20 regular press conference,"
       },
       "summary": {
         "ja": "中国外交部は11月20日の定例会見で、台湾問題に関して日本に対する要求を述べた。",
-        "en": "At its November 20 regular press conference, the PRC MFA stated demands directed at Japan concerning the Taiwan question.",
+        "en": "At its November 20 regular press conference,",
         "zh-Hant": "中國外交部於11月20日例行記者會上，就臺灣問題向日本提出要求。"
       },
       "master_lang": "ja",
@@ -4283,9 +4283,9 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "台湾外交部：有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下：（台方表态）",
-        "en": "Taiwan MOFA: 有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下： (Taiwan statement)",
-        "zh-Hant": "臺灣外交部：有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下：（台方表態）"
+        "ja": "台湾外交部：有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下：（台湾側の公式立場）",
+        "zh-Hant": "臺灣外交部：有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下：（台方表態）",
+        "en": "Taiwan MOFA: 有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下： (Taiwan statement)"
       },
       "summary": {
         "ja": "有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下：。 2026/11/20 有關中國國家主席習近平於11月20日與印尼總統普拉伯沃（Prabowo Subianto）舉行雙邊會談，會後中國官媒新華社謬指「印尼堅定奉行一中政策，認為台灣是中華人民共和國的一個省」，內容報導不實，外交部予以嚴正駁斥。 經查印尼總統府新聞稿及國務秘書部新聞稿等官方文件，均無此等文字內容，顯見中國官媒再次以片面之詞企圖替其他國家發言，蓄意矮化台灣主權地位，行為卑劣。",
@@ -4366,13 +4366,13 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：外交部例行记者会（2026-11-20、日本）",
-        "en": "PRC statement: MFA regular press conference (2026-11-20, 日本)",
-        "zh-Hant": "中方表態：外交部例行記者會（2026-11-20、日本）"
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-11-20、日本）",
+        "zh-Hant": "中方表態：外交部例行記者會（2026-11-20、日本）",
+        "en": "PRC statement: MFA regular press conference (2026-11-20, Japan)"
       },
       "summary": {
-        "ja": "中方表态：外交部例行记者会（2026-11-20、日本）",
-        "en": "PRC statement: MFA regular press conference (2026-11-20, 日本)",
+        "ja": "中国側の公式立場：外交部定例記者会見（2026-11-20、日本）",
+        "en": "PRC statement: MFA regular press conference (2026-11-20, Japan)",
         "zh-Hant": "中方表態：外交部例行記者會（2026-11-20、日本）"
       },
       "assets": {},
@@ -4448,12 +4448,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は11月19日の会見で、APECでの日本の首相との首脳会談について問われ、中国・日本関係に対する立場は明確と述べた。",
-        "en": "PRC MFA spokesperson stated at the 19 November press conference, when asked about a leaders' meeting with Japan's prime minister at APEC, that China's position on China-Japan relations is clear.",
-        "zh-Hant": "中國外交部發言人在11月19日記者會上被問及APEC期間是否與日本首相舉行領袖會談時表示，中方對中日關係的立場是明確的。"
+        "zh-Hant": "中國外交部發言人在11月19日記者會上被問及APEC期間是否與日本首相舉行領袖會談時表示，中方對中日關係的立場是明確的。",
+        "en": "PRC MFA spokesperson stated at the 19 November press conference,"
       },
       "summary": {
         "ja": "中国外交部報道官は11月19日の会見で、APECでの日本の首相との首脳会談について問われ、中国・日本関係に対する立場は明確と述べた。",
-        "en": "PRC MFA spokesperson stated at the 19 November press conference, when asked about a leaders' meeting with Japan's prime minister at APEC, that China's position on China-Japan relations is clear.",
+        "en": "PRC MFA spokesperson stated at the 19 November press conference,",
         "zh-Hant": "中國外交部發言人在11月19日記者會上被問及APEC期間是否與日本首相舉行領袖會談時表示，中方對中日關係的立場是明確的。"
       },
       "master_lang": "ja",
@@ -4539,12 +4539,12 @@
       "domain": "military",
       "title": {
         "ja": "11月19日、中国軍のTB-001 1機が東シナ海上を男女群島南西沖まで飛行後、沖縄本島沖を通過し、航空自衛隊南西航空方面隊の戦闘機が緊急発進した。",
-        "en": "On 19 November, one PRC military TB-001 unmanned aircraft flew over the East China Sea to southwest of the Danjo Islands, then passed off Okinawa Island; Air Self-Defense Force Southwestern Air Defense Force fighters scrambled.",
-        "zh-Hant": "11月19日，中國軍方1架TB-001無人機在東海上空飛至男女群島西南外海後，通過沖繩本島外海，日本航空自衛隊西南航空方面隊戰鬥機緊急升空應對。"
+        "zh-Hant": "11月19日，中國軍方1架TB-001無人機在東海上空飛至男女群島西南外海後，通過沖繩本島外海，日本航空自衛隊西南航空方面隊戰鬥機緊急升空應對。",
+        "en": "On 19 November,"
       },
       "summary": {
         "ja": "11月19日、中国軍のTB-001 1機が東シナ海上を男女群島南西沖まで飛行後、沖縄本島沖を通過し、航空自衛隊南西航空方面隊の戦闘機が緊急発進した。",
-        "en": "On 19 November, one PRC military TB-001 unmanned aircraft flew over the East China Sea to southwest of the Danjo Islands, then passed off Okinawa Island; Air Self-Defense Force Southwestern Air Defense Force fighters scrambled.",
+        "en": "On 19 November,",
         "zh-Hant": "11月19日，中國軍方1架TB-001無人機在東海上空飛至男女群島西南外海後，通過沖繩本島外海，日本航空自衛隊西南航空方面隊戰鬥機緊急升空應對。"
       },
       "master_lang": "ja",
@@ -4632,9 +4632,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪（台方表态）",
-        "en": "Taiwan CGA: 首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪（台方表態）"
+        "ja": "台湾海巡署：首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪（台方表態）",
+        "en": "Taiwan CGA: 首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪 (Taiwan statement)"
       },
       "summary": {
         "ja": "首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪。 海巡署艦隊分署今（18）日於臺灣國際造船股份有限公司高雄廠舉行「高緯度遠洋巡護船首艘船西拉雅號交船典禮」，由行政院長卓榮泰親自出席監交，海洋委員會主任委員管碧玲、台船公司董事長陳政宏、行政院發言人李慧芝、海巡之友總會長胡惠森、原民會副主委陳義信及西拉雅族段洪坤長老（Alak Akatuang）等貴賓共同見證。",
@@ -4714,12 +4714,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部公告49–51号（10月19日公表）による無人機関連品目、シールド掘進機等の品目、浚渫船関連品目の輸出管理が11月18日から実施された。",
-        "en": "Export controls under PRC Ministry of Commerce Announcements 49–51, published 19 October and covering drone-related items, shield tunnelling machines and dredger-related items, took effect on 18 November.",
-        "zh-Hant": "中國商務部公告49–51號（10月19日公布）對無人機相關物項、盾構機等物項及挖泥船相關物項的出口管制，自11月18日起實施。"
+        "zh-Hant": "中國商務部公告49–51號（10月19日公布）對無人機相關物項、盾構機等物項及挖泥船相關物項的出口管制，自11月18日起實施。",
+        "en": "Export controls under PRC Ministry of Commerce Announcements 49–51,"
       },
       "summary": {
         "ja": "中国商務部公告49–51号（10月19日公表）による無人機関連品目、シールド掘進機等の品目、浚渫船関連品目の輸出管理が11月18日から実施された。",
-        "en": "Export controls under PRC Ministry of Commerce Announcements 49–51, published 19 October and covering drone-related items, shield tunnelling machines and dredger-related items, took effect on 18 November.",
+        "en": "Export controls under PRC Ministry of Commerce Announcements 49–51,",
         "zh-Hant": "中國商務部公告49–51號（10月19日公布）對無人機相關物項、盾構機等物項及挖泥船相關物項的出口管制，自11月18日起實施。"
       },
       "master_lang": "ja",
@@ -4811,12 +4811,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：国台办新闻发布会（2026-11-18）",
-        "en": "PRC statement: TAO press conference (2026-11-18)",
-        "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-18）"
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-11-18）",
+        "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-18）",
+        "en": "PRC statement: TAO press conference (2026-11-18)"
       },
       "summary": {
-        "ja": "中方表态：国台办新闻发布会（2026-11-18）",
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-11-18）",
         "en": "PRC statement: TAO press conference (2026-11-18)",
         "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-18）"
       },
@@ -4893,12 +4893,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は11月16日の定例会見で、化学兵器禁止条約および両国間覚書上の責任・義務を果たし、遺棄化学兵器を除去するよう日本に求めると述べた。",
-        "en": "PRC MFA spokesperson stated at the 16 November regular press conference that Japan should fulfil its responsibilities and obligations under the Chemical Weapons Convention and bilateral memoranda and remove abandoned chemical weapons.",
-        "zh-Hant": "中國外交部發言人在11月16日例行記者會上表示，要求日本履行《禁止化學武器公約》及兩國備忘錄規定的責任與義務，清除遺棄化學武器。"
+        "zh-Hant": "中國外交部發言人在11月16日例行記者會上表示，要求日本履行《禁止化學武器公約》及兩國備忘錄規定的責任與義務，清除遺棄化學武器。",
+        "en": "PRC MFA spokesperson stated at the 16 November regular press conference that"
       },
       "summary": {
         "ja": "中国外交部報道官は11月16日の定例会見で、化学兵器禁止条約および両国間覚書上の責任・義務を果たし、遺棄化学兵器を除去するよう日本に求めると述べた。",
-        "en": "PRC MFA spokesperson stated at the 16 November regular press conference that Japan should fulfil its responsibilities and obligations under the Chemical Weapons Convention and bilateral memoranda and remove abandoned chemical weapons.",
+        "en": "PRC MFA spokesperson stated at the 16 November regular press conference that",
         "zh-Hant": "中國外交部發言人在11月16日例行記者會上表示，要求日本履行《禁止化學武器公約》及兩國備忘錄規定的責任與義務，清除遺棄化學武器。"
       },
       "master_lang": "ja",
@@ -4987,12 +4987,12 @@
       "domain": "military",
       "title": {
         "ja": "11月16日、中国軍のY-9情報収集機1機が東シナ海上で男女群島南方沖から奄美大島北西沖にかけて往復飛行し、航空自衛隊の戦闘機が緊急発進した。",
-        "en": "On 16 November, one PRC military Y-9 intelligence-gathering aircraft flew back and forth over the East China Sea between south of the Danjo Islands and northwest of Amami Oshima; Air Self-Defense Force fighters scrambled.",
-        "zh-Hant": "11月16日，中國軍方1架Y-9情報蒐集機在東海上空自男女群島南方外海至奄美大島西北外海間往返飛行，日本航空自衛隊戰鬥機緊急升空應對。"
+        "zh-Hant": "11月16日，中國軍方1架Y-9情報蒐集機在東海上空自男女群島南方外海至奄美大島西北外海間往返飛行，日本航空自衛隊戰鬥機緊急升空應對。",
+        "en": "On 16 November,"
       },
       "summary": {
         "ja": "11月16日、中国軍のY-9情報収集機1機が東シナ海上で男女群島南方沖から奄美大島北西沖にかけて往復飛行し、航空自衛隊の戦闘機が緊急発進した。",
-        "en": "On 16 November, one PRC military Y-9 intelligence-gathering aircraft flew back and forth over the East China Sea between south of the Danjo Islands and northwest of Amami Oshima; Air Self-Defense Force fighters scrambled.",
+        "en": "On 16 November,",
         "zh-Hant": "11月16日，中國軍方1架Y-9情報蒐集機在東海上空自男女群島南方外海至奄美大島西北外海間往返飛行，日本航空自衛隊戰鬥機緊急升空應對。"
       },
       "master_lang": "ja",
@@ -5078,12 +5078,12 @@
       "domain": "military",
       "title": {
         "ja": "11月16日、海上自衛隊は久米島西約60kmで北進する中国海軍のルーヤンⅢ級ミサイル駆逐艦（艦番号121）とフチ級補給艦（艦番号890）の計2隻を確認した。",
-        "en": "On 16 November, Japan's Maritime Self-Defense Force confirmed a PRC Navy Luyang III-class destroyer (hull 121) and a Fuchi-class replenishment ship (hull 890), 2 vessels in total, sailing north about 60km west of Kumejima.",
-        "zh-Hant": "11月16日，日本海上自衛隊在久米島以西約60km確認中國海軍旅洋Ⅲ級飛彈驅逐艦（舷號121）與福池級補給艦（舷號890）共2艘北上航行。"
+        "zh-Hant": "11月16日，日本海上自衛隊在久米島以西約60km確認中國海軍旅洋Ⅲ級飛彈驅逐艦（舷號121）與福池級補給艦（舷號890）共2艘北上航行。",
+        "en": "On 16 November,"
       },
       "summary": {
         "ja": "11月16日、海上自衛隊は久米島西約60kmで北進する中国海軍のルーヤンⅢ級ミサイル駆逐艦（艦番号121）とフチ級補給艦（艦番号890）の計2隻を確認した。",
-        "en": "On 16 November, Japan's Maritime Self-Defense Force confirmed a PRC Navy Luyang III-class destroyer (hull 121) and a Fuchi-class replenishment ship (hull 890), 2 vessels in total, sailing north about 60km west of Kumejima.",
+        "en": "On 16 November,",
         "zh-Hant": "11月16日，日本海上自衛隊在久米島以西約60km確認中國海軍旅洋Ⅲ級飛彈驅逐艦（舷號121）與福池級補給艦（舷號890）共2艘北上航行。"
       },
       "master_lang": "ja",
@@ -5170,9 +5170,9 @@
       "indicator": "adiz_activity",
       "grade": "elevated",
       "title": {
-        "en": "Taiwan MND: 4 PLA aircraft, all 4 across the median line",
         "ja": "台湾国防部：共機4機、いずれも中間線越え",
-        "zh-Hant": "國防部：偵獲共機4架次（均逾越中線）"
+        "zh-Hant": "國防部：偵獲共機4架次（均逾越中線）",
+        "en": "Taiwan MND: 4 PLA aircraft, all 4 across the median line"
       },
       "summary": {
         "en": "迄0600時止，偵獲共機4架次（逾越中線進入中部、西南及東部空域4架次）、共艦7艘及公務船3艘，持續在臺海周邊活動。",
@@ -5250,9 +5250,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播（台方表态）",
-        "en": "Taiwan CGA: 中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播（台方表態）"
+        "ja": "台湾海巡署：中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播（台方表態）",
+        "en": "Taiwan CGA: 中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播 (Taiwan statement)"
       },
       "summary": {
         "ja": "中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播。 海巡署「花蓮艦」於前（12）日15時許，在蘭嶼東南方40浬（限制水域外14浬）偵獲中國海警「2503」，「花蓮艦」在驅離過程中，海警船竟透過無線電進行統戰廣播，矮化我國主權如下：「中國臺灣CG-1006艦，這裡是中國海警2503艦，現在中國臺灣以東海域執行執法巡查任務。你所謂的中華民國不存在，世界上只有一個中國，中華人民共和國是代表全中國的唯一合法政府，臺灣是中國領土不可分割的一部分」，並要求航行船舶遵守中國法律。",
@@ -5332,12 +5332,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国国防部報道官は11月13日、日本の「再軍事化」等を批判し、国際社会に対抗措置を呼びかけると述べた。",
-        "en": "PRC Ministry of National Defense spokesperson stated on 13 November that Japan is pursuing \"remilitarization\" and called on the international community to take countermeasures.",
-        "zh-Hant": "中國國防部發言人於11月13日表示，批評日本的「再軍事化」等動向，並呼籲國際社會採取反制措施。"
+        "zh-Hant": "中國國防部發言人於11月13日表示，批評日本的「再軍事化」等動向，並呼籲國際社會採取反制措施。",
+        "en": "PRC Ministry of National Defense spokesperson stated on 13 November that Japan"
       },
       "summary": {
         "ja": "中国国防部報道官は11月13日、日本の「再軍事化」等を批判し、国際社会に対抗措置を呼びかけると述べた。",
-        "en": "PRC Ministry of National Defense spokesperson stated on 13 November that Japan is pursuing \"remilitarization\" and called on the international community to take countermeasures.",
+        "en": "PRC Ministry of National Defense spokesperson stated on 13 November that Japan",
         "zh-Hant": "中國國防部發言人於11月13日表示，批評日本的「再軍事化」等動向，並呼籲國際社會採取反制措施。"
       },
       "master_lang": "ja",
@@ -5427,9 +5427,9 @@
       "domain": "opinion",
       "action_kind": "disinformation_attribution",
       "title": {
-        "en": "Taiwan CGA: China Coast Guard 2503 radio broadcast denying the ROC, east of Taiwan",
         "ja": "台湾海巡：中国海警2503が東部海域で「中華民国は存在しない」と放送",
-        "zh-Hant": "海巡署：中國海警2503在東部海域進行統戰廣播"
+        "zh-Hant": "海巡署：中國海警2503在東部海域進行統戰廣播",
+        "en": "Taiwan CGA: China Coast Guard 2503 radio broadcast denying the ROC,"
       },
       "summary": {
         "en": "Taiwan CGA recorded a radio broadcast from China Coast Guard 2503 on 12 November 2026 east of Lanyu and classified it as united-front / false-message activity. CGA's own reply is also on the same page.",
@@ -5508,9 +5508,9 @@
       "indicator": "adiz_activity",
       "grade": "alert",
       "title": {
-        "en": "Taiwan MND: 30 PLA aircraft, 23 median-line sorties",
-        "ja": "台湾国防部：共機30機、中間線23機",
-        "zh-Hant": "國防部：偵獲共機30架次（逾越中線23架次）"
+        "ja": "Taiwan Ministry of National Defense（2026-11-12）",
+        "zh-Hant": "國防部：偵獲共機30架次（逾越中線23架次）",
+        "en": "Taiwan MND: 30 PLA aircraft, 23 median-line sorties"
       },
       "summary": {
         "en": "30 sorties of PLA aircraft, 8 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 23 out of 30 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central, southwestern and eastern ADIZ.",
@@ -5587,12 +5587,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は11/12、東京裁判判決78周年に関する質問に対し、日本の防衛政策を「再軍事化」と評し、国際社会に共同で反対するよう呼びかけた。",
-        "en": "PRC MFA spokesperson stated on 12 November, answering a question on the 78th anniversary of the Tokyo Trial judgment, that Japan's defence policies amount to \"remilitarization\" and called on the international community to jointly oppose them.",
-        "zh-Hant": "中國外交部發言人於11/12就東京審判判決78週年的提問表示，日本的防衛政策屬於「再軍事化」，並呼籲國際社會共同反對。"
+        "zh-Hant": "中國外交部發言人於11/12就東京審判判決78週年的提問表示，日本的防衛政策屬於「再軍事化」，並呼籲國際社會共同反對。",
+        "en": "PRC MFA spokesperson stated on 12 November,"
       },
       "summary": {
         "ja": "中国外交部報道官は11/12、東京裁判判決78周年に関する質問に対し、日本の防衛政策を「再軍事化」と評し、国際社会に共同で反対するよう呼びかけた。",
-        "en": "PRC MFA spokesperson stated on 12 November, answering a question on the 78th anniversary of the Tokyo Trial judgment, that Japan's defence policies amount to \"remilitarization\" and called on the international community to jointly oppose them.",
+        "en": "PRC MFA spokesperson stated on 12 November,",
         "zh-Hant": "中國外交部發言人於11/12就東京審判判決78週年的提問表示，日本的防衛政策屬於「再軍事化」，並呼籲國際社會共同反對。"
       },
       "master_lang": "ja",
@@ -5683,14 +5683,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、11月12日の午前・午後に中国軍関連と推定される無人機各1機を確認し、航空自衛隊が緊急発進したと11月17日に公表した。",
-        "en": "Japan's Joint Staff announced on 17 November that one presumed PRC military-related unmanned aircraft was confirmed in the morning and one in the afternoon of 12 November, and Air Self-Defense Force fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部11月17日公布，11月12日上午及下午各確認1架推定與中國軍方有關的無人機，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "en": "Japan's Joint Staff announced on 17 November that one presumed PRC"
       },
       "summary": {
-        "ja": "統合幕僚監部は、11月12日の午前・午後に中国軍関連と推定される無人機各1機を確認し、航空自衛隊が緊急発進したと11月17日に公表した。",
-        "en": "Japan's Joint Staff announced on 17 November that one presumed PRC military-related unmanned aircraft was confirmed in the morning and one in the afternoon of 12 November, and Air Self-Defense Force fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部11月17日公布，11月12日上午及下午各確認1架推定與中國軍方有關的無人機，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "en": "Japan's Joint Staff announced on 17 November that one presumed PRC",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -5774,14 +5774,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、11月12日16時ごろ久米島の西約60kmで中国海軍のルーヤンIII級ミサイル駆逐艦とフユ級高速戦闘支援艦の2隻を確認し、沖縄本島・宮古島間を南東進した。",
-        "en": "Japan's Joint Staff reported that around 16:00 on 12 November a PRC Navy Luyang III-class destroyer (hull 121) and a Fuyu-class fast combat support ship (hull 901) were seen about 60km west of Kumejima, then sailed southeast between Okinawa Island and Miyako Island.",
-        "zh-Hant": "日本統合幕僚監部表示，11月12日16時左右在久米島以西約60km確認中國海軍旅洋III級飛彈驅逐艦及福池級快速戰鬥支援艦共2艘，其後經沖繩本島與宮古島之間向東南航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "en": "Japan's Joint Staff reported that around 16:00 on 12 November a PRC Navy Luyang"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、11月12日16時ごろ久米島の西約60kmで中国海軍のルーヤンIII級ミサイル駆逐艦とフユ級高速戦闘支援艦の2隻を確認し、沖縄本島・宮古島間を南東進した。",
-        "en": "Japan's Joint Staff reported that around 16:00 on 12 November a PRC Navy Luyang III-class destroyer (hull 121) and a Fuyu-class fast combat support ship (hull 901) were seen about 60km west of Kumejima, then sailed southeast between Okinawa Island and Miyako Island.",
-        "zh-Hant": "日本統合幕僚監部表示，11月12日16時左右在久米島以西約60km確認中國海軍旅洋III級飛彈驅逐艦及福池級快速戰鬥支援艦共2艘，其後經沖繩本島與宮古島之間向東南航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "en": "Japan's Joint Staff reported that around 16:00 on 12 November a PRC Navy Luyang",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -5867,14 +5867,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、11/12、推定中国無人機が午前に1機、午後に1機、与那国島と台湾の間を通過して飛行し、航空自衛隊が緊急発進した。",
-        "en": "Japan's Joint Staff reported that on 12 November a presumed Chinese UAV passed between Yonaguni Island and Taiwan once in the morning and once in the afternoon; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部表示，11/12推定中國無人機上午1架、下午1架通過與那國島與台灣之間飛行，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "en": "Japan's Joint Staff reported that on 12 November a presumed Chinese UAV passed"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、11/12、推定中国無人機が午前に1機、午後に1機、与那国島と台湾の間を通過して飛行し、航空自衛隊が緊急発進した。",
-        "en": "Japan's Joint Staff reported that on 12 November a presumed Chinese UAV passed between Yonaguni Island and Taiwan once in the morning and once in the afternoon; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部表示，11/12推定中國無人機上午1架、下午1架通過與那國島與台灣之間飛行，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
+        "en": "Japan's Joint Staff reported that on 12 November a presumed Chinese UAV passed",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -5959,9 +5959,9 @@
       "domain": "economic",
       "action_kind": "sanctions_export_control_ban",
       "title": {
-        "en": "Taiwan MAC report to the Legislative Yuan: PRC economic coercion (ECFA, farm/fish bans)",
         "ja": "陸委会の立法院報告：ECFA一部停止と農水産物の輸入手続き停止など",
-        "zh-Hant": "陸委會立法院報告：中共經貿限制（ECFA、農漁產品）"
+        "zh-Hant": "陸委會立法院報告：中共經貿限制（ECFA、農漁產品）",
+        "en": "Taiwan MAC report to the Legislative Yuan: PRC economic coercion"
       },
       "summary": {
         "en": "In its 12 November 2026 written report, Taiwan's Mainland Affairs Council described continuing PRC trade-barrier investigations, partial ECFA tariff suspension, and suspensions of Taiwan farm and fishery exports.",
@@ -6033,12 +6033,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は11/11の定例会見で、APEC開催国として責務を果たす意向と、中日関係について中国側は何度も立場を明らかにしていると述べた。",
-        "en": "PRC MFA spokesperson stated at the 11 November regular press conference that China would fulfil its duties as APEC host and that China has made its position on relations with Japan clear many times.",
-        "zh-Hant": "中國外交部發言人於11/11例行記者會表示，將履行APEC主辦國的責任，並稱中方已多次就中日關係表明立場。"
+        "zh-Hant": "中國外交部發言人於11/11例行記者會表示，將履行APEC主辦國的責任，並稱中方已多次就中日關係表明立場。",
+        "en": "PRC MFA spokesperson stated at the 11 November regular press conference that"
       },
       "summary": {
         "ja": "中国外交部報道官は11/11の定例会見で、APEC開催国として責務を果たす意向と、中日関係について中国側は何度も立場を明らかにしていると述べた。",
-        "en": "PRC MFA spokesperson stated at the 11 November regular press conference that China would fulfil its duties as APEC host and that China has made its position on relations with Japan clear many times.",
+        "en": "PRC MFA spokesperson stated at the 11 November regular press conference that",
         "zh-Hant": "中國外交部發言人於11/11例行記者會表示，將履行APEC主辦國的責任，並稱中方已多次就中日關係表明立場。"
       },
       "master_lang": "ja",
@@ -6124,12 +6124,12 @@
       "domain": "opinion",
       "title": {
         "ja": "在日中国大使館報道官は11/11、11/10の第2回公判に関する質問に対し、法に基づく厳罰、徹底調査・是正、責任ある説明を日本側に求めると述べた。",
-        "en": "PRC Embassy in Japan spokesperson stated on 11 November, in reply to a question on the second court hearing of 10 November, that Japan should punish severely under law, investigate thoroughly and give a responsible explanation.",
-        "zh-Hant": "中國駐日本大使館發言人於11/11就11/10第2次開庭的提問表示，要求日方依法嚴懲、徹底調查糾正並作出負責任的說明。"
+        "zh-Hant": "中國駐日本大使館發言人於11/11就11/10第2次開庭的提問表示，要求日方依法嚴懲、徹底調查糾正並作出負責任的說明。",
+        "en": "PRC Embassy in Japan spokesperson stated on 11 November,"
       },
       "summary": {
         "ja": "在日中国大使館報道官は11/11、11/10の第2回公判に関する質問に対し、法に基づく厳罰、徹底調査・是正、責任ある説明を日本側に求めると述べた。",
-        "en": "PRC Embassy in Japan spokesperson stated on 11 November, in reply to a question on the second court hearing of 10 November, that Japan should punish severely under law, investigate thoroughly and give a responsible explanation.",
+        "en": "PRC Embassy in Japan spokesperson stated on 11 November,",
         "zh-Hant": "中國駐日本大使館發言人於11/11就11/10第2次開庭的提問表示，要求日方依法嚴懲、徹底調查糾正並作出負責任的說明。"
       },
       "master_lang": "ja",
@@ -6214,14 +6214,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、11月11日、中国軍BZK-005偵察型無人機1機と推定中国無人機1機が与那国島と台湾の間を通過して太平洋へ出て反転し、航空自衛隊が緊急発進した。",
-        "en": "Japan's Joint Staff reported that on 11 November one PRC military BZK-005 reconnaissance UAV and one presumed Chinese UAV passed between Yonaguni Island and Taiwan to the Pacific and turned back; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部表示，11月11日中國軍方BZK-005偵察型無人機1架及推定中國無人機1架通過與那國島與台灣之間進入太平洋後折返，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-11）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-11）",
+        "en": "Japan's Joint Staff reported that on 11 November one PRC military BZK-005"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、11月11日、中国軍BZK-005偵察型無人機1機と推定中国無人機1機が与那国島と台湾の間を通過して太平洋へ出て反転し、航空自衛隊が緊急発進した。",
-        "en": "Japan's Joint Staff reported that on 11 November one PRC military BZK-005 reconnaissance UAV and one presumed Chinese UAV passed between Yonaguni Island and Taiwan to the Pacific and turned back; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部表示，11月11日中國軍方BZK-005偵察型無人機1架及推定中國無人機1架通過與那國島與台灣之間進入太平洋後折返，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-11）",
+        "en": "Japan's Joint Staff reported that on 11 November one PRC military BZK-005",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-11）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -6308,12 +6308,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：国台办新闻发布会（2026-11-11）",
-        "en": "PRC statement: TAO press conference (2026-11-11)",
-        "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-11）"
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-11-11）",
+        "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-11）",
+        "en": "PRC statement: TAO press conference (2026-11-11)"
       },
       "summary": {
-        "ja": "中方表态：国台办新闻发布会（2026-11-11）",
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-11-11）",
         "en": "PRC statement: TAO press conference (2026-11-11)",
         "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-11）"
       },
@@ -6389,14 +6389,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、11月10日午後、中国軍Y-9情報収集機1機が男女群島南方から沖縄本島北西の海域で往復飛行し、航空自衛隊が緊急発進した。",
-        "en": "Japan's Joint Staff reported that on the afternoon of 10 November one PRC military Y-9 intelligence-gathering aircraft flew back and forth between south of the Danjo Islands and northwest of Okinawa Island; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部表示，11月10日下午中國軍方Y-9情報蒐集機1架在男女群島以南至沖繩本島西北海域往返飛行，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-10）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-10）",
+        "en": "Japan's Joint Staff reported that on the afternoon of 10 November one PRC"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、11月10日午後、中国軍Y-9情報収集機1機が男女群島南方から沖縄本島北西の海域で往復飛行し、航空自衛隊が緊急発進した。",
-        "en": "Japan's Joint Staff reported that on the afternoon of 10 November one PRC military Y-9 intelligence-gathering aircraft flew back and forth between south of the Danjo Islands and northwest of Okinawa Island; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部表示，11月10日下午中國軍方Y-9情報蒐集機1架在男女群島以南至沖繩本島西北海域往返飛行，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-10）",
+        "en": "Japan's Joint Staff reported that on the afternoon of 10 November one PRC",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-10）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -6490,9 +6490,9 @@
         "us_g7_perspective"
       ],
       "title": {
-        "en": "G7 foreign ministers (US/G7 perspective; incl. Japan): Taiwan Strait and East China Sea",
         "ja": "G7外相（米国／G7の視点、日本を含む）：台湾海峡と東シナ海",
-        "zh-Hant": "七大工業國外交部長（美國／G7視角，含日本）：臺灣海峽與東海"
+        "zh-Hant": "七大工業國外交部長（美國／G7視角，含日本）：臺灣海峽與東海",
+        "en": "G7 foreign ministers"
       },
       "summary": {
         "en": "Recorded as a US/G7 multilateral statement in the measures-and-posture record. Not scored as Japan→China opinion pressure.",
@@ -6568,12 +6568,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部・海関総署は11/9の公告第58号で、2025年の輸出管理公告55–58号・61–62号の停止を11/11–2027/1/10まで継続するとした。",
-        "en": "PRC Ministry of Commerce and customs Announcement No. 58 of 9 November continues the suspension of 2025 export-control announcements Nos. 55–58 and 61–62 from 11 November 2026 to 10 January 2027.",
-        "zh-Hant": "中國商務部與海關總署於11/9發布公告第58號，將2025年出口管制公告55–58號、61–62號的暫停實施延續至11/11–2027/1/10。"
+        "zh-Hant": "中國商務部與海關總署於11/9發布公告第58號，將2025年出口管制公告55–58號、61–62號的暫停實施延續至11/11–2027/1/10。",
+        "en": "PRC Ministry of Commerce and customs Announcement No."
       },
       "summary": {
         "ja": "中国商務部・海関総署は11/9の公告第58号で、2025年の輸出管理公告55–58号・61–62号の停止を11/11–2027/1/10まで継続するとした。",
-        "en": "PRC Ministry of Commerce and customs Announcement No. 58 of 9 November continues the suspension of 2025 export-control announcements Nos. 55–58 and 61–62 from 11 November 2026 to 10 January 2027.",
+        "en": "PRC Ministry of Commerce and customs Announcement No.",
         "zh-Hant": "中國商務部與海關總署於11/9發布公告第58號，將2025年出口管制公告55–58號、61–62號的暫停實施延續至11/11–2027/1/10。"
       },
       "master_lang": "ja",
@@ -6661,9 +6661,9 @@
       "indicator": "outlying_island_pressure_airspace",
       "grade": "alert",
       "title": {
-        "en": "Taiwan CGA: 4 China Coast Guard ships entered Kinmen restricted waters",
         "ja": "台湾海巡：中国海警局所属4隻が金門制限水域に入域",
-        "zh-Hant": "海巡署：中國海警4艘編隊進入金門限制水域"
+        "zh-Hant": "海巡署：中國海警4艘編隊進入金門限制水域",
+        "en": "Taiwan CGA: 4 China Coast Guard ships entered Kinmen restricted waters"
       },
       "summary": {
         "en": "Taiwan CGA reported four China Coast Guard ships entered Kinmen restricted waters on 9 November 2026 and left at 16:50.",
@@ -6738,9 +6738,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離（台方表态）",
-        "en": "Taiwan CGA: 海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離（台方表態）"
+        "ja": "台湾海巡署：海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離（台方表態）",
+        "en": "Taiwan CGA: 海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離 (Taiwan statement)"
       },
       "summary": {
         "ja": "海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離。 今(9)日東北季風增強，海象惡劣，中國海警船再度以編隊方式侵擾金門限制水域，第十二巡防區機先偵獲，立即調派巡防艇前推部署，強勢對應，並將中國海警船全數驅離。 14時50分，中國海警「14608」、「14531」、「14604」及「14530」等4艘船兩兩一組，分別自料羅東方及翟山西南方航入金門限制水域，海巡艇頂著強風大浪緊密監控其航行意圖，強勢阻擋中國海警船隊深入我國海域，並以中、英文無線電持續廣播驅離，中國海警船最終於16時50分全數航出金門限制水域。",
@@ -6821,9 +6821,9 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "台湾外交部：有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，外交部回應如下：（台方表态）",
-        "en": "Taiwan MOFA: 有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，外交部回應如下： (Taiwan statement)",
-        "zh-Hant": "臺灣外交部：有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，外交部回應如下：（台方表態）"
+        "ja": "台湾外交部：有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，",
+        "zh-Hant": "臺灣外交部：有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，",
+        "en": "Taiwan MOFA: 有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，"
       },
       "summary": {
         "ja": "有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，外交部回應如下：。 2026/11/08 總部位於英國倫敦的「對中政策跨國議會聯盟」（Inter-Parliamentary Alliance on China, IPAC）今（2026）年11月6日在荷蘭海牙舉行的IPAC年會中發布聲明，向國際社會示警，中國對民主國家日益擴大的境外干預及跨國鎮壓行徑。該聲明第六點並呼籲，民主國家政府官員，應擴大與台灣政府代表，以及民主異議人士、人權捍衛者及少數族群之僑民組織的正式接觸與公開諮詢。",
@@ -6903,9 +6903,9 @@
       "domain": "opinion",
       "action_kind": "protest_demarche",
       "title": {
-        "en": "Taiwan MOFA protest of China–Gabon joint statement language on Taiwan",
         "ja": "台湾外交部：中国とガボンの共同声明における台湾記述に抗議",
-        "zh-Hant": "中華民國外交部：抗議中國與加彭聯合聲明貶損臺灣主權"
+        "zh-Hant": "中華民國外交部：抗議中國與加彭聯合聲明貶損臺灣主權",
+        "en": "Taiwan MOFA protest of China–Gabon joint statement language on Taiwan"
       },
       "summary": {
         "en": "Taiwan MOFA issued a formal protest on 7 November 2026 against language in a China–Gabon joint statement, calling it false and an attempt to change the status quo.",
@@ -6979,12 +6979,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：国台办新闻发布会（2026-11-07）",
-        "en": "PRC statement: TAO press conference (2026-11-07)",
-        "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-07）"
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-11-07）",
+        "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-07）",
+        "en": "PRC statement: TAO press conference (2026-11-07)"
       },
       "summary": {
-        "ja": "中方表态：国台办新闻发布会（2026-11-07）",
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-11-07）",
         "en": "PRC statement: TAO press conference (2026-11-07)",
         "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-07）"
       },
@@ -7062,9 +7062,9 @@
       "indicator": "outlying_island_pressure_airspace",
       "grade": "alert",
       "title": {
-        "en": "Taiwan CGA: 4 China Coast Guard ships in Kinmen restricted waters (6 Nov)",
         "ja": "台湾海巡：11月6日、中国海警4隻が金門制限水域に入域",
-        "zh-Hant": "海巡署：11月6日中國海警4艘進入金門限制水域"
+        "zh-Hant": "海巡署：11月6日中國海警4艘進入金門限制水域",
+        "en": "Taiwan CGA: 4 China Coast Guard ships in Kinmen restricted waters (6 Nov)"
       },
       "summary": {
         "en": "Four named China Coast Guard ships entered Kinmen restricted waters at about 09:00 and left at 11:13, according to Taiwan CGA.",
@@ -7138,12 +7138,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は11/6の会見で、日中関係の困難は日本側の責任とし、台湾関連発言の是正と歴史問題への正しい態度を求めると述べた。",
-        "en": "PRC MFA spokesperson stated at the 6 November press conference that Japan is responsible for difficulties in bilateral relations and called for correction of Taiwan-related remarks and a correct attitude on history.",
-        "zh-Hant": "中國外交部發言人於11/6記者會表示，中日關係的困難責任在日方，並要求日方糾正涉台言論、以正確態度對待歷史問題。"
+        "zh-Hant": "中國外交部發言人於11/6記者會表示，中日關係的困難責任在日方，並要求日方糾正涉台言論、以正確態度對待歷史問題。",
+        "en": "PRC MFA spokesperson stated at the 6 November press conference that Japan is"
       },
       "summary": {
         "ja": "中国外交部報道官は11/6の会見で、日中関係の困難は日本側の責任とし、台湾関連発言の是正と歴史問題への正しい態度を求めると述べた。",
-        "en": "PRC MFA spokesperson stated at the 6 November press conference that Japan is responsible for difficulties in bilateral relations and called for correction of Taiwan-related remarks and a correct attitude on history.",
+        "en": "PRC MFA spokesperson stated at the 6 November press conference that Japan is",
         "zh-Hant": "中國外交部發言人於11/6記者會表示，中日關係的困難責任在日方，並要求日方糾正涉台言論、以正確態度對待歷史問題。"
       },
       "master_lang": "ja",
@@ -7234,12 +7234,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部は11月6日付の公告2026年第56号で、EUおよび日本原産の輸入ENBに対する反ダンピング調査の開始を公告した。",
-        "en": "In Announcement No. 56 of 2026 dated November 6, the PRC Ministry of Commerce announced the start of an anti-dumping investigation into imported ENB originating in the EU and Japan.",
-        "zh-Hant": "中國商務部於11月6日以公告2026年第56號，公告對原產於歐盟及日本的進口ENB展開反傾銷調查。"
+        "zh-Hant": "中國商務部於11月6日以公告2026年第56號，公告對原產於歐盟及日本的進口ENB展開反傾銷調查。",
+        "en": "In Announcement No. 56 of 2026 dated November 6,"
       },
       "summary": {
         "ja": "中国商務部は11月6日付の公告2026年第56号で、EUおよび日本原産の輸入ENBに対する反ダンピング調査の開始を公告した。",
-        "en": "In Announcement No. 56 of 2026 dated November 6, the PRC Ministry of Commerce announced the start of an anti-dumping investigation into imported ENB originating in the EU and Japan.",
+        "en": "In Announcement No. 56 of 2026 dated November 6,",
         "zh-Hant": "中國商務部於11月6日以公告2026年第56號，公告對原產於歐盟及日本的進口ENB展開反傾銷調查。"
       },
       "master_lang": "ja",
@@ -7342,12 +7342,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国の全国人民代表大会常務委員会は2026年11月6日に「反跨境腐敗法」を可決した（中国人大網掲載の法律本文）。",
-        "en": "The PRC NPC Standing Committee passed the Anti-Cross-Border Corruption Law on 6 November 2026 (full text on the NPC website).",
-        "zh-Hant": "中國全國人大常委會於2026年11月6日通過《反跨境腐敗法》（中國人大網刊載法律全文）。"
+        "zh-Hant": "中國全國人大常委會於2026年11月6日通過《反跨境腐敗法》（中國人大網刊載法律全文）。",
+        "en": "The PRC NPC Standing Committee passed the Anti-Cross-Border Corruption Law on 6"
       },
       "summary": {
         "ja": "中国の全国人民代表大会常務委員会は2026年11月6日に「反跨境腐敗法」を可決した（中国人大網掲載の法律本文）。",
-        "en": "The PRC NPC Standing Committee passed the Anti-Cross-Border Corruption Law on 6 November 2026 (full text on the NPC website).",
+        "en": "The PRC NPC Standing Committee passed the Anti-Cross-Border Corruption Law on 6",
         "zh-Hant": "中國全國人大常委會於2026年11月6日通過《反跨境腐敗法》（中國人大網刊載法律全文）。"
       },
       "master_lang": "ja",
@@ -7443,9 +7443,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離（台方表态）",
-        "en": "Taiwan CGA: 東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離（台方表態）"
+        "ja": "台湾海巡署：東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離（台方表態）",
+        "en": "Taiwan CGA: 東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離 (Taiwan statement)"
       },
       "summary": {
         "ja": "東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離。 受東北季風持續增強影響，近日金門周邊海象日趨惡劣，中國海警船今（6）日編隊進入金門限制水域，海洋委員會海巡署金馬澎分署第十二巡防區立即調派巡防艇前往應處，頂著強風大浪全力拒止監控驅離中國海警船隊，堅守崗位，展現守護海疆的決心。 今日9時許，第十二巡防區偵獲中國海警「14604」、「14530」、「14608」及「14531」等4艘海警船編隊接近金門限制水域，立即調派巡防艇前往，採取「一對一」併航監控拒止，持續利用中英文廣播喊話要求中國海警船航離。",
@@ -7525,12 +7525,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は11月5日の会見で、日本の安保三文書改定や防衛力整備を「再軍事化」と批判し、国際社会に「共同で押し返す」よう呼びかけた。",
-        "en": "At the November 5 press conference, the PRC MFA spokesperson criticized Japan's revision of its three security documents and its defense buildup as \"remilitarization\" and called on the international community to jointly push back.",
-        "zh-Hant": "中國外交部發言人於11月5日記者會上批評日本修訂安保三文件及整備防衛力為「再軍事化」，並呼籲國際社會「共同反制」。"
+        "zh-Hant": "中國外交部發言人於11月5日記者會上批評日本修訂安保三文件及整備防衛力為「再軍事化」，並呼籲國際社會「共同反制」。",
+        "en": "At the November 5 press conference,"
       },
       "summary": {
         "ja": "中国外交部報道官は11月5日の会見で、日本の安保三文書改定や防衛力整備を「再軍事化」と批判し、国際社会に「共同で押し返す」よう呼びかけた。",
-        "en": "At the November 5 press conference, the PRC MFA spokesperson criticized Japan's revision of its three security documents and its defense buildup as \"remilitarization\" and called on the international community to jointly push back.",
+        "en": "At the November 5 press conference,",
         "zh-Hant": "中國外交部發言人於11月5日記者會上批評日本修訂安保三文件及整備防衛力為「再軍事化」，並呼籲國際社會「共同反制」。"
       },
       "master_lang": "ja",
@@ -7616,14 +7616,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部が11月9日に公表した資料によると、TB-001の飛行が11月5日午後にあった。",
-        "en": "A document published by Japan's Joint Staff on 9 November reports a TB-001 flight on the afternoon of 5 November.",
-        "zh-Hant": "日本統合幕僚監部11月9日公布的資料顯示，TB-001於11月5日下午進行飛行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-05）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-05）",
+        "en": "A document published by Japan's Joint Staff on 9 November reports a TB-001"
       },
       "summary": {
-        "ja": "統合幕僚監部が11月9日に公表した資料によると、TB-001の飛行が11月5日午後にあった。",
-        "en": "A document published by Japan's Joint Staff on 9 November reports a TB-001 flight on the afternoon of 5 November.",
-        "zh-Hant": "日本統合幕僚監部11月9日公布的資料顯示，TB-001於11月5日下午進行飛行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-05）",
+        "en": "A document published by Japan's Joint Staff on 9 November reports a TB-001",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-05）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -7712,9 +7712,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果（台方表态）",
-        "en": "Taiwan CGA: 118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果（台方表態）"
+        "ja": "台湾海巡署：118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果（台方表態）",
+        "en": "Taiwan CGA: 118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」"
       },
       "summary": {
         "ja": "118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果。 為迎接專屬於海巡同仁的榮耀節日，並向長年堅守海防最前線、無畏風浪守護海疆的同仁及眷屬致敬，海洋委員會海巡署於今（5）日盛大舉辦118海巡節慶祝表揚典禮。典禮特別邀請海洋委員會管碧玲主任委員及行政院張惇涵秘書長親臨，分別頒發模範海巡人員及單位獎項，共同見證海巡榮光時刻。",
@@ -7793,14 +7793,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、11月4日21:00（JST）ごろ、宮古島北東約130kmで中国海軍ルーヤンIII級駆逐艦1隻を確認し、同艦が沖縄本島・宮古島間を北西進したと公表した。",
-        "en": "Japan's Joint Staff reported that at about 21:00 JST on November 4 one PLA Navy Luyang III-class destroyer was confirmed about 130 km northeast of Miyako-jima and sailed northwest between Okinawa and Miyako-jima.",
-        "zh-Hant": "日本統合幕僚監部公布，11月4日21:00（JST）左右，於宮古島東北約130km確認中國海軍旅洋III級驅逐艦1艘，該艦通過沖繩本島與宮古島之間向西北航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-04）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-04）",
+        "en": "Japan's Joint Staff reported that at about 21:00 JST on November 4 one PLA Navy"
       },
       "summary": {
-        "ja": "統合幕僚監部は、11月4日21:00（JST）ごろ、宮古島北東約130kmで中国海軍ルーヤンIII級駆逐艦1隻を確認し、同艦が沖縄本島・宮古島間を北西進したと公表した。",
-        "en": "Japan's Joint Staff reported that at about 21:00 JST on November 4 one PLA Navy Luyang III-class destroyer was confirmed about 130 km northeast of Miyako-jima and sailed northwest between Okinawa and Miyako-jima.",
-        "zh-Hant": "日本統合幕僚監部公布，11月4日21:00（JST）左右，於宮古島東北約130km確認中國海軍旅洋III級驅逐艦1艘，該艦通過沖繩本島與宮古島之間向西北航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-04）",
+        "en": "Japan's Joint Staff reported that at about 21:00 JST on November 4 one PLA Navy",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-04）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -7886,9 +7886,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權（台方表态）",
-        "en": "Taiwan CGA: 中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權（台方表態）"
+        "ja": "台湾海巡署：中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權（台方表態）",
+        "en": "Taiwan CGA: 中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權 (Taiwan statement)"
       },
       "summary": {
         "ja": "中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權。 今（4）日下午，中國海警船再度以4艘編隊方式侵擾金門水域，海巡艇立即採取一對一併航，全程嚴密監控，強勢回應，成功將中國海警船全數驅離。 海巡署金馬澎分署第十二巡防區於今日14時許偵獲中國海警船隊集結情事，立即調派巡防艇前推應處，14時52分，中國海警舷號「14608」、「14531」、「14604」及「14530」等4艘海警船採一路縱隊，自烈嶼南方航入金門禁止水域。海巡艇立即實施併航監控與全程蒐證，並持續透過中、英文無線電廣播嚴正告警，要求其立即轉向航離。",
@@ -7969,12 +7969,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：国台办新闻发布会（2026-11-04）",
-        "en": "PRC statement: TAO press conference (2026-11-04)",
-        "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-04）"
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-11-04）",
+        "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-04）",
+        "en": "PRC statement: TAO press conference (2026-11-04)"
       },
       "summary": {
-        "ja": "中方表态：国台办新闻发布会（2026-11-04）",
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-11-04）",
         "en": "PRC statement: TAO press conference (2026-11-04)",
         "zh-Hant": "中方表態：國台辦新聞發布會（2026-11-04）"
       },
@@ -8051,12 +8051,12 @@
       "domain": "military",
       "title": {
         "ja": "防衛省は、11月2日に中国軍のWZ-7無人機2機が東シナ海から沖縄本島と宮古島の間を通過して太平洋に入り、航空自衛隊の戦闘機が緊急発進したと公表した。",
-        "en": "Japan's Ministry of Defense reported that on November 2 two PLA WZ-7 unmanned aircraft flew from the East China Sea between Okinawa and Miyako-jima into the Pacific and back; JASDF fighters scrambled.",
-        "zh-Hant": "日本防衛省公布，11月2日中國軍WZ-7無人機2架自東海通過沖繩本島與宮古島之間進入太平洋，航空自衛隊戰鬥機緊急升空應對。"
+        "zh-Hant": "日本防衛省公布，11月2日中國軍WZ-7無人機2架自東海通過沖繩本島與宮古島之間進入太平洋，航空自衛隊戰鬥機緊急升空應對。",
+        "en": "Japan's Ministry of Defense reported that on November 2 two PLA WZ-7 unmanned"
       },
       "summary": {
         "ja": "防衛省は、11月2日に中国軍のWZ-7無人機2機が東シナ海から沖縄本島と宮古島の間を通過して太平洋に入り、航空自衛隊の戦闘機が緊急発進したと公表した。",
-        "en": "Japan's Ministry of Defense reported that on November 2 two PLA WZ-7 unmanned aircraft flew from the East China Sea between Okinawa and Miyako-jima into the Pacific and back; JASDF fighters scrambled.",
+        "en": "Japan's Ministry of Defense reported that on November 2 two PLA WZ-7 unmanned",
         "zh-Hant": "日本防衛省公布，11月2日中國軍WZ-7無人機2架自東海通過沖繩本島與宮古島之間進入太平洋，航空自衛隊戰鬥機緊急升空應對。"
       },
       "master_lang": "ja",
@@ -8141,14 +8141,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、11月2日午前1時頃、駆逐艦121とフチ級補給艦890が久米島南西約70kmから南東進し、沖縄本島・宮古島間を通過して太平洋へ向かったと公表した。",
-        "en": "Japan's Joint Staff reported that around 1 a.m. JST on November 2, destroyer 121 and Fuchi-class supply ship 890 sailed southeast from about 70 km southwest of Kume-jima, passing between Okinawa and Miyako-jima toward the Pacific.",
-        "zh-Hant": "日本統合幕僚監部公布，11月2日凌晨1時左右，驅逐艦121與福池級補給艦890自久米島西南約70km向東南航行，通過沖繩本島與宮古島之間駛向太平洋。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-02）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-02）",
+        "en": "Japan's Joint Staff reported that around 1 a.m."
       },
       "summary": {
-        "ja": "統合幕僚監部は、11月2日午前1時頃、駆逐艦121とフチ級補給艦890が久米島南西約70kmから南東進し、沖縄本島・宮古島間を通過して太平洋へ向かったと公表した。",
-        "en": "Japan's Joint Staff reported that around 1 a.m. JST on November 2, destroyer 121 and Fuchi-class supply ship 890 sailed southeast from about 70 km southwest of Kume-jima, passing between Okinawa and Miyako-jima toward the Pacific.",
-        "zh-Hant": "日本統合幕僚監部公布，11月2日凌晨1時左右，驅逐艦121與福池級補給艦890自久米島西南約70km向東南航行，通過沖繩本島與宮古島之間駛向太平洋。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-02）",
+        "en": "Japan's Joint Staff reported that around 1 a.m.",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-02）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -8234,9 +8234,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權（台方表态）",
-        "en": "Taiwan CGA: 中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權（台方表態）"
+        "ja": "台湾海巡署：中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權（台方表態）",
+        "en": "Taiwan CGA: 中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權 (Taiwan statement)"
       },
       "summary": {
         "ja": "中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權。 中國海警侵擾金門海域不斷，繼10月30日派遣4艘海警船1天2度編隊侵擾後，今（2）日下午再度編隊進入金門限制水域。海巡署金馬澎分署第十二巡防區立即調派4艘巡防艇前往應處，全時掌握周邊海域動態，全力應對中國海警船侵擾作為，展現堅定守護海疆之決心。 今（2）日15時許，第十二巡防區偵獲中國海警「14608」、「14531」、「14602」及「14530」等4艘海警船，分別自金門料羅東方及大帽山西南方兩兩編隊接近並航入金門限制水域。",
@@ -8316,12 +8316,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国国防部は11月1日付の動画で、日本のテレビドラマVIVANT第2季が歴史を歪曲し日本の侵略史を洗白しようとしていると批判した。",
-        "en": "In a video dated November 1, the PRC Ministry of National Defense criticized the Japanese TV drama VIVANT season 2, stating that it distorts history and attempts to whitewash Japan's history of aggression.",
-        "zh-Hant": "中國國防部於11月1日發布的影片中，批評日本電視劇VIVANT第2季歪曲歷史、企圖洗白日本侵略史。"
+        "zh-Hant": "中國國防部於11月1日發布的影片中，批評日本電視劇VIVANT第2季歪曲歷史、企圖洗白日本侵略史。",
+        "en": "In a video dated November 1,"
       },
       "summary": {
         "ja": "中国国防部は11月1日付の動画で、日本のテレビドラマVIVANT第2季が歴史を歪曲し日本の侵略史を洗白しようとしていると批判した。",
-        "en": "In a video dated November 1, the PRC Ministry of National Defense criticized the Japanese TV drama VIVANT season 2, stating that it distorts history and attempts to whitewash Japan's history of aggression.",
+        "en": "In a video dated November 1,",
         "zh-Hant": "中國國防部於11月1日發布的影片中，批評日本電視劇VIVANT第2季歪曲歷史、企圖洗白日本侵略史。"
       },
       "master_lang": "ja",
@@ -8407,14 +8407,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、11月1日正午頃、ルーヤンIII級ミサイル駆逐艦121とフユ級補給艦901が宮古島南東約210kmから北西進し、沖縄本島・宮古島間を通過して東シナ海へ向かったと公表した。",
-        "en": "Japan's Joint Staff reported that around noon JST on November 1, Luyang III-class destroyer 121 and Fuyu-class supply ship 901 sailed northwest from about 210 km southeast of Miyako-jima, passing between Okinawa and Miyako-jima.",
-        "zh-Hant": "日本統合幕僚監部公布，11月1日中午左右，旅洋III級飛彈驅逐艦121與福池級補給艦901自宮古島東南約210km向西北航行，通過沖繩本島與宮古島之間駛向東海。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-01）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-01）",
+        "en": "Japan's Joint Staff reported that around noon JST on November 1,"
       },
       "summary": {
-        "ja": "統合幕僚監部は、11月1日正午頃、ルーヤンIII級ミサイル駆逐艦121とフユ級補給艦901が宮古島南東約210kmから北西進し、沖縄本島・宮古島間を通過して東シナ海へ向かったと公表した。",
-        "en": "Japan's Joint Staff reported that around noon JST on November 1, Luyang III-class destroyer 121 and Fuyu-class supply ship 901 sailed northwest from about 210 km southeast of Miyako-jima, passing between Okinawa and Miyako-jima.",
-        "zh-Hant": "日本統合幕僚監部公布，11月1日中午左右，旅洋III級飛彈驅逐艦121與福池級補給艦901自宮古島東南約210km向西北航行，通過沖繩本島與宮古島之間駛向東海。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-11-01）",
+        "en": "Japan's Joint Staff reported that around noon JST on November 1,",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-01）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -8503,13 +8503,13 @@
         "territorial_sea"
       ],
       "title": {
-        "en": "Japan Coast Guard: Diaoyutai / Senkaku Islands October 2026 — 110 contiguous-zone entries, 4 territorial",
         "ja": "海上保安庁：尖閣諸島 2026年10月 接続水域のべ110隻、領海侵入のべ4隻",
-        "zh-Hant": "日本海上保安廳：釣魚臺列嶼 2026年10月 連接水域共110艘次、領海進入共4艘次"
+        "zh-Hant": "日本海上保安廳：釣魚臺列嶼 2026年10月 連接水域共110艘次、領海進入共4艘次",
+        "en": "Japan Coast Guard: Diaoyutai / Senkaku Islands October 2026 — 110"
       },
       "summary": {
         "en": "JCG monthly table for October 2026 records 28 days / 110 ship-times in the contiguous zone and 1 day / 4 ship-times inside territorial sea around the islands.",
-        "ja": "海保の令和8年10月表は、当該諸島周辺で接続水域入域28日・のべ110隻、領海侵入1日・のべ4隻。",
+        "ja": "海上保安庁：尖閣諸島 2026年10月 接続水域のべ110隻、領海侵入のべ4隻",
         "zh-Hant": "海保令和8年10月表：該島群周邊連接水域28日、共110艘次；領海進入1日、共4艘次。"
       },
       "assets": {
@@ -8579,14 +8579,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、ジャンカイII級フリゲート532が10月31日午前0時頃、奄美大島北東沖から横当島との間を南西進したと公表した。",
-        "en": "Japan's Joint Staff reported that Jiangkai II-class frigate 532 sailed southwest from waters northeast of Amami-Oshima through the area between it and Yokoate-jima at around midnight JST on October 31.",
-        "zh-Hant": "日本統合幕僚監部公布，江凱II級巡防艦532於10月31日凌晨0時左右，自奄美大島東北方海域經與橫當島之間向西南航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-31）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-31）",
+        "en": "Japan's Joint Staff reported that Jiangkai II-class frigate 532 sailed"
       },
       "summary": {
-        "ja": "統合幕僚監部は、ジャンカイII級フリゲート532が10月31日午前0時頃、奄美大島北東沖から横当島との間を南西進したと公表した。",
-        "en": "Japan's Joint Staff reported that Jiangkai II-class frigate 532 sailed southwest from waters northeast of Amami-Oshima through the area between it and Yokoate-jima at around midnight JST on October 31.",
-        "zh-Hant": "日本統合幕僚監部公布，江凱II級巡防艦532於10月31日凌晨0時左右，自奄美大島東北方海域經與橫當島之間向西南航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-31）",
+        "en": "Japan's Joint Staff reported that Jiangkai II-class frigate 532 sailed",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-31）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -8670,14 +8670,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、10月31日午後、推定中国無人機1機が東シナ海から与那国島と台湾の間を通過して太平洋に進出し、航空自衛隊が緊急発進したと公表した。",
-        "en": "Japan's Joint Staff reported that on the afternoon of October 31 one presumed Chinese unmanned aircraft flew from the East China Sea between Yonaguni and Taiwan into the Pacific; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部公布，10月31日下午，推定為中國的無人機1架自東海經與那國島與臺灣之間進入太平洋，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-31）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-31）",
+        "en": "Japan's Joint Staff reported that on the afternoon of October 31 one presumed"
       },
       "summary": {
-        "ja": "統合幕僚監部は、10月31日午後、推定中国無人機1機が東シナ海から与那国島と台湾の間を通過して太平洋に進出し、航空自衛隊が緊急発進したと公表した。",
-        "en": "Japan's Joint Staff reported that on the afternoon of October 31 one presumed Chinese unmanned aircraft flew from the East China Sea between Yonaguni and Taiwan into the Pacific; JASDF fighters scrambled.",
-        "zh-Hant": "日本統合幕僚監部公布，10月31日下午，推定為中國的無人機1架自東海經與那國島與臺灣之間進入太平洋，航空自衛隊緊急升空應對。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-31）",
+        "en": "Japan's Joint Staff reported that on the afternoon of October 31 one presumed",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-31）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -8766,9 +8766,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離（台方表态）",
-        "en": "Taiwan CGA: 中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離（台方表態）"
+        "ja": "台湾海巡署：中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離（台湾側の公式立場）",
+        "zh-Hant": "臺灣海巡署：中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離（台方表態）",
+        "en": "Taiwan CGA: 中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離 (Taiwan statement)"
       },
       "summary": {
         "ja": "中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離。 海巡署東南沙分署東沙指揮部於今（31）日清晨，在東沙島西北方海域偵獲「中國海警3102」未開啟船舶自動識別系統（AIS），以暗船方式隱匿行蹤航向東沙水域，東沙指揮部立即調派線上「巡護七號」前推部署，4時許掌握海警船自東沙島西方進入我限制水域，「巡護七號」立即趨前強勢驅離，目前仍於現場持續對峙中。",
@@ -8852,9 +8852,9 @@
         "ais_off"
       ],
       "title": {
-        "en": "Taiwan CGA: China Coast Guard 3102 entered Dongsha restricted waters with AIS off",
         "ja": "台湾海巡：中国海警3102がAISを止め東沙制限水域に入域",
-        "zh-Hant": "海巡署：中國海警3102關閉AIS進入東沙限制水域"
+        "zh-Hant": "海巡署：中國海警3102關閉AIS進入東沙限制水域",
+        "en": "Taiwan CGA: China Coast Guard 3102 entered Dongsha restricted waters with AIS"
       },
       "summary": {
         "en": "Taiwan CGA said China Coast Guard 3102 entered Dongsha restricted waters with AIS off. It reported 13 expulsions and 16 ship-times at Dongsha so far in 2026.",
@@ -8935,9 +8935,9 @@
       "indicator": "coast_guard_activity",
       "grade": "elevated",
       "title": {
-        "ja": "台湾海巡署：針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，並嚴正駁斥中國海警「假執法、真騷擾」（台方表态）",
-        "en": "Taiwan CGA: 針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，並嚴正駁斥中國海警「假執法、真騷擾」 (Taiwan statement)",
-        "zh-Hant": "臺灣海巡署：針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，並嚴正駁斥中國海警「假執法、真騷擾」（台方表態）"
+        "ja": "台湾海巡署：針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，",
+        "zh-Hant": "臺灣海巡署：針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，",
+        "en": "Taiwan CGA: 針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，"
       },
       "summary": {
         "ja": "針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，並嚴正駁斥中國海警「假執法、真騷擾」的認知作戰如下：。 一、海巡署運用聯合情監偵手段，全程嚴密掌握中國海警1308「虎獅艦」、2303「梅山艦」等2船動態，目前由海巡署「吉安艦」等艦艇持續在線上監控中。 二、海巡署表示，中華民國臺灣是主權獨立的國家，與中華人民共和國互不隸屬。國際法遵循「有陸地，始有海洋」原則，我國在臺灣東部專屬經濟海域擁有主權權利與管轄權，中國對臺灣各海域絕無管轄權。",
@@ -9017,12 +9017,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は10月29日の会見で、日米の安全保障協力は地域の平和を損なってはならないと述べ、日本の文化製品を通じて中国を中傷する勢力があると述べた。",
-        "en": "At the October 29 press conference, the PRC MFA spokesperson stated that Japan-US security cooperation must not undermine regional peace and that some forces use Japanese cultural products to smear China.",
-        "zh-Hant": "中國外交部發言人在10月29日記者會上表示，日美安全合作不應損害地區和平，並稱有勢力透過日本文化產品抹黑中國。"
+        "zh-Hant": "中國外交部發言人在10月29日記者會上表示，日美安全合作不應損害地區和平，並稱有勢力透過日本文化產品抹黑中國。",
+        "en": "At the October 29 press conference,"
       },
       "summary": {
         "ja": "中国外交部報道官は10月29日の会見で、日米の安全保障協力は地域の平和を損なってはならないと述べ、日本の文化製品を通じて中国を中傷する勢力があると述べた。",
-        "en": "At the October 29 press conference, the PRC MFA spokesperson stated that Japan-US security cooperation must not undermine regional peace and that some forces use Japanese cultural products to smear China.",
+        "en": "At the October 29 press conference,",
         "zh-Hant": "中國外交部發言人在10月29日記者會上表示，日美安全合作不應損害地區和平，並稱有勢力透過日本文化產品抹黑中國。"
       },
       "master_lang": "ja",
@@ -9111,12 +9111,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国国防部報道官は10月29日、日本の軍事活動を「地域安全保障への現実の脅威」と表現し、台湾をめぐる「軍事的挑発」には「耐え難い代償」を払うことになると述べた。",
-        "en": "On October 29, the PRC defense ministry spokesperson described Japan's military activities as a \"real threat to regional security\" and stated that \"military provocation\" over Taiwan would incur an \"unbearable cost\".",
-        "zh-Hant": "中國國防部發言人10月29日表示，日本的軍事活動是「對地區安全的現實威脅」，並稱在台灣問題上進行「軍事挑釁」將付出「難以承受的代價」。"
+        "zh-Hant": "中國國防部發言人10月29日表示，日本的軍事活動是「對地區安全的現實威脅」，並稱在台灣問題上進行「軍事挑釁」將付出「難以承受的代價」。",
+        "en": "On October 29,"
       },
       "summary": {
         "ja": "中国国防部報道官は10月29日、日本の軍事活動を「地域安全保障への現実の脅威」と表現し、台湾をめぐる「軍事的挑発」には「耐え難い代償」を払うことになると述べた。",
-        "en": "On October 29, the PRC defense ministry spokesperson described Japan's military activities as a \"real threat to regional security\" and stated that \"military provocation\" over Taiwan would incur an \"unbearable cost\".",
+        "en": "On October 29,",
         "zh-Hant": "中國國防部發言人10月29日表示，日本的軍事活動是「對地區安全的現實威脅」，並稱在台灣問題上進行「軍事挑釁」將付出「難以承受的代價」。"
       },
       "master_lang": "ja",
@@ -9205,14 +9205,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月29日14時頃、東調級情報収集艦1隻（船番号798）が宮崎県都井岬の南東約60kmの海域を西進し、大隅海峡を通過して東シナ海へ向かった。",
-        "en": "Japan's Joint Staff reported that around 14:00 on October 29 one Dongdiao-class intelligence-gathering ship (hull number 798) sailed west through the Osumi Strait toward the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部表示，10月29日14時左右，東調級情報收集艦1艘（舷號798）在宮崎縣都井岬東南約60km海域西行，通過大隅海峽駛向東海。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-29）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-29）",
+        "en": "Japan's Joint Staff reported that around 14:00 on October 29 one Dongdiao-class"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月29日14時頃、東調級情報収集艦1隻（船番号798）が宮崎県都井岬の南東約60kmの海域を西進し、大隅海峡を通過して東シナ海へ向かった。",
-        "en": "Japan's Joint Staff reported that around 14:00 on October 29 one Dongdiao-class intelligence-gathering ship (hull number 798) sailed west through the Osumi Strait toward the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部表示，10月29日14時左右，東調級情報收集艦1艘（舷號798）在宮崎縣都井岬東南約60km海域西行，通過大隅海峽駛向東海。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-29）",
+        "en": "Japan's Joint Staff reported that around 14:00 on October 29 one Dongdiao-class",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-29）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -9297,14 +9297,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月29日、TB-001偵察・攻撃型無人機1機とY-9哨戒機1機が沖縄本島・宮古島間を通過して太平洋へ進出し、反転後に大陸方面へ向かった。",
-        "en": "Japan's Joint Staff reported that on October 29 one TB-001 reconnaissance/attack drone and one Y-9 patrol aircraft passed between Okinawa Island and Miyako Island into the Pacific, then returned toward the continent.",
-        "zh-Hant": "日本統合幕僚監部表示，10月29日TB-001偵察攻擊型無人機1架與Y-9巡邏機1架通過沖繩本島與宮古島之間進入太平洋，折返後飛向大陸方向。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-29）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-29）",
+        "en": "Japan's Joint Staff reported that on October 29 one TB-001"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月29日、TB-001偵察・攻撃型無人機1機とY-9哨戒機1機が沖縄本島・宮古島間を通過して太平洋へ進出し、反転後に大陸方面へ向かった。",
-        "en": "Japan's Joint Staff reported that on October 29 one TB-001 reconnaissance/attack drone and one Y-9 patrol aircraft passed between Okinawa Island and Miyako Island into the Pacific, then returned toward the continent.",
-        "zh-Hant": "日本統合幕僚監部表示，10月29日TB-001偵察攻擊型無人機1架與Y-9巡邏機1架通過沖繩本島與宮古島之間進入太平洋，折返後飛向大陸方向。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-29）",
+        "en": "Japan's Joint Staff reported that on October 29 one TB-001",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-29）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -9388,14 +9388,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月28日、BZK-005偵察無人機1機とY-9情報収集機1機が沖縄本島・宮古島間を往復し、別のY-9哨戒機1機が東シナ海上空を飛行した。",
-        "en": "Japan's Joint Staff reported that on October 28 one BZK-005 reconnaissance drone and one Y-9 intelligence-gathering aircraft transited between Okinawa Island and Miyako Island and back, while one Y-9 patrol aircraft flew over the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部表示，10月28日BZK-005偵察無人機1架與Y-9情報收集機1架往返通過沖繩本島與宮古島之間，另有Y-9巡邏機1架在東海上空飛行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-28）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-28）",
+        "en": "Japan's Joint Staff reported that on October 28 one BZK-005 reconnaissance"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月28日、BZK-005偵察無人機1機とY-9情報収集機1機が沖縄本島・宮古島間を往復し、別のY-9哨戒機1機が東シナ海上空を飛行した。",
-        "en": "Japan's Joint Staff reported that on October 28 one BZK-005 reconnaissance drone and one Y-9 intelligence-gathering aircraft transited between Okinawa Island and Miyako Island and back, while one Y-9 patrol aircraft flew over the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部表示，10月28日BZK-005偵察無人機1架與Y-9情報收集機1架往返通過沖繩本島與宮古島之間，另有Y-9巡邏機1架在東海上空飛行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-28）",
+        "en": "Japan's Joint Staff reported that on October 28 one BZK-005 reconnaissance",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-28）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -9481,12 +9481,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：国台办新闻发布会（2026-10-28）",
-        "en": "PRC statement: TAO press conference (2026-10-28)",
-        "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-28）"
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-10-28）",
+        "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-28）",
+        "en": "PRC statement: TAO press conference (2026-10-28)"
       },
       "summary": {
-        "ja": "中方表态：国台办新闻发布会（2026-10-28）",
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-10-28）",
         "en": "PRC statement: TAO press conference (2026-10-28)",
         "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-28）"
       },
@@ -9564,14 +9564,14 @@
       "indicator": "coast_guard_activity",
       "grade": "alert",
       "title": {
-        "ja": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9",
-        "en": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9",
-        "zh-Hant": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9"
+        "ja": "海上保安庁 当該諸島周辺の動向（2026-10-28）",
+        "zh-Hant": "海上保安廳 該島群周邊動向（2026-10-28）",
+        "en": "Japan Coast Guard waters around the islands (2026-10-28)"
       },
       "summary": {
-        "ja": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）",
-        "en": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）",
-        "zh-Hant": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）"
+        "ja": "海上保安庁 当該諸島周辺の動向（2026-10-28）",
+        "en": "Japan Coast Guard waters around the islands (2026-10-28)",
+        "zh-Hant": "海上保安廳 該島群周邊動向（2026-10-28）"
       },
       "assets": {
         "days": 28,
@@ -9653,12 +9653,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は10月27日の定例会見で、日本の「右翼勢力」が東京裁判判決に抗い侵略を否定・美化していると述べ、国際社会に共同で反対するよう呼びかけた。",
-        "en": "At the October 27 regular press conference, the PRC MFA spokesperson stated that Japan's \"right-wing forces\" resist the Tokyo Trial verdict and deny or glorify aggression, and called on the international community to jointly oppose this.",
-        "zh-Hant": "中國外交部發言人在10月27日例行記者會上表示，日本「右翼勢力」抗拒東京審判判決並否認、美化侵略，呼籲國際社會共同反對。"
+        "zh-Hant": "中國外交部發言人在10月27日例行記者會上表示，日本「右翼勢力」抗拒東京審判判決並否認、美化侵略，呼籲國際社會共同反對。",
+        "en": "At the October 27 regular press conference,"
       },
       "summary": {
         "ja": "中国外交部報道官は10月27日の定例会見で、日本の「右翼勢力」が東京裁判判決に抗い侵略を否定・美化していると述べ、国際社会に共同で反対するよう呼びかけた。",
-        "en": "At the October 27 regular press conference, the PRC MFA spokesperson stated that Japan's \"right-wing forces\" resist the Tokyo Trial verdict and deny or glorify aggression, and called on the international community to jointly oppose this.",
+        "en": "At the October 27 regular press conference,",
         "zh-Hant": "中國外交部發言人在10月27日例行記者會上表示，日本「右翼勢力」抗拒東京審判判決並否認、美化侵略，呼籲國際社會共同反對。"
       },
       "master_lang": "ja",
@@ -9744,14 +9744,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部の発表によると、中国海軍の艦艇群が10月27日に沖縄本島と宮古島の間を南東進した。",
-        "en": "According to the Japan Joint Staff, a PRC Navy vessel group sailed southeast between Okinawa main island and Miyako Island on October 27.",
-        "zh-Hant": "日本統合幕僚監部發表稱，中國海軍艦艇群於10月27日在沖繩本島與宮古島之間向東南航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "According to the Japan Joint Staff,"
       },
       "summary": {
-        "ja": "統合幕僚監部の発表によると、中国海軍の艦艇群が10月27日に沖縄本島と宮古島の間を南東進した。",
-        "en": "According to the Japan Joint Staff, a PRC Navy vessel group sailed southeast between Okinawa main island and Miyako Island on October 27.",
-        "zh-Hant": "日本統合幕僚監部發表稱，中國海軍艦艇群於10月27日在沖繩本島與宮古島之間向東南航行。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "According to the Japan Joint Staff,",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -9835,14 +9835,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月27日10時頃、中国海軍艦艇3隻と中国海警船2307の計4隻が口永良部島西方約200kmの海域から大隅海峡を東進し太平洋へ向かった。",
-        "en": "Japan's Joint Staff reported that around 10:00 on October 27, three PLA Navy vessels and China Coast Guard vessel 2307, 4 ships in total, sailed east through the Osumi Strait toward the Pacific.",
-        "zh-Hant": "日本統合幕僚監部表示，10月27日10時左右，中國海軍艦艇3艘與中國海警船2307共4艘，自口永良部島以西約200km海域東向通過大隅海峽，駛向太平洋。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "Japan's Joint Staff reported that around 10:00 on October 27,"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月27日10時頃、中国海軍艦艇3隻と中国海警船2307の計4隻が口永良部島西方約200kmの海域から大隅海峡を東進し太平洋へ向かった。",
-        "en": "Japan's Joint Staff reported that around 10:00 on October 27, three PLA Navy vessels and China Coast Guard vessel 2307, 4 ships in total, sailed east through the Osumi Strait toward the Pacific.",
-        "zh-Hant": "日本統合幕僚監部表示，10月27日10時左右，中國海軍艦艇3艘與中國海警船2307共4艘，自口永良部島以西約200km海域東向通過大隅海峽，駛向太平洋。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "Japan's Joint Staff reported that around 10:00 on October 27,",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -9926,14 +9926,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月27日、ルーヤンIII級駆逐艦117番艦とジャンカイII級フリゲート546番艦が久米島西方海域で確認され、南東進して太平洋へ向かった。",
-        "en": "Japan's Joint Staff reported that on October 27 Luyang III-class destroyer 117 and Jiangkai II-class frigate 546 were confirmed west of Kumejima and sailed southeast toward the Pacific.",
-        "zh-Hant": "日本統合幕僚監部表示，10月27日在久米島以西海域確認旅洋III級驅逐艦117號艦與江凱II級巡防艦546號艦，兩艦向東南航行，駛向太平洋。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "Japan's Joint Staff reported that on October 27 Luyang III-class destroyer 117"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月27日、ルーヤンIII級駆逐艦117番艦とジャンカイII級フリゲート546番艦が久米島西方海域で確認され、南東進して太平洋へ向かった。",
-        "en": "Japan's Joint Staff reported that on October 27 Luyang III-class destroyer 117 and Jiangkai II-class frigate 546 were confirmed west of Kumejima and sailed southeast toward the Pacific.",
-        "zh-Hant": "日本統合幕僚監部表示，10月27日在久米島以西海域確認旅洋III級驅逐艦117號艦與江凱II級巡防艦546號艦，兩艦向東南航行，駛向太平洋。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "Japan's Joint Staff reported that on October 27 Luyang III-class destroyer 117",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -10017,14 +10017,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月27日、レンハイ級駆逐艦102番艦とフチ級補給艦903番艦が沖縄本島・宮古島間を南東進し太平洋へ向かった。",
-        "en": "Japan's Joint Staff reported that on October 27 Renhai-class destroyer 102 and Fuchi-class replenishment ship 903 sailed southeast between Okinawa Island and Miyako Island toward the Pacific.",
-        "zh-Hant": "日本統合幕僚監部表示，10月27日刃海級驅逐艦102號艦與福池級補給艦903號艦通過沖繩本島與宮古島之間向東南航行，駛向太平洋。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "Japan's Joint Staff reported that on October 27 Renhai-class destroyer 102 and"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月27日、レンハイ級駆逐艦102番艦とフチ級補給艦903番艦が沖縄本島・宮古島間を南東進し太平洋へ向かった。",
-        "en": "Japan's Joint Staff reported that on October 27 Renhai-class destroyer 102 and Fuchi-class replenishment ship 903 sailed southeast between Okinawa Island and Miyako Island toward the Pacific.",
-        "zh-Hant": "日本統合幕僚監部表示，10月27日刃海級驅逐艦102號艦與福池級補給艦903號艦通過沖繩本島與宮古島之間向東南航行，駛向太平洋。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "Japan's Joint Staff reported that on October 27 Renhai-class destroyer 102 and",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -10108,14 +10108,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月27日、中国軍Y-9情報収集機1機が沖縄本島・宮古島間を通過して太平洋へ進出し、奄美大島沖で反転して大陸方面へ向かった。",
-        "en": "Japan's Joint Staff reported that on October 27 one PLA Y-9 intelligence-gathering aircraft passed between Okinawa Island and Miyako Island into the Pacific, flew to off Amami Oshima, then returned toward the continent.",
-        "zh-Hant": "日本統合幕僚監部表示，10月27日1架中國軍方Y-9情報收集機通過沖繩本島與宮古島之間進入太平洋，飛至奄美大島外海後折返，飛向大陸方向。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "Japan's Joint Staff reported that on October 27 one PLA Y-9"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月27日、中国軍Y-9情報収集機1機が沖縄本島・宮古島間を通過して太平洋へ進出し、奄美大島沖で反転して大陸方面へ向かった。",
-        "en": "Japan's Joint Staff reported that on October 27 one PLA Y-9 intelligence-gathering aircraft passed between Okinawa Island and Miyako Island into the Pacific, flew to off Amami Oshima, then returned toward the continent.",
-        "zh-Hant": "日本統合幕僚監部表示，10月27日1架中國軍方Y-9情報收集機通過沖繩本島與宮古島之間進入太平洋，飛至奄美大島外海後折返，飛向大陸方向。"
+        "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
+        "en": "Japan's Joint Staff reported that on October 27 one PLA Y-9",
+        "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -10200,12 +10200,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は10月26日の定例会見で、日本の元首相への弔意を示し、日中四つの政治文書に言及して現政権に自己反省を求めたと述べた。",
-        "en": "At the October 26 regular press conference, the PRC MFA spokesperson expressed condolences for a former Japanese prime minister and, citing the four China-Japan political documents, urged the current government to self-reflect.",
-        "zh-Hant": "中國外交部發言人在10月26日例行記者會上對日本前首相逝世表示哀悼，並提及中日四個政治文件，要求現政府自我反省。"
+        "zh-Hant": "中國外交部發言人在10月26日例行記者會上對日本前首相逝世表示哀悼，並提及中日四個政治文件，要求現政府自我反省。",
+        "en": "At the October 26 regular press conference,"
       },
       "summary": {
         "ja": "中国外交部報道官は10月26日の定例会見で、日本の元首相への弔意を示し、日中四つの政治文書に言及して現政権に自己反省を求めたと述べた。",
-        "en": "At the October 26 regular press conference, the PRC MFA spokesperson expressed condolences for a former Japanese prime minister and, citing the four China-Japan political documents, urged the current government to self-reflect.",
+        "en": "At the October 26 regular press conference,",
         "zh-Hant": "中國外交部發言人在10月26日例行記者會上對日本前首相逝世表示哀悼，並提及中日四個政治文件，要求現政府自我反省。"
       },
       "master_lang": "ja",
@@ -10292,12 +10292,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：国台办新闻发布会（2026-10-21）",
-        "en": "PRC statement: TAO press conference (2026-10-21)",
-        "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-21）"
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-10-21）",
+        "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-21）",
+        "en": "PRC statement: TAO press conference (2026-10-21)"
       },
       "summary": {
-        "ja": "中方表态：国台办新闻发布会（2026-10-21）",
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-10-21）",
         "en": "PRC statement: TAO press conference (2026-10-21)",
         "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-21）"
       },
@@ -10373,13 +10373,13 @@
       "direction": "china_japan",
       "domain": "opinion",
       "title": {
-        "ja": "中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ、その目的を日本の再軍事化・核兵器保有の試みを阻止することと説明した。",
-        "en": "PRC MFA spokesperson stated at the October 21 press conference that China implements export controls on Japan in accordance with laws and regulations, describing the purpose as stopping Japan's remilitarisation and attempts to possess nuclear weapons.",
-        "zh-Hant": "中國外交部發言人於10月21日記者會表示「中國依法依規對日本實施出口管制」，並說明其目的在於阻止日本再軍事化及擁有核武器的企圖。"
+        "ja": "中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ、",
+        "zh-Hant": "中國外交部發言人於10月21日記者會表示「中國依法依規對日本實施出口管制」，並說明其目的在於阻止日本再軍事化及擁有核武器的企圖。",
+        "en": "PRC MFA spokesperson stated at the October 21 press conference that China"
       },
       "summary": {
-        "ja": "中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ、その目的を日本の再軍事化・核兵器保有の試みを阻止することと説明した。",
-        "en": "PRC MFA spokesperson stated at the October 21 press conference that China implements export controls on Japan in accordance with laws and regulations, describing the purpose as stopping Japan's remilitarisation and attempts to possess nuclear weapons.",
+        "ja": "中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ、",
+        "en": "PRC MFA spokesperson stated at the October 21 press conference that China",
         "zh-Hant": "中國外交部發言人於10月21日記者會表示「中國依法依規對日本實施出口管制」，並說明其目的在於阻止日本再軍事化及擁有核武器的企圖。"
       },
       "master_lang": "ja",
@@ -10466,14 +10466,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は10月21日、Y-9情報収集機1機が東シナ海から沖縄本島・宮古島間を通過して太平洋へ進出し、奄美大島沖で反転後、大陸方面へ飛行したと公表した。",
-        "en": "Japan's Joint Staff announced on October 21 that one Y-9 intelligence aircraft flew from the East China Sea between Okinawa Island and Miyako Island into the Pacific, turned back off Amami-Oshima and returned toward the continent.",
-        "zh-Hant": "日本統合幕僚監部於10月21日公布，Y-9情報蒐集機1架自東海經沖繩本島與宮古島之間進入太平洋，於奄美大島外海折返後飛向大陸方向。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-21）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-21）",
+        "en": "Japan's Joint Staff announced on October 21 that one Y-9 intelligence aircraft"
       },
       "summary": {
-        "ja": "統合幕僚監部は10月21日、Y-9情報収集機1機が東シナ海から沖縄本島・宮古島間を通過して太平洋へ進出し、奄美大島沖で反転後、大陸方面へ飛行したと公表した。",
-        "en": "Japan's Joint Staff announced on October 21 that one Y-9 intelligence aircraft flew from the East China Sea between Okinawa Island and Miyako Island into the Pacific, turned back off Amami-Oshima and returned toward the continent.",
-        "zh-Hant": "日本統合幕僚監部於10月21日公布，Y-9情報蒐集機1架自東海經沖繩本島與宮古島之間進入太平洋，於奄美大島外海折返後飛向大陸方向。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-21）",
+        "en": "Japan's Joint Staff announced on October 21 that one Y-9 intelligence aircraft",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-21）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -10561,14 +10561,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は10月20日、Y-9哨戒機1機が沖縄本島–宮古島間を通過して奄美大島沖まで飛行し、別のY-9情報収集機が東シナ海上を往復飛行したと公表した。",
-        "en": "Japan's Joint Staff announced on October 20 that one Y-9 patrol aircraft passed between Okinawa Island and Miyako Island to waters off Amami-Oshima, and a Y-9 intelligence aircraft flew back and forth over the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部於10月20日公布，Y-9巡邏機1架經沖繩本島與宮古島之間飛至奄美大島外海，另一架Y-9情報蒐集機在東海上空往返飛行。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-20）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-20）",
+        "en": "Japan's Joint Staff announced on October 20 that one Y-9 patrol aircraft passed"
       },
       "summary": {
-        "ja": "統合幕僚監部は10月20日、Y-9哨戒機1機が沖縄本島–宮古島間を通過して奄美大島沖まで飛行し、別のY-9情報収集機が東シナ海上を往復飛行したと公表した。",
-        "en": "Japan's Joint Staff announced on October 20 that one Y-9 patrol aircraft passed between Okinawa Island and Miyako Island to waters off Amami-Oshima, and a Y-9 intelligence aircraft flew back and forth over the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部於10月20日公布，Y-9巡邏機1架經沖繩本島與宮古島之間飛至奄美大島外海，另一架Y-9情報蒐集機在東海上空往返飛行。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-20）",
+        "en": "Japan's Joint Staff announced on October 20 that one Y-9 patrol aircraft passed",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-20）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -10656,13 +10656,13 @@
       "direction": "china_japan",
       "domain": "opinion",
       "title": {
-        "ja": "中国外交部報道官は10月19日の定例会見で、日本側の靖国神社関連の動きに「断固反対し、強く非難する」と述べ、日本側に「厳正な申し入れと強い抗議」を行ったと表明した。",
-        "en": "PRC MFA spokesperson stated at the October 19 regular press conference that China firmly opposes and strongly condemns Japan's Yasukuni Shrine-related moves and has lodged solemn representations and a strong protest with Japan.",
-        "zh-Hant": "中國外交部發言人於10月19日例行記者會表示，對日方涉靖國神社的舉動「堅決反對、強烈譴責」，並稱已向日方提出「嚴正交涉和強烈抗議」。"
+        "ja": "中国外交部報道官は10月19日の定例会見で、日本側の靖国神社関連の動きに「断固反対し、強く非難する」と述べ、日本側に「厳正な申し入れと強い抗議」",
+        "zh-Hant": "中國外交部發言人於10月19日例行記者會表示，對日方涉靖國神社的舉動「堅決反對、強烈譴責」，並稱已向日方提出「嚴正交涉和強烈抗議」。",
+        "en": "PRC MFA spokesperson stated at the October 19 regular press conference that"
       },
       "summary": {
-        "ja": "中国外交部報道官は10月19日の定例会見で、日本側の靖国神社関連の動きに「断固反対し、強く非難する」と述べ、日本側に「厳正な申し入れと強い抗議」を行ったと表明した。",
-        "en": "PRC MFA spokesperson stated at the October 19 regular press conference that China firmly opposes and strongly condemns Japan's Yasukuni Shrine-related moves and has lodged solemn representations and a strong protest with Japan.",
+        "ja": "中国外交部報道官は10月19日の定例会見で、日本側の靖国神社関連の動きに「断固反対し、強く非難する」と述べ、日本側に「厳正な申し入れと強い抗議」",
+        "en": "PRC MFA spokesperson stated at the October 19 regular press conference that",
         "zh-Hant": "中國外交部發言人於10月19日例行記者會表示，對日方涉靖國神社的舉動「堅決反對、強烈譴責」，並稱已向日方提出「嚴正交涉和強烈抗議」。"
       },
       "master_lang": "ja",
@@ -10749,14 +10749,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、ジャンカイⅡ級フリゲート（艦番号532）が10月19日16時頃に口永良部島西方で確認され、10月19–20日に大隅海峡を東進したと発表した。",
-        "en": "Japan's Joint Staff announced that a Jiangkai II-class frigate (hull number 532) was confirmed west of Kuchinoerabu Island around 16:00 on October 19 and sailed east through the Osumi Strait on October 19–20.",
-        "zh-Hant": "日本統合幕僚監部公布，江凱Ⅱ級巡防艦（舷號532）於10月19日16時左右在口永良部島以西被確認，並於10月19至20日經大隅海峽東行。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-19）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-19）",
+        "en": "Japan's Joint Staff announced that a Jiangkai II-class frigate (hull number 532)"
       },
       "summary": {
-        "ja": "統合幕僚監部は、ジャンカイⅡ級フリゲート（艦番号532）が10月19日16時頃に口永良部島西方で確認され、10月19–20日に大隅海峡を東進したと発表した。",
-        "en": "Japan's Joint Staff announced that a Jiangkai II-class frigate (hull number 532) was confirmed west of Kuchinoerabu Island around 16:00 on October 19 and sailed east through the Osumi Strait on October 19–20.",
-        "zh-Hant": "日本統合幕僚監部公布，江凱Ⅱ級巡防艦（舷號532）於10月19日16時左右在口永良部島以西被確認，並於10月19至20日經大隅海峽東行。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-19）",
+        "en": "Japan's Joint Staff announced that a Jiangkai II-class frigate (hull number 532)",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-19）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -10840,14 +10840,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は10月19日付で、BZK-005無人機1機とY-9情報収集機1機が沖縄本島・宮古島間を、TB-001無人機1機が与那国島・台湾間を通過し太平洋へ進出したと発表した。",
-        "en": "Japan's Joint Staff announced on October 19 that one BZK-005 drone and one Y-9 intelligence aircraft passed between Okinawa Island and Miyako Island, and one TB-001 drone passed between Yonaguni Island and Taiwan, into the Pacific.",
-        "zh-Hant": "日本統合幕僚監部於10月19日公布，BZK-005無人機1架與Y-9情報蒐集機1架經沖繩本島與宮古島之間、TB-001無人機1架經與那國島與臺灣之間進入太平洋。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-19）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-19）",
+        "en": "Japan's Joint Staff announced on October 19 that one BZK-005 drone and one Y-9"
       },
       "summary": {
-        "ja": "統合幕僚監部は10月19日付で、BZK-005無人機1機とY-9情報収集機1機が沖縄本島・宮古島間を、TB-001無人機1機が与那国島・台湾間を通過し太平洋へ進出したと発表した。",
-        "en": "Japan's Joint Staff announced on October 19 that one BZK-005 drone and one Y-9 intelligence aircraft passed between Okinawa Island and Miyako Island, and one TB-001 drone passed between Yonaguni Island and Taiwan, into the Pacific.",
-        "zh-Hant": "日本統合幕僚監部於10月19日公布，BZK-005無人機1架與Y-9情報蒐集機1架經沖繩本島與宮古島之間、TB-001無人機1架經與那國島與臺灣之間進入太平洋。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-19）",
+        "en": "Japan's Joint Staff announced on October 19 that one BZK-005 drone and one Y-9",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-19）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -10932,12 +10932,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部・海関総署は10月19日付の公告第52号を同日施行し、両用品目の疑いがある輸出貨物への税関照会と7営業日以内の資料提出、照会中の通関保留を定めた。",
-        "en": "PRC Ministry of Commerce and customs authority issued Notice No.52 on October 19, effective the same day, setting customs inquiry procedures for suspected dual-use exports, with documents due within 7 working days and cargo held during inquiry.",
-        "zh-Hant": "中國商務部、海關總署於10月19日發布並同日施行公告第52號，規定海關可對疑似兩用物項的出口貨物提出質疑、出口者須於7個工作日內提交資料，質疑期間貨物不予放行。"
+        "zh-Hant": "中國商務部、海關總署於10月19日發布並同日施行公告第52號，規定海關可對疑似兩用物項的出口貨物提出質疑、出口者須於7個工作日內提交資料，質疑期間貨物不予放行。",
+        "en": "PRC Ministry of Commerce and customs authority issued Notice No.52 on October"
       },
       "summary": {
         "ja": "中国商務部・海関総署は10月19日付の公告第52号を同日施行し、両用品目の疑いがある輸出貨物への税関照会と7営業日以内の資料提出、照会中の通関保留を定めた。",
-        "en": "PRC Ministry of Commerce and customs authority issued Notice No.52 on October 19, effective the same day, setting customs inquiry procedures for suspected dual-use exports, with documents due within 7 working days and cargo held during inquiry.",
+        "en": "PRC Ministry of Commerce and customs authority issued Notice No.52 on October",
         "zh-Hant": "中國商務部、海關總署於10月19日發布並同日施行公告第52號，規定海關可對疑似兩用物項的出口貨物提出質疑、出口者須於7個工作日內提交資料，質疑期間貨物不予放行。"
       },
       "master_lang": "ja",
@@ -11025,12 +11025,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部等は10月19日付の公告第51号で、浚渫船用ポンプ、ドラグヘッド、カッターヘッド等の輸出管理調整を公表した。",
-        "en": "PRC Ministry of Commerce and other bodies published Notice No.51 dated October 19, adjusting export controls on dredger pumps, drag heads, cutter heads and similar items.",
-        "zh-Hant": "中國商務部等於10月19日以公告第51號公布調整挖泥船用泵、耙頭、絞刀頭等的出口管制。"
+        "zh-Hant": "中國商務部等於10月19日以公告第51號公布調整挖泥船用泵、耙頭、絞刀頭等的出口管制。",
+        "en": "PRC Ministry of Commerce and other bodies published Notice No.51 dated October"
       },
       "summary": {
         "ja": "中国商務部等は10月19日付の公告第51号で、浚渫船用ポンプ、ドラグヘッド、カッターヘッド等の輸出管理調整を公表した。",
-        "en": "PRC Ministry of Commerce and other bodies published Notice No.51 dated October 19, adjusting export controls on dredger pumps, drag heads, cutter heads and similar items.",
+        "en": "PRC Ministry of Commerce and other bodies published Notice No.51 dated October",
         "zh-Hant": "中國商務部等於10月19日以公告第51號公布調整挖泥船用泵、耙頭、絞刀頭等的出口管制。"
       },
       "master_lang": "ja",
@@ -11118,12 +11118,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部等は10月19日、公告第50号でトンネル掘進機・部品、歩行式掘削機、高地用吹付機等を輸出管理の対象に含め、11月18日施行とした。",
-        "en": "PRC Ministry of Commerce and other bodies issued Notice No.50 on October 19, placing tunnel boring machines and parts, walking excavators and high-altitude shotcrete machines under export control, effective November 18.",
-        "zh-Hant": "中國商務部等於10月19日以公告第50號將隧道掘進機及零組件、步履式挖掘機、高原用噴射機等納入出口管制對象，定於11月18日施行。"
+        "zh-Hant": "中國商務部等於10月19日以公告第50號將隧道掘進機及零組件、步履式挖掘機、高原用噴射機等納入出口管制對象，定於11月18日施行。",
+        "en": "PRC Ministry of Commerce and other bodies issued Notice No.50 on October 19,"
       },
       "summary": {
         "ja": "中国商務部等は10月19日、公告第50号でトンネル掘進機・部品、歩行式掘削機、高地用吹付機等を輸出管理の対象に含め、11月18日施行とした。",
-        "en": "PRC Ministry of Commerce and other bodies issued Notice No.50 on October 19, placing tunnel boring machines and parts, walking excavators and high-altitude shotcrete machines under export control, effective November 18.",
+        "en": "PRC Ministry of Commerce and other bodies issued Notice No.50 on October 19,",
         "zh-Hant": "中國商務部等於10月19日以公告第50號將隧道掘進機及零組件、步履式挖掘機、高原用噴射機等納入出口管制對象，定於11月18日施行。"
       },
       "master_lang": "ja",
@@ -11212,12 +11212,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部等は10月19日、公告第49号で特定の無人航空機、部品、ソフトウェア・関連技術等の輸出管理を調整し、11月18日施行とした。",
-        "en": "PRC Ministry of Commerce and other bodies issued Notice No.49 on October 19, adjusting export controls on certain unmanned aerial vehicles, parts, software and related technologies, effective November 18.",
-        "zh-Hant": "中國商務部等於10月19日以公告第49號調整特定無人機、零組件、軟體及相關技術等的出口管制，定於11月18日施行。"
+        "zh-Hant": "中國商務部等於10月19日以公告第49號調整特定無人機、零組件、軟體及相關技術等的出口管制，定於11月18日施行。",
+        "en": "PRC Ministry of Commerce and other bodies issued Notice No.49 on October 19,"
       },
       "summary": {
         "ja": "中国商務部等は10月19日、公告第49号で特定の無人航空機、部品、ソフトウェア・関連技術等の輸出管理を調整し、11月18日施行とした。",
-        "en": "PRC Ministry of Commerce and other bodies issued Notice No.49 on October 19, adjusting export controls on certain unmanned aerial vehicles, parts, software and related technologies, effective November 18.",
+        "en": "PRC Ministry of Commerce and other bodies issued Notice No.49 on October 19,",
         "zh-Hant": "中國商務部等於10月19日以公告第49號調整特定無人機、零組件、軟體及相關技術等的出口管制，定於11月18日施行。"
       },
       "master_lang": "ja",
@@ -11306,12 +11306,12 @@
       "domain": "opinion",
       "title": {
         "ja": "駐日中国大使館報道官は10/17、靖国神社への首相の供物奉納および閣僚・議員の参拝を強く非難し、軍国主義との決別と侵略の歴史への反省を要求した。",
-        "en": "PRC Embassy in Japan spokesperson on 10/17 strongly condemned the prime minister's offering to Yasukuni Shrine and visits by ministers and lawmakers, demanding a break with militarism and reflection on the history of aggression.",
-        "zh-Hant": "中國駐日大使館發言人於10/17強烈譴責首相向靖國神社供奉祭品及閣員、議員參拜，要求與軍國主義切割並反省侵略歷史。"
+        "zh-Hant": "中國駐日大使館發言人於10/17強烈譴責首相向靖國神社供奉祭品及閣員、議員參拜，要求與軍國主義切割並反省侵略歷史。",
+        "en": "PRC Embassy in Japan spokesperson on 10/17 strongly condemned the prime"
       },
       "summary": {
         "ja": "駐日中国大使館報道官は10/17、靖国神社への首相の供物奉納および閣僚・議員の参拝を強く非難し、軍国主義との決別と侵略の歴史への反省を要求した。",
-        "en": "PRC Embassy in Japan spokesperson on 10/17 strongly condemned the prime minister's offering to Yasukuni Shrine and visits by ministers and lawmakers, demanding a break with militarism and reflection on the history of aggression.",
+        "en": "PRC Embassy in Japan spokesperson on 10/17 strongly condemned the prime",
         "zh-Hant": "中國駐日大使館發言人於10/17強烈譴責首相向靖國神社供奉祭品及閣員、議員參拜，要求與軍國主義切割並反省侵略歷史。"
       },
       "master_lang": "ja",
@@ -11397,14 +11397,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、10月17日にドンディアオ級情報収集艦2隻（艦番号796・798）が確認され、796は沖縄本島・宮古島間を南進し、798は10月17〜18日に大隅海峡を東進したと公表した。",
-        "en": "Japan's Joint Staff announced that two Dongdiao-class intelligence-gathering ships (hull numbers 796 and 798) were confirmed on 17 October: No. 796 sailed south between Okinawa Island and Miyako Island, and No. 798 sailed east through the Osumi Strait on 17-18 October.",
-        "zh-Hant": "日本統合幕僚監部公布，10月17日確認2艘東調級情報蒐集艦（艦號796、798），796號南下通過沖繩本島與宮古島之間，798號於10月17至18日東向通過大隅海峽。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-17）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-17）",
+        "en": "Japan's Joint Staff announced that two Dongdiao-class intelligence-gathering"
       },
       "summary": {
-        "ja": "統合幕僚監部は、10月17日にドンディアオ級情報収集艦2隻（艦番号796・798）が確認され、796は沖縄本島・宮古島間を南進し、798は10月17〜18日に大隅海峡を東進したと公表した。",
-        "en": "Japan's Joint Staff announced that two Dongdiao-class intelligence-gathering ships (hull numbers 796 and 798) were confirmed on 17 October: No. 796 sailed south between Okinawa Island and Miyako Island, and No. 798 sailed east through the Osumi Strait on 17-18 October.",
-        "zh-Hant": "日本統合幕僚監部公布，10月17日確認2艘東調級情報蒐集艦（艦號796、798），796號南下通過沖繩本島與宮古島之間，798號於10月17至18日東向通過大隅海峽。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-17）",
+        "en": "Japan's Joint Staff announced that two Dongdiao-class intelligence-gathering",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-17）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -11493,12 +11493,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は10月16日の定例会見で、日本側に「核兵器保有の野心」があると主張し、戦後国際秩序と不拡散義務を守るよう求めた。",
-        "en": "PRC MFA spokesperson stated at the 16 October regular press conference that Japan has an \"ambition to possess nuclear weapons\" and urged it to uphold the post-war international order and non-proliferation obligations.",
-        "zh-Hant": "中國外交部發言人在10月16日例行記者會上主張日方有「擁有核武器的野心」,並要求日方遵守戰後國際秩序與防擴散義務。"
+        "zh-Hant": "中國外交部發言人在10月16日例行記者會上主張日方有「擁有核武器的野心」,並要求日方遵守戰後國際秩序與防擴散義務。",
+        "en": "PRC MFA spokesperson stated at the 16 October regular press conference that"
       },
       "summary": {
         "ja": "中国外交部報道官は10月16日の定例会見で、日本側に「核兵器保有の野心」があると主張し、戦後国際秩序と不拡散義務を守るよう求めた。",
-        "en": "PRC MFA spokesperson stated at the 16 October regular press conference that Japan has an \"ambition to possess nuclear weapons\" and urged it to uphold the post-war international order and non-proliferation obligations.",
+        "en": "PRC MFA spokesperson stated at the 16 October regular press conference that",
         "zh-Hant": "中國外交部發言人在10月16日例行記者會上主張日方有「擁有核武器的野心」,並要求日方遵守戰後國際秩序與防擴散義務。"
       },
       "master_lang": "ja",
@@ -11583,14 +11583,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部は、10月16日午後に宮古島南約220kmでルーヤンIII級（122）・ジャンカイII級（576）・フチ級（889）の3隻が確認され、10月17日に沖縄本島・宮古島間を北西進したと公表した。別資料で、ルーヤンIII級（121）とフユ級（901）の2隻が10月16日夜に口永良部島西方で確認され、10月17日に大隅海峡を東進したとも公表した。",
-        "en": "Japan's Joint Staff announced that three PLA Navy ships (Luyang III 122, Jiangkai II 576, Fuchi 889) were confirmed about 220 km south of Miyako Island on the afternoon of 16 October and sailed northwest between Okinawa Island and Miyako Island on 17 October. A second release reports Luyang III 121 and Fuyu 901 confirmed west of Kuchinoerabu Island late on 16 October and sailing east through the Osumi Strait on 17 October.",
-        "zh-Hant": "日本統合幕僚監部公布，10月16日下午在宮古島以南約220公里確認旗艦型號為旅洋III級（122）、江凱II級（576）、福池級（889）共3艘，10月17日北西向通過沖繩本島與宮古島之間；另一份資料公布旅洋III級（121）與福漁級（901）共2艘於10月16日夜間在口永良部島以西確認，10月17日東向通過大隅海峽。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-16）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-16）",
+        "en": "Japan's Joint Staff announced that three PLA Navy ships"
       },
       "summary": {
-        "ja": "統合幕僚監部は、10月16日午後に宮古島南約220kmでルーヤンIII級（122）・ジャンカイII級（576）・フチ級（889）の3隻が確認され、10月17日に沖縄本島・宮古島間を北西進したと公表した。別資料で、ルーヤンIII級（121）とフユ級（901）の2隻が10月16日夜に口永良部島西方で確認され、10月17日に大隅海峡を東進したとも公表した。",
-        "en": "Japan's Joint Staff announced that three PLA Navy ships (Luyang III 122, Jiangkai II 576, Fuchi 889) were confirmed about 220 km south of Miyako Island on the afternoon of 16 October and sailed northwest between Okinawa Island and Miyako Island on 17 October. A second release reports Luyang III 121 and Fuyu 901 confirmed west of Kuchinoerabu Island late on 16 October and sailing east through the Osumi Strait on 17 October.",
-        "zh-Hant": "日本統合幕僚監部公布，10月16日下午在宮古島以南約220公里確認旗艦型號為旅洋III級（122）、江凱II級（576）、福池級（889）共3艘，10月17日北西向通過沖繩本島與宮古島之間；另一份資料公布旅洋III級（121）與福漁級（901）共2艘於10月16日夜間在口永良部島以西確認，10月17日東向通過大隅海峽。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-16）",
+        "en": "Japan's Joint Staff announced that three PLA Navy ships",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-16）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -11676,13 +11676,13 @@
       "direction": "china_japan",
       "domain": "economic",
       "title": {
-        "ja": "中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し、特定国を対象としないと説明した。",
-        "en": "PRC Ministry of Commerce published Notice No.48 dated 10/16, a draft revision of technology export controls with provisional registration covering 40 technologies, and stated it does not target any specific country.",
-        "zh-Hant": "中國商務部於10/16發布No.48，提出以人工智慧、生物醫藥、太陽能等40項技術為對象的技術出口管理修訂案及暫行登記，並說明不針對特定國家。"
+        "ja": "中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し、",
+        "zh-Hant": "中國商務部於10/16發布No.48，提出以人工智慧、生物醫藥、太陽能等40項技術為對象的技術出口管理修訂案及暫行登記，並說明不針對特定國家。",
+        "en": "PRC Ministry of Commerce published Notice No.48 dated 10/16,"
       },
       "summary": {
-        "ja": "中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し、特定国を対象としないと説明した。",
-        "en": "PRC Ministry of Commerce published Notice No.48 dated 10/16, a draft revision of technology export controls with provisional registration covering 40 technologies, and stated it does not target any specific country.",
+        "ja": "中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し、",
+        "en": "PRC Ministry of Commerce published Notice No.48 dated 10/16,",
         "zh-Hant": "中國商務部於10/16發布No.48，提出以人工智慧、生物醫藥、太陽能等40項技術為對象的技術出口管理修訂案及暫行登記，並說明不針對特定國家。"
       },
       "master_lang": "ja",
@@ -11772,12 +11772,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は10月15日の定例会見で、靖国神社の合祀決定に関する記録を挙げ「良知はどこにあるのか」と述べ、軍国主義の過去との決別を日本側に求めた。",
-        "en": "PRC MFA spokesperson stated at the 15 October regular press conference, citing records on Yasukuni Shrine enshrinement decisions, \"where is the conscience\", and urged Japan to break with its militarist past.",
-        "zh-Hant": "中國外交部發言人在10月15日例行記者會上提及靖國神社合祀決定的相關紀錄,表示「良知何在」,並要求日方與軍國主義的過去決裂。"
+        "zh-Hant": "中國外交部發言人在10月15日例行記者會上提及靖國神社合祀決定的相關紀錄,表示「良知何在」,並要求日方與軍國主義的過去決裂。",
+        "en": "PRC MFA spokesperson stated at the 15 October regular press conference,"
       },
       "summary": {
         "ja": "中国外交部報道官は10月15日の定例会見で、靖国神社の合祀決定に関する記録を挙げ「良知はどこにあるのか」と述べ、軍国主義の過去との決別を日本側に求めた。",
-        "en": "PRC MFA spokesperson stated at the 15 October regular press conference, citing records on Yasukuni Shrine enshrinement decisions, \"where is the conscience\", and urged Japan to break with its militarist past.",
+        "en": "PRC MFA spokesperson stated at the 15 October regular press conference,",
         "zh-Hant": "中國外交部發言人在10月15日例行記者會上提及靖國神社合祀決定的相關紀錄,表示「良知何在」,並要求日方與軍國主義的過去決裂。"
       },
       "master_lang": "ja",
@@ -11862,14 +11862,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月15日午後、Y-9情報収集機1機が東シナ海上の男女群島南方沖から沖縄本島北西沖にかけて往復飛行し、空自が戦闘機を緊急発進させた。",
-        "en": "Japan's Joint Staff reported that on the afternoon of 15 October one Y-9 intelligence-gathering aircraft flew a round trip over the East China Sea from south of the Danjo Islands to northwest of Okinawa Island; fighters were scrambled.",
-        "zh-Hant": "日本統合幕僚監部稱,10月15日下午Y-9情報蒐集機1架在東海上空自男女群島以南海域至沖繩本島西北海域往返飛行,航空自衛隊緊急起飛戰鬥機應對。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-15）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-15）",
+        "en": "Japan's Joint Staff reported that on the afternoon of 15 October one Y-9"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月15日午後、Y-9情報収集機1機が東シナ海上の男女群島南方沖から沖縄本島北西沖にかけて往復飛行し、空自が戦闘機を緊急発進させた。",
-        "en": "Japan's Joint Staff reported that on the afternoon of 15 October one Y-9 intelligence-gathering aircraft flew a round trip over the East China Sea from south of the Danjo Islands to northwest of Okinawa Island; fighters were scrambled.",
-        "zh-Hant": "日本統合幕僚監部稱,10月15日下午Y-9情報蒐集機1架在東海上空自男女群島以南海域至沖繩本島西北海域往返飛行,航空自衛隊緊急起飛戰鬥機應對。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-15）",
+        "en": "Japan's Joint Staff reported that on the afternoon of 15 October one Y-9",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-15）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -11956,12 +11956,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "中方表态：国台办新闻发布会（2026-10-14）",
-        "en": "PRC statement: TAO press conference (2026-10-14)",
-        "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-14）"
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-10-14）",
+        "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-14）",
+        "en": "PRC statement: TAO press conference (2026-10-14)"
       },
       "summary": {
-        "ja": "中方表态：国台办新闻发布会（2026-10-14）",
+        "ja": "中国側の公式立場：国務院台湾弁公室記者会見（2026-10-14）",
         "en": "PRC statement: TAO press conference (2026-10-14)",
         "zh-Hant": "中方表態：國台辦新聞發布會（2026-10-14）"
       },
@@ -12038,12 +12038,12 @@
       "domain": "opinion",
       "title": {
         "ja": "中国外交部報道官は10月14日の定例会見で、日本側の立場伝達に関する質問に「反ファシズム戦争の勝利の成果は尊重され、維持されるべき」と述べた。",
-        "en": "PRC MFA spokesperson stated at the 14 October regular press conference, when asked about Japan conveying its position, that the outcomes of the victory of the anti-fascist war should be respected and upheld.",
-        "zh-Hant": "中國外交部發言人在10月14日例行記者會上,就日方表明立場的提問表示「反法西斯戰爭的勝利成果應受到尊重和維護」。"
+        "zh-Hant": "中國外交部發言人在10月14日例行記者會上,就日方表明立場的提問表示「反法西斯戰爭的勝利成果應受到尊重和維護」。",
+        "en": "PRC MFA spokesperson stated at the 14 October regular press conference,"
       },
       "summary": {
         "ja": "中国外交部報道官は10月14日の定例会見で、日本側の立場伝達に関する質問に「反ファシズム戦争の勝利の成果は尊重され、維持されるべき」と述べた。",
-        "en": "PRC MFA spokesperson stated at the 14 October regular press conference, when asked about Japan conveying its position, that the outcomes of the victory of the anti-fascist war should be respected and upheld.",
+        "en": "PRC MFA spokesperson stated at the 14 October regular press conference,",
         "zh-Hant": "中國外交部發言人在10月14日例行記者會上,就日方表明立場的提問表示「反法西斯戰爭的勝利成果應受到尊重和維護」。"
       },
       "master_lang": "ja",
@@ -12128,14 +12128,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月14日に石垣島南方約250kmで遼寧を含む艦艇群が確認され、発着艦約10回が観測された。10月15日に計4隻が南シナ海方向へ航行した。",
-        "en": "Japan's Joint Staff reported a vessel group including the Liaoning about 250km south of Ishigaki Island on 14 October with about 10 takeoffs and landings; on 15 October 4 ships sailed toward the South China Sea.",
-        "zh-Hant": "日本統合幕僚監部稱,10月14日在石垣島以南約250km確認包括遼寧在內的艦艇群,觀測到起降約10回;10月15日共4艘朝南海方向航行。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-14）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-14）",
+        "en": "Japan's Joint Staff reported a vessel group including the Liaoning about 250km"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月14日に石垣島南方約250kmで遼寧を含む艦艇群が確認され、発着艦約10回が観測された。10月15日に計4隻が南シナ海方向へ航行した。",
-        "en": "Japan's Joint Staff reported a vessel group including the Liaoning about 250km south of Ishigaki Island on 14 October with about 10 takeoffs and landings; on 15 October 4 ships sailed toward the South China Sea.",
-        "zh-Hant": "日本統合幕僚監部稱,10月14日在石垣島以南約250km確認包括遼寧在內的艦艇群,觀測到起降約10回;10月15日共4艘朝南海方向航行。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-14）",
+        "en": "Japan's Joint Staff reported a vessel group including the Liaoning about 250km",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-14）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -12222,14 +12222,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "統合幕僚監部によると、10月14日に推定中国無人機1機が与那国島・台湾間を通過し、Y-9情報収集機1機とWZ-7偵察型無人機1機が東シナ海を飛行した。",
-        "en": "Japan's Joint Staff reported that on 14 October one presumed Chinese unmanned aircraft passed between Yonaguni Island and Taiwan, and one Y-9 intelligence-gathering aircraft and one WZ-7 reconnaissance drone flew over the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部稱,10月14日推定中國無人機1架通過與那國島與臺灣之間,Y-9情報蒐集機1架及WZ-7偵察型無人機1架在東海飛行。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-14）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-14）",
+        "en": "Japan's Joint Staff reported that on 14 October one presumed Chinese unmanned"
       },
       "summary": {
-        "ja": "統合幕僚監部によると、10月14日に推定中国無人機1機が与那国島・台湾間を通過し、Y-9情報収集機1機とWZ-7偵察型無人機1機が東シナ海を飛行した。",
-        "en": "Japan's Joint Staff reported that on 14 October one presumed Chinese unmanned aircraft passed between Yonaguni Island and Taiwan, and one Y-9 intelligence-gathering aircraft and one WZ-7 reconnaissance drone flew over the East China Sea.",
-        "zh-Hant": "日本統合幕僚監部稱,10月14日推定中國無人機1架通過與那國島與臺灣之間,Y-9情報蒐集機1架及WZ-7偵察型無人機1架在東海飛行。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-14）",
+        "en": "Japan's Joint Staff reported that on 14 October one presumed Chinese unmanned",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-14）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -12313,14 +12313,14 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "防衛省統合幕僚監部は10月13日付のY-9に関する航空活動の資料を公表した。",
-        "en": "Japan's Joint Staff published a release labelled as 10/13 air activity concerning a Y-9 aircraft.",
-        "zh-Hant": "日本防衛省統合幕僚監部公布了10月13日有關Y-9航空活動的資料。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-13）",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-13）",
+        "en": "Japan's Joint Staff published a release labelled as 10/13 air activity"
       },
       "summary": {
-        "ja": "防衛省統合幕僚監部は10月13日付のY-9に関する航空活動の資料を公表した。",
-        "en": "Japan's Joint Staff published a release labelled as 10/13 air activity concerning a Y-9 aircraft.",
-        "zh-Hant": "日本防衛省統合幕僚監部公布了10月13日有關Y-9航空活動的資料。"
+        "ja": "Japan Ministry of Defense Joint Staff（2026-10-13）",
+        "en": "Japan's Joint Staff published a release labelled as 10/13 air activity",
+        "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-13）"
       },
       "master_lang": "ja",
       "title_origin": {
@@ -12405,12 +12405,12 @@
       "domain": "economic",
       "title": {
         "ja": "中国商務部は10月13日付で民用航空分野の両用品目輸出証明書管理案の意見募集を掲載した。締切は2026-11-13。",
-        "en": "PRC Ministry of Commerce posted on 13 October a draft for managing export certificates for dual-use items in civil aviation for public comment, with a deadline of 2026-11-13.",
-        "zh-Hant": "中國商務部於10月13日公布民用航空領域兩用物項出口證明書管理草案並徵求意見,截止日為2026-11-13。"
+        "zh-Hant": "中國商務部於10月13日公布民用航空領域兩用物項出口證明書管理草案並徵求意見,截止日為2026-11-13。",
+        "en": "PRC Ministry of Commerce posted on 13 October a draft for managing export"
       },
       "summary": {
         "ja": "中国商務部は10月13日付で民用航空分野の両用品目輸出証明書管理案の意見募集を掲載した。締切は2026-11-13。",
-        "en": "PRC Ministry of Commerce posted on 13 October a draft for managing export certificates for dual-use items in civil aviation for public comment, with a deadline of 2026-11-13.",
+        "en": "PRC Ministry of Commerce posted on 13 October a draft for managing export",
         "zh-Hant": "中國商務部於10月13日公布民用航空領域兩用物項出口證明書管理草案並徵求意見,截止日為2026-11-13。"
       },
       "master_lang": "ja",
@@ -12504,9 +12504,9 @@
         "carrier"
       ],
       "title": {
-        "en": "Japan JSO: Liaoning carrier group southeast through Miyako Strait; fighter launches",
         "ja": "統幕：空母「遼寧」ほか3隻が宮古海峡を南東進、発着艦を確認",
-        "zh-Hant": "日本統幕：遼寧號航艦編隊經宮古海峽東南進並確認艦載機起降"
+        "zh-Hant": "日本統幕：遼寧號航艦編隊經宮古海峽東南進並確認艦載機起降",
+        "en": "Japan JSO: Liaoning carrier group southeast through Miyako Strait;"
       },
       "summary": {
         "en": "On 13–14 October 2026 JMSDF tracked Kuznetsov-class carrier Liaoning (16) plus three destroyers through the Okinawa–Miyako gap into the Pacific, and confirmed fighter launches/recoveries about 250 km south of Ishigaki. JASDF scrambled.",
@@ -12581,9 +12581,9 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "台湾外交部：有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，外交部嚴正譴責及駁斥如下：（台方表态）",
-        "en": "Taiwan MOFA: 有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，外交部嚴正譴責及駁斥如下： (Taiwan statement)",
-        "zh-Hant": "臺灣外交部：有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，外交部嚴正譴責及駁斥如下：（台方表態）"
+        "ja": "台湾外交部：有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，",
+        "zh-Hant": "臺灣外交部：有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，外交部嚴正譴責及駁斥如下：（台方表態）",
+        "en": "Taiwan MOFA: 有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，"
       },
       "summary": {
         "ja": "有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，外交部嚴正譴責及駁斥如下：。 2026/10/12 外交部嚴正譴責及駁斥中國外交部宣稱將制裁貝里斯外交暨外貿部長馮賽卡（Francis Fonseca）與巴拉圭資通訊科技部長畢亞德（Gustavo Villate）的新聞稿內容，其內容荒謬至極，公然干涉他國主權及外交政策，違反國際法原則，赤裸展現中國妄圖以政治恫嚇與跨國鎮壓手段，迫使他國屈從其政治企圖，並破壞台灣與貝里斯及巴拉圭長久以來篤實緊密邦誼，心態可議、手段卑劣。",
@@ -12664,12 +12664,12 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "台湾外交部：有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：（台方表态）",
-        "en": "Taiwan MOFA: 有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下： (Taiwan statement)",
-        "zh-Hant": "臺灣外交部：有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：（台方表態）"
+        "ja": "台湾外交部：有關中國国務院台湾弁公室就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：（台湾側の公式立場）",
+        "zh-Hant": "臺灣外交部：有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：（台方表態）",
+        "en": "Taiwan MOFA: 有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下： (Taiwan statement)"
       },
       "summary": {
-        "ja": "有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：。 2026/10/11 外交部嚴正重申，中華民國台灣與中華人民共和國對等存在、互不隸屬，是國際社會公認的客觀現狀與事實，也是台灣人民的堅定共識。台灣的前途只能由台灣2,300萬人民共同決定，中國無權置喙。 外交部再次呼籲，北京當局應正視兩岸民主與威權的制度差異與互不隸屬的客觀事實，停止可能導致兩岸對立升高的惡意攻訐，放棄以武力及脅迫方式改變台海現狀，共同努力維護台海及印太和平穩定，創造人民更多福祉。",
+        "ja": "有關中國国務院台湾弁公室就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：。 2026/10/11 外交部嚴正重申，中華民國台灣與中華人民共和國對等存在、互不隸屬，是國際社會公認的客觀現狀與事實，也是台灣人民的堅定共識。台灣的前途只能由台灣2,300萬人民共同決定，中國無權置喙。 外交部再次呼籲，北京當局應正視兩岸民主與威權的制度差異與互不隸屬的客觀事實，停止可能導致兩岸對立升高的惡意攻訐，放棄以武力及脅迫方式改變台海現狀，共同努力維護台海及印太和平穩定，創造人民更多福祉。",
         "en": "有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：。 2026/10/11 外交部嚴正重申，中華民國台灣與中華人民共和國對等存在、互不隸屬，是國際社會公認的客觀現狀與事實，也是台灣人民的堅定共識。台灣的前途只能由台灣2,300萬人民共同決定，中國無權置喙。 外交部再次呼籲，北京當局應正視兩岸民主與威權的制度差異與互不隸屬的客觀事實，停止可能導致兩岸對立升高的惡意攻訐，放棄以武力及脅迫方式改變台海現狀，共同努力維護台海及印太和平穩定，創造人民更多福祉。",
         "zh-Hant": "有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：。 2026/10/11 外交部嚴正重申，中華民國台灣與中華人民共和國對等存在、互不隸屬，是國際社會公認的客觀現狀與事實，也是台灣人民的堅定共識。台灣的前途只能由台灣2,300萬人民共同決定，中國無權置喙。 外交部再次呼籲，北京當局應正視兩岸民主與威權的制度差異與互不隸屬的客觀事實，停止可能導致兩岸對立升高的惡意攻訐，放棄以武力及脅迫方式改變台海現狀，共同努力維護台海及印太和平穩定，創造人民更多福祉。"
       },
@@ -12747,9 +12747,9 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "台湾外交部：歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝（台方表态）",
-        "en": "Taiwan MOFA: 歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝 (Taiwan statement)",
-        "zh-Hant": "臺灣外交部：歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝（台方表態）"
+        "ja": "台湾外交部：歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝（台湾側の公式立場）",
+        "zh-Hant": "臺灣外交部：歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝（台方表態）",
+        "en": "Taiwan MOFA: 歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，"
       },
       "summary": {
         "ja": "歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝。 2026/10/09 歐洲議會於今（2026）年10月7日通過「歐中政治關係建議」報告案（Recommendation on EU-China political relations），肯定台歐盟共享民主價值及經貿科技夥伴關係，支持台海和平穩定，並反對中國脅迫限縮台灣國際參與。外交部長林佳龍對此表達誠摯歡迎與感謝。",
@@ -12830,9 +12830,9 @@
       "indicator": null,
       "grade": "normal",
       "title": {
-        "ja": "台湾財政部：対中国大陸輸出 2026年10月（台方表态）",
-        "en": "Taiwan MOF: exports to mainland 2026年10月 (Taiwan statement)",
-        "zh-Hant": "臺灣財政部：對中國大陸出口 2026年10月（台方表態）"
+        "ja": "台湾財政部：対中国大陸輸出 2026年10月（台湾側の公式立場）",
+        "zh-Hant": "臺灣財政部：對中國大陸出口 2026年10月（台方表態）",
+        "en": "Taiwan MOF: exports to mainland 2026年10月 (Taiwan statement)"
       },
       "summary": {
         "ja": "Exports to Country (Unit: US$ Thousand) 2026年10月；中國大陸(千元) 12565662",
@@ -12913,9 +12913,9 @@
       "indicator": null,
       "grade": "elevated",
       "title": {
-        "ja": "農水省：対華の輸入規制ページ（2025-06-30、日方表态）",
-        "en": "Japan MAFF: PRC import-restriction page (2025-06-30, Japan statement)",
-        "zh-Hant": "日本農林水產省：對華輸入規制頁（2025-06-30、日方表態）"
+        "ja": "農水省：対華の輸入規制ページ（2025-06-30、日本側の公式立場）",
+        "zh-Hant": "日本農林水產省：對華輸入規制頁（2025-06-30、日方表態）",
+        "en": "Japan MAFF: PRC import-restriction page (2025-06-30, Japan statement)"
       },
       "summary": {
         "ja": "中華人民共和国向け輸出水産食品及び活水産物取扱施設の輸出再開に向けた手続について 令和7年6月30日 令和5年8月のALPS処理水の海洋放出に伴い停止されていた日本産水産物の中国向け輸出に関し、日中当局間で輸出再開のために必要な技術的要件に合意しました。 中国向けの輸出再開に当たっては、（1）中華人民共和国向け輸出水産食品の取扱要綱及び（2）中華人民共和国向け輸出活水産物の取扱要綱に基づいて中国において登録されている認定施設（（1）最終加工施設・最終保管施設、（2）養殖場・包装施設）の中国側への再登録が求められています。",

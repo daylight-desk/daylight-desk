@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Zurich",
-  "updated_at": "2026-12-05T20:15:25+01:00",
+  "updated_at": "2026-12-05T20:53:34+01:00",
   "as_of": "2026-12-05",
   "as_of_timezone": "Europe/Zurich",
   "channels": {
@@ -20,9 +20,9 @@
       "observation_level": 4,
       "href": "index.html?dir=china_taiwan&dom=military",
       "title": {
-        "ja": "中 → 台 · 軍事 · 観察レベル 4",
-        "en": "China → Taiwan · Military · observation level 4",
-        "zh-Hant": "中 → 臺 · 軍事 · 觀察等級 4"
+        "ja": "中 → 台 · 軍事 · 観察レベル 4／4（30日指数 93.5）",
+        "en": "China → Taiwan · Military · observation level 4/4 (30-day index 93.5)",
+        "zh-Hant": "中 → 臺 · 軍事 · 觀察等級 4／4（30日指數 93.5）"
       },
       "summary": {
         "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
@@ -38,9 +38,9 @@
       "observation_level": 3,
       "href": "index.html?dir=china_taiwan&dom=opinion",
       "title": {
-        "ja": "中 → 台 · 世論／情報 · 観察レベル 3",
-        "en": "China → Taiwan · Opinion / information · observation level 3",
-        "zh-Hant": "中 → 臺 · 輿論／資訊 · 觀察等級 3"
+        "ja": "中 → 台 · 世論／情報 · 観察レベル 3／4（30日指数 16.6）",
+        "en": "China → Taiwan · Opinion / information · observation level 3/4 (30-day index 16.6)",
+        "zh-Hant": "中 → 臺 · 輿論／資訊 · 觀察等級 3／4（30日指數 16.6）"
       },
       "summary": {
         "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
@@ -56,9 +56,9 @@
       "observation_level": 4,
       "href": "index.html?dir=china_japan&dom=military",
       "title": {
-        "ja": "中 → 日 · 軍事 · 観察レベル 4",
-        "en": "China → Japan · Military · observation level 4",
-        "zh-Hant": "中 → 日 · 軍事 · 觀察等級 4"
+        "ja": "中 → 日 · 軍事 · 観察レベル 4／4（30日指数 96.8）",
+        "en": "China → Japan · Military · observation level 4/4 (30-day index 96.8)",
+        "zh-Hant": "中 → 日 · 軍事 · 觀察等級 4／4（30日指數 96.8）"
       },
       "summary": {
         "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
@@ -74,9 +74,9 @@
       "observation_level": 4,
       "href": "index.html?dir=china_japan&dom=economic",
       "title": {
-        "ja": "中 → 日 · 経済 · 観察レベル 4",
-        "en": "China → Japan · Economic · observation level 4",
-        "zh-Hant": "中 → 日 · 經濟 · 觀察等級 4"
+        "ja": "中 → 日 · 経済 · 観察レベル 4／4（30日指数 52.0）",
+        "en": "China → Japan · Economic · observation level 4/4 (30-day index 52.0)",
+        "zh-Hant": "中 → 日 · 經濟 · 觀察等級 4／4（30日指數 52.0）"
       },
       "summary": {
         "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
@@ -92,9 +92,9 @@
       "observation_level": 3,
       "href": "index.html?dir=china_japan&dom=opinion",
       "title": {
-        "ja": "中 → 日 · 世論／情報 · 観察レベル 3",
-        "en": "China → Japan · Opinion / information · observation level 3",
-        "zh-Hant": "中 → 日 · 輿論／資訊 · 觀察等級 3"
+        "ja": "中 → 日 · 世論／情報 · 観察レベル 3／4（30日指数 38.4）",
+        "en": "China → Japan · Opinion / information · observation level 3/4 (30-day index 38.4)",
+        "zh-Hant": "中 → 日 · 輿論／資訊 · 觀察等級 3／4（30日指數 38.4）"
       },
       "summary": {
         "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",

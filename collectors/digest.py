@@ -74,9 +74,9 @@ def build_notices(events: list[dict], scores: dict, as_of: date) -> dict:
                 "observation_level": level,
                 "href": f"index.html?dir={direction}&dom={domain}",
                 "title": T(
-                    f"{_cell_phrase(direction, domain, 'ja')} · 観察レベル {level}",
-                    f"{_cell_phrase(direction, domain, 'en')} · observation level {level}",
-                    f"{_cell_phrase(direction, domain, 'zh-Hant')} · 觀察等級 {level}",
+                    f"{_cell_phrase(direction, domain, 'ja')} · 観察レベル {level}／4（30日指数 {cell.get('index') if cell.get('index') is not None else 0}）",
+                    f"{_cell_phrase(direction, domain, 'en')} · observation level {level}/4 (30-day index {cell.get('index') if cell.get('index') is not None else 0})",
+                    f"{_cell_phrase(direction, domain, 'zh-Hant')} · 觀察等級 {level}／4（30日指數 {cell.get('index') if cell.get('index') is not None else 0}）",
                 ),
                 "summary": T(
                     "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
@@ -131,11 +131,33 @@ def build_notices(events: list[dict], scores: dict, as_of: date) -> dict:
     }
 
 
+def _span_ja(start: date, end: date) -> str:
+    if start.year == end.year:
+        return f"{start.year}年{start.month}月{start.day}日〜{end.month}月{end.day}日"
+    return f"{start.year}年{start.month}月{start.day}日〜{end.year}年{end.month}月{end.day}日"
+
+
+_EN_MONTHS = (
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+)
+
+
+def _span_en(start: date, end: date) -> str:
+    if start.year == end.year:
+        return f"{start.day} {_EN_MONTHS[start.month - 1]} – {end.day} {_EN_MONTHS[end.month - 1]} {end.year}"
+    return (
+        f"{start.day} {_EN_MONTHS[start.month - 1]} {start.year} – "
+        f"{end.day} {_EN_MONTHS[end.month - 1]} {end.year}"
+    )
+
+
 def _week_title(week_id: str, start: date, end: date) -> dict:
+    # week_id stays on the record for anchors; the visible title uses calendar dates only.
     return T(
-        f"週次要約 {week_id}（{start.isoformat()}〜{end.isoformat()}）",
-        f"Weekly summary {week_id} ({start.isoformat()} – {end.isoformat()})",
-        f"每週摘要 {week_id}（{start.isoformat()}～{end.isoformat()}）",
+        f"{_span_ja(start, end)}の週の要約",
+        f"Weekly summary, {_span_en(start, end)}",
+        f"{_span_ja(start, end)}的每週摘要",
     )
 
 

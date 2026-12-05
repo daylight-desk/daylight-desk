@@ -1,4 +1,4 @@
-"""CN-01 PRC MFA regular press conferences. Labelled 中方表态 / PRC statement."""
+"""CN-01 PRC MFA regular press conferences. Labelled as a PRC statement."""
 
 from __future__ import annotations
 
@@ -45,11 +45,13 @@ def parse_article(url: str, html: str) -> dict | None:
     quote = clip(text, 500, start=max(0, (idx or 0) - 20))
     if not JP_TW.search(quote):
         quote = clip(text, 500)
-    target = "日本" if direction == "china_japan" else "台湾"
+    target = {"ja": "日本" if direction == "china_japan" else "台湾",
+              "en": "Japan" if direction == "china_japan" else "Taiwan",
+              "zh-Hant": "日本" if direction == "china_japan" else "臺灣"}
     title = {
-        "ja": f"中方表态：外交部例行记者会（{published}、{target}）",
-        "en": f"PRC statement: MFA regular press conference ({published}, {target})",
-        "zh-Hant": f"中方表態：外交部例行記者會（{published}、{target}）",
+        "ja": f"中国側の公式立場：外交部定例記者会見（{published}、{target['ja']}）",
+        "en": f"PRC statement: MFA regular press conference ({published}, {target['en']})",
+        "zh-Hant": f"中方表態：外交部例行記者會（{published}、{target['zh-Hant']}）",
     }
     return {
         "id": event_id("cn_mfa", url, published or "", direction),

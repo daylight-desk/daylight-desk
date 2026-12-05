@@ -35,7 +35,11 @@ BUILD_OUTPUT_PATHS = (
     "data/alerts.json",
     "data/weekly.json",
     "feed.xml",
+    "feed-en.xml",
+    "feed-zh-Hant.xml",
     "weekly.xml",
+    "weekly-en.xml",
+    "weekly-zh-Hant.xml",
 )
 
 TIMESTAMP_KEYS = frozenset(

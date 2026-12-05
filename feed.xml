@@ -3,143 +3,143 @@
   <channel>
     <title>圧力モニター（デイライト・デスク）</title>
     <link>./</link>
-    <description>編集：デイライト・デスク（Daylight Desk）。第1版は中→日と中→台のみ。日本・台湾・米国政府の一次公表に基づく観測記録。通知は本サイトとRSSのみ。訂正：daylight.editor@proton.me</description>
+    <description>編集：デイライト・デスク。第1版は中→日と中→台のみ。日本・台湾・米国政府の一次公表に基づく観測記録。通知は本サイトとRSSのみ。訂正：daylight.editor@proton.me</description>
     <copyright>© Daylight Desk</copyright>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:15:25 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:53:34 +0100</lastBuildDate>
     <item>
-      <title>農水省：対華の輸入規制ページ（2026-12-05、日方表态）</title>
+      <title>農水省：対華の輸入規制ページ（2026-12-05、日本側の公式立場）</title>
       <link>https://www.maff.go.jp/j/export/e_info/hukushima_kakukokukensa.html</link>
       <guid isPermaLink="false">pressure-monitor:52b369eb14f6e145</guid>
       <pubDate>2026-12-05 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>東京電力福島第一原子力発電所事故及びALPS処理水の海洋放出に伴う諸外国・地域の輸入規制への対応 2011年3月11日に発生した東京電力福島第一原子力発電所事故及び2023年8月24日に開始したALPS処理水の海洋放出に伴い、日本の食品に対し放射性物質に係る規制を実施している国・地域があります。</description>
     </item>
     <item>
-      <title>財務省貿易統計：令和8年6月分（日方表态）</title>
+      <title>財務省貿易統計：令和8年6月分（日本側の公式立場）</title>
       <link>https://www.customs.go.jp/toukei/info/index.htm</link>
       <guid isPermaLink="false">pressure-monitor:2ce3b318b03f2c25</guid>
       <pubDate>2026-12-05 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>財務省貿易統計 Trade Statistics of Japan。新着情報 11月27日 令和8年11月上旬分速報発表 11月06日 貿易統計ホームページにおける公表形式の変更について 08月07日 （更新）貿易統計におけるASEANの貿易指数について 07月30日 財務省貿易統計の令和8年6月分（e-Stat掲載）の一部掲載の遅延解消について 過去の新着情報一覧へ 報道発表 令和8年10月の貿易総額（速報値） 詳細な資料はこちら 輸出額 11兆7,688億円（前年同月比 20.5％） 輸入額 12兆2,453億円（前年同月比 21.6％）</description>
     </item>
     <item>
-      <title>台湾海巡署：中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權（台方表态）</title>
+      <title>台湾海巡署：中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170609&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:e7f29ab10fb21bf6</guid>
       <pubDate>2026-12-04 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權。 中國海警於我國九合一選舉過後接連發布兩則公告，宣稱於臺灣東部及金門周邊海域巡查，已遭海巡嚴正駁斥，惟中國海警未停止侵擾行為，於今（4）日再度編隊進入金門限制水域，海巡全程監控、強勢驅離。 今日8時許，第十二巡防區透過情監偵系統，偵獲中國海警「14608」、「14531」、「14604」及「14530」等4艘船於金門限制水域外有編隊情事，立即調度巡防艇前推應處。9時，4艘中國海警船兩兩一組，分別自料羅東方及翟山西南方航入金門限制水域。</description>
     </item>
     <item>
-      <title>中方表态：外交部例行记者会（2026-12-04、台湾）</title>
+      <title>中国側の公式立場：外交部定例記者会見（2026-12-04、台湾）</title>
       <link>https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261204_12073436.shtml</link>
       <guid isPermaLink="false">pressure-monitor:4a98c8e70e976cad</guid>
       <pubDate>2026-12-04 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：外交部例行记者会（2026-12-04、台湾）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：外交部定例記者会見（2026-12-04、台湾）</description>
     </item>
     <item>
       <title>統幕：Y-9×2、TB-001×1、空自が緊急発進（12月4日）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261204_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:1201e682ccc40b81</guid>
       <pubDate>2026-12-04 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>令和８年１２月４日（金）午前から午後にかけて、中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋を南進した後、太平洋上を北進し、再び沖縄本島と宮古島の間を通過し、大陸方面に向けて飛行したことを確認したほか、別の中国軍の哨戒機（Ｙ－９）×１機が東シナ海から飛来し、沖縄本島と宮古島の間を通過して太平洋に至り、太平洋上で旋回し、再び沖縄本島と宮古島の間を通過して、大陸方面に向けて飛行したことを確認した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>統幕：Y-9×2、TB-001×1、空自が緊急発進（12月4日）</description>
     </item>
     <item>
-      <title>令和８年１２月 ３ 日 統合幕僚監部 （お知らせ） 中国軍機の動向について 令和８年１２月３日（ 木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１） ×１機が</title>
+      <title>統合幕僚監部 報道発表（2026-12-03）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261203_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:d7b0726f63353e9d</guid>
       <pubDate>2026-12-03 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>令和８年１２月 ３ 日 統合幕僚監部 （お知らせ） 中国軍機の動向について 令和８年１２月３日（ 木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１） ×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石 垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面 に向けて飛行したことを確認した。 これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。 行 動 概 要 ：ＴＢ－００１偵察／攻撃型無人機×１機 対 象 機 （ＴＢ－００１偵察／攻撃型無人機） 航空自衛隊撮影</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>統合幕僚監部 報道発表（2026-12-03）</description>
     </item>
     <item>
       <title>中国外交部報道官は12/3の会見で、日本の「最近の侵害活動・挑発」をめぐり中国が申し入れを行ったと述べた。</title>
       <link>https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261203_12072713.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261203-02</guid>
       <pubDate>2026-12-03 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は12/3の会見で、日本の「最近の侵害活動・挑発」をめぐり中国が申し入れを行ったと述べた。</description>
     </item>
     <item>
-      <title>偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘</title>
+      <title>台湾国防部 即時軍事動態（2026-12-03）</title>
       <link>https://www.mnd.gov.tw/news/plaact/88392</link>
       <guid isPermaLink="false">pressure-monitor:c095119f30058aa6</guid>
       <pubDate>2026-12-03 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
-      <description>偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘</description>
+      <category>中 → 台</category>
+      <category>軍事</category>
+      <description>台湾国防部 即時軍事動態（2026-12-03）</description>
     </item>
     <item>
-      <title>偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘</title>
+      <title>台湾国防部 即時軍事動態（2026-12-03）</title>
       <link>https://www.mnd.gov.tw/en/news/plaact/88392</link>
       <guid isPermaLink="false">pressure-monitor:95ed4820ec5dccc2</guid>
       <pubDate>2026-12-03 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
-      <description>偵獲共機7架次（逾越中線進入北部、中部及西南空域計6架次）、共艦7艘及公務船1艘</description>
+      <category>中 → 台</category>
+      <category>軍事</category>
+      <description>台湾国防部 即時軍事動態（2026-12-03）</description>
     </item>
     <item>
       <title>統幕：TB-001が与那国島と台湾の間を通過（12月3日）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261203_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:5afc89e81645f8a6</guid>
       <pubDate>2026-12-03 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>令和８年１２月３日（木）午後、中国軍の偵察／攻撃型無人機（ＴＢ－００１）×１機が東シナ海から飛来し、与那国島と台湾の間を通過して太平洋に至り、石垣島沖まで飛行した後、反転し、再び与那国島と台湾の間を通過して、大陸方面に向けて飛行したことを確認した。これに対し、航空自衛隊の南西航空方面隊の戦闘機を緊急発進させ対応した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>統幕：TB-001が与那国島と台湾の間を通過（12月3日）</description>
     </item>
     <item>
-      <title>中方表态：外交部例行记者会（2026-12-02、日本）</title>
+      <title>中国側の公式立場：外交部定例記者会見（2026-12-02、日本）</title>
       <link>https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261202_12071795.shtml</link>
       <guid isPermaLink="false">pressure-monitor:f41070365a7953f6</guid>
       <pubDate>2026-12-02 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
-      <description>中方表态：外交部例行记者会（2026-12-02、日本）</description>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：外交部定例記者会見（2026-12-02、日本）</description>
     </item>
     <item>
-      <title>令和８年１２月２日 統 合 幕 僚 監 部 （お知らせ） 中国海軍艦艇の動向について 令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０</title>
+      <title>統合幕僚監部 報道発表（2026-12-02）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261202_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:e32017772c93a382</guid>
       <pubDate>2026-12-02 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>令和８年１２月２日 統 合 幕 僚 監 部 （お知らせ） 中国海軍艦艇の動向について 令和８年１２月１日（火）午前８時頃、海上自衛隊は、対馬（長崎県）の東約５０ ｋｍの海域において、同海域を南西進する中国海軍レンハイ級ミサイル駆逐艦（艦 番号「１０２」）を確認した。 その後、当該艦艇が対馬海峡を南西進し、東シナ海へ向けて航行したことを確認し た。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>統合幕僚監部 報道発表（2026-12-02）</description>
     </item>
     <item>
-      <title>中方表态：国台办新闻发布会（2026-12-02）</title>
+      <title>中国側の公式立場：国務院台湾弁公室記者会見（2026-12-02）</title>
       <link>https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202612/t20261202_12827845.htm</link>
       <guid isPermaLink="false">pressure-monitor:d465c7aa5be23166</guid>
       <pubDate>2026-12-02 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：国台办新闻发布会（2026-12-02）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：国務院台湾弁公室記者会見（2026-12-02）</description>
     </item>
     <item>
       <title>中国国防部は12月2日、東部戦区の航空部隊が「近日」東シナ海の関連空域で戦備巡航を実施したと発表した。</title>
       <link>http://www.mod.gov.cn/gfbw/qwfb/16503441.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261202-01</guid>
       <pubDate>2026-12-02 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
+      <category>中 → 日</category>
+      <category>軍事</category>
       <description>中国国防部は12月2日、東部戦区の航空部隊が「近日」東シナ海の関連空域で戦備巡航を実施したと発表した。</description>
     </item>
     <item>
-      <title>台湾国防部（英文）：12月2–3日 共機7、共艦7</title>
+      <title>Taiwan Ministry of National Defense（2026-12-02）</title>
       <link>https://www.mnd.gov.tw/en/news/plaact/88393</link>
       <guid isPermaLink="false">pressure-monitor:c6d6a9fb23130c5f</guid>
       <pubDate>2026-12-02 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>7 sorties of PLA aircraft, 7 PLAN ships and 1 official ship operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 6 out of 7 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central and southwestern ADIZ.</description>
     </item>
     <item>
@@ -147,44 +147,44 @@
       <link>https://www.mod.go.jp/js/pdf/2026/p20261203_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:b95b8da11727a37a</guid>
       <pubDate>2026-12-02 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>令和８年１２月２日（水）午後、中国軍の爆撃機（Ｈ－６）×１機が大陸方面から飛来し、東シナ海上の長崎県男女群島の南西沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。 また、同日午後、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から沖縄本島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認したほか、中国軍の情報収集機（Ｙ－９）×１機が大陸方面から飛来し、東シナ海上の男女群島の南方沖から奄美大島の北西沖にかけて飛行を行った後、大陸方面に向けて飛行したことを確認した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>統幕：H-6×1、Y-9×2、空自が緊急発進（12月2日）</description>
     </item>
     <item>
-      <title>偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘</title>
+      <title>台湾国防部 即時軍事動態（2026-12-02）</title>
       <link>https://www.mnd.gov.tw/news/plaact/88388</link>
       <guid isPermaLink="false">pressure-monitor:3f7d21fc827d1e41</guid>
       <pubDate>2026-12-02 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
-      <description>偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘</description>
+      <category>中 → 台</category>
+      <category>軍事</category>
+      <description>台湾国防部 即時軍事動態（2026-12-02）</description>
     </item>
     <item>
-      <title>偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘</title>
+      <title>台湾国防部 即時軍事動態（2026-12-02）</title>
       <link>https://www.mnd.gov.tw/en/news/plaact/88388</link>
       <guid isPermaLink="false">pressure-monitor:2872370705b4a1e2</guid>
       <pubDate>2026-12-02 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
-      <description>偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘</description>
+      <category>中 → 台</category>
+      <category>軍事</category>
+      <description>台湾国防部 即時軍事動態（2026-12-02）</description>
     </item>
     <item>
-      <title>中方表态：外交部例行记者会（2026-12-01、日本）</title>
+      <title>中国側の公式立場：外交部定例記者会見（2026-12-01、日本）</title>
       <link>https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261201_12070860.shtml</link>
       <guid isPermaLink="false">pressure-monitor:fb5f9de0d555fa77</guid>
       <pubDate>2026-12-01 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
-      <description>中方表态：外交部例行记者会（2026-12-01、日本）</description>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：外交部定例記者会見（2026-12-01、日本）</description>
     </item>
     <item>
       <title>台湾国防部：共機7機、共艦8隻を確認</title>
       <link>https://www.mnd.gov.tw/news/plaact/88388</link>
       <guid isPermaLink="false">pressure-monitor:f98a5e2188d058e9</guid>
       <pubDate>2026-12-01 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>迄0600時止，偵獲共機7架次（逾越中線進入北部、中部、西南及東部空域計6架次）、共艦8艘及公務船1艘，持續在臺海周邊活動。</description>
     </item>
     <item>
@@ -192,8 +192,8 @@
       <link>https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261201_12070867.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261201-02</guid>
       <pubDate>2026-12-01 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は12月1日の定例会見で、長崎原爆資料館の南京表記をめぐる質問に、歴史の「歪曲や曖昧化」を許さないと述べた。</description>
     </item>
     <item>
@@ -201,8 +201,8 @@
       <link>https://www.mod.go.jp/js/pdf/2026/p20261202_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:3643c3452c0451aa</guid>
       <pubDate>2026-12-01 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
+      <category>中 → 日</category>
+      <category>軍事</category>
       <description>海自は12月1日、中国海軍レンハイ級「102」、ルーヤンⅢ級「117」、ジャンカイⅡ級「546」が対馬海峡を南西進し東シナ海へ向かったと確認した。</description>
     </item>
     <item>
@@ -210,26 +210,26 @@
       <link>https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf</link>
       <guid isPermaLink="false">pressure-monitor:d374f51e977c779b</guid>
       <pubDate>2026-11-30 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>海保の令和8年11月表は、当該諸島周辺で接続水域入域30日・のべ113隻、領海侵入3日・のべ8隻。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>海上保安庁：尖閣諸島 2026年11月 接続水域のべ113隻、領海侵入のべ8隻</description>
     </item>
     <item>
-      <title>統合幕僚監部によれば、11月30日にY-9情報収集機1機が東シナ海を往復飛行し、航空自衛隊機が緊急発進した。</title>
+      <title>Joint Staff, Ministry of Defense of Japan（2026-11-30）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261130_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261130-03</guid>
       <pubDate>2026-11-30 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によれば、11月30日にY-9情報収集機1機が東シナ海を往復飛行し、航空自衛隊機が緊急発進した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Joint Staff, Ministry of Defense of Japan（2026-11-30）</description>
     </item>
     <item>
       <title>中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。</title>
       <link>https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261130-02</guid>
       <pubDate>2026-11-30 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。</description>
     </item>
     <item>
@@ -237,116 +237,116 @@
       <link>https://www.mofcom.gov.cn/zcfb/gpmy/art/2026/art_9d6d069cd1244368a9e31ae3345996d6.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261130-01</guid>
       <pubDate>2026-11-30 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部は公告2026年第62号で、日本を含む4か国産PPSへの反ダンピング措置を2026年12月1日から5年間継続すると決定した。</description>
     </item>
     <item>
-      <title>( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9</title>
+      <title>海上保安庁 当該諸島周辺の動向（2026-11-30）</title>
       <link>https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf</link>
       <guid isPermaLink="false">pressure-monitor:ab2764493563f6dd</guid>
       <pubDate>2026-11-30 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数)</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>海上保安庁 当該諸島周辺の動向（2026-11-30）</description>
     </item>
     <item>
-      <title>台湾海巡署：針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下：（台方表态）</title>
+      <title>台湾海巡署 海巡新聞（2026-11-30）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170584&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:461caca9d70f45cf</guid>
       <pubDate>2026-11-30 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下：。 針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下： 一、去（114）年中國海警船假借「執法巡查」名義穿越金門限制水域計46次，本（115）年度迄今已達43次；從實際航行態樣分析，就是「常態騷擾」、絕非「執法巡查」，不僅嚴重衝擊兩岸氛圍，更公然破壞區域的和平與穩定。</description>
     </item>
     <item>
-      <title>台湾海巡署：針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如（台方表态）</title>
+      <title>台湾海巡署 海巡新聞（2026-11-30）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170583&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:458a81761ad7a4b5</guid>
       <pubDate>2026-11-30 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下。 針對中國海警今（30）日聲稱「朱家尖艦編隊位中國臺灣島以東海域依法開展常態化執法巡查」，海巡署艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下： 一、海巡運用聯合情監偵手段，全程嚴密掌握中國海警船動態，今（30）日13時許，中國海警「虎獅艦」及「三門艦」分別位於綠島東方186浬、蘭嶼東方53浬，目前由海巡「吉安艦」等艦艇持續監控中。</description>
     </item>
     <item>
-      <title>中方表态：外交部例行记者会（2026-11-30、台湾）</title>
+      <title>中国側の公式立場：外交部定例記者会見（2026-11-30、台湾）</title>
       <link>https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261130_12069903.shtml</link>
       <guid isPermaLink="false">pressure-monitor:29b6738b365ac394</guid>
       <pubDate>2026-11-30 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：外交部例行记者会（2026-11-30、台湾）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：外交部定例記者会見（2026-11-30、台湾）</description>
     </item>
     <item>
-      <title>台湾国防部：共機3機、艦艇7、公船3</title>
+      <title>Taiwan Ministry of National Defense（2026-11-29）</title>
       <link>https://www.mnd.gov.tw/en/news/plaact/88370</link>
       <guid isPermaLink="false">pressure-monitor:9a60b42510f8af49</guid>
       <pubDate>2026-11-29 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>3 sorties of PLA aircraft, 7 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 2 out of 3 sorties entered Taiwan’s northern ADIZ.</description>
     </item>
     <item>
-      <title>統合幕僚監部の資料は、11月28日の別の飛行を記載している。</title>
+      <title>Joint Staff, Ministry of Defense of Japan（2026-11-28）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261130_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261128-01</guid>
       <pubDate>2026-11-28 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部の資料は、11月28日の別の飛行を記載している。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Joint Staff, Ministry of Defense of Japan（2026-11-28）</description>
     </item>
     <item>
-      <title>統幕：中国軍機の動向（2026-11-28、日方表态）</title>
+      <title>統幕：中国軍機の動向（2026-11-28、日本側の公式立場）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261130_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:a18b394978603b4c</guid>
       <pubDate>2026-11-28 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統幕：中国軍機の動向（2026-11-28、日方表态）</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>統幕：中国軍機の動向（2026-11-28、日本側の公式立場）</description>
     </item>
     <item>
-      <title>海保：接続水域のべ113隻（2026-11、日方表态）</title>
+      <title>海保：接続水域のべ113隻（2026-11、日本側の公式立場）</title>
       <link>https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf</link>
       <guid isPermaLink="false">pressure-monitor:82dea0da6fa3f0cd</guid>
       <pubDate>2026-11-28 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>海保：接続水域のべ113隻（2026-11、日方表态）</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>海保：接続水域のべ113隻（2026-11、日本側の公式立場）</description>
     </item>
     <item>
-      <title>台湾国防部：共機33機、中間線27機</title>
+      <title>Taiwan Ministry of National Defense（2026-11-27）</title>
       <link>https://www.mnd.gov.tw/news/plaact/88365</link>
       <guid isPermaLink="false">pressure-monitor:da7872e4da733aba</guid>
       <pubDate>2026-11-27 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>迄0600時止，偵獲共機33架次（逾越中線進入北部、中部、西南及東部空域計27架次）、共艦8艘及公務船4艘，持續在臺海周邊活動。</description>
     </item>
     <item>
-      <title>統合幕僚監部は、11月27日に推定中国無人機が与那国島と台湾の間を通過した事案（計3機）を公表し、航空自衛隊が緊急発進したと発表した。</title>
+      <title>Joint Staff, Ministry of Defense of Japan（2026-11-27）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261127_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261127-02</guid>
       <pubDate>2026-11-27 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、11月27日に推定中国無人機が与那国島と台湾の間を通過した事案（計3機）を公表し、航空自衛隊が緊急発進したと発表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Joint Staff, Ministry of Defense of Japan（2026-11-27）</description>
     </item>
     <item>
-      <title>統幕：中国艦艇の動向（2026-11-27、日方表态）</title>
+      <title>統幕：中国艦艇の動向（2026-11-27、日本側の公式立場）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261127_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:b0a536b06fa8f327</guid>
       <pubDate>2026-11-27 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統幕：中国艦艇の動向（2026-11-27、日方表态）</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>統幕：中国艦艇の動向（2026-11-27、日本側の公式立場）</description>
     </item>
     <item>
       <title>中国外交部は11/26、日本船舶が尖閣諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。</title>
       <link>https://www.mfa.gov.cn/eng/xw/fyrbt/202611/t20261126_12067809.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261126-06</guid>
       <pubDate>2026-11-26 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部は11/26、日本船舶が当該諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。</description>
     </item>
     <item>
@@ -354,8 +354,8 @@
       <link>https://asean.china-mission.gov.cn/eng/fyrth/202611/t20261126_12067809.htm</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261126-05</guid>
       <pubDate>2026-11-26 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は11月26日、当該諸島周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。</description>
     </item>
     <item>
@@ -363,80 +363,80 @@
       <link>http://eng.mod.gov.cn/2025xb/P/16502198.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261126-04</guid>
       <pubDate>2026-11-26 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国国防部報道官は11月26日の定例会見で、日本の防衛研究と対フィリピン支援を批判し、日本が南シナ海の緊張を高めていると主張した。</description>
     </item>
     <item>
-      <title>統合幕僚監部によれば、11/26 09:00頃、対馬南西約60kmで中国海軍艦艇3隻が北東進し、対馬海峡を経て日本海へ向かった。</title>
+      <title>Joint Staff, Ministry of Defense of Japan（2026-11-26）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261127_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261126-03</guid>
       <pubDate>2026-11-26 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によれば、11/26 09:00頃、対馬南西約60kmで中国海軍艦艇3隻が北東進し、対馬海峡を経て日本海へ向かった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Joint Staff, Ministry of Defense of Japan（2026-11-26）</description>
     </item>
     <item>
       <title>中国海警局報道官は、日本漁船が木曜日に尖閣諸島の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。</title>
       <link>http://eng.mod.gov.cn/2025xb/N/T/16502428.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261126-01</guid>
       <pubDate>2026-11-26 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
+      <category>中 → 日</category>
+      <category>軍事</category>
       <description>中国海警局報道官は、日本漁船が木曜日に当該諸島の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。</description>
     </item>
     <item>
-      <title>中方表态：外交部例行记者会（2026-11-26、日本）</title>
+      <title>中国側の公式立場：外交部定例記者会見（2026-11-26、日本）</title>
       <link>https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261126_12067797.shtml</link>
       <guid isPermaLink="false">pressure-monitor:2e15efcb3ec6985b</guid>
       <pubDate>2026-11-26 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
-      <description>中方表态：外交部例行记者会（2026-11-26、日本）</description>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：外交部定例記者会見（2026-11-26、日本）</description>
     </item>
     <item>
-      <title>統幕：中国艦艇の動向（2026-11-26、日方表态）</title>
+      <title>統幕：中国艦艇の動向（2026-11-26、日本側の公式立場）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261126_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:1de256ea32530857</guid>
       <pubDate>2026-11-26 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統幕：中国艦艇の動向（2026-11-26、日方表态）</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>統幕：中国艦艇の動向（2026-11-26、日本側の公式立場）</description>
     </item>
     <item>
-      <title>統合幕僚監部の発表によると、中国海軍情報収集艦「東調」796が11月25日19時頃に喜界島の南東約150kmで北西進し、26日に奄美大島と横当島の間を南西進した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-25）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261126_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261125-02</guid>
       <pubDate>2026-11-25 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部の発表によると、中国海軍情報収集艦「東調」796が11月25日19時頃に喜界島の南東約150kmで北西進し、26日に奄美大島と横当島の間を南西進した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-25）</description>
     </item>
     <item>
-      <title>統合幕僚監部の発表によると、11月25日午後、中国軍のY-9情報収集機1機とTB-001無人機1機が東シナ海上を男女群島沖まで飛行し、空自戦闘機が緊急発進した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-25）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261125_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261125-01</guid>
       <pubDate>2026-11-25 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部の発表によると、11月25日午後、中国軍のY-9情報収集機1機とTB-001無人機1機が東シナ海上を男女群島沖まで飛行し、空自戦闘機が緊急発進した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-25）</description>
     </item>
     <item>
-      <title>統合幕僚監部の発表によると、11月24日04:00 JST頃、都井岬南東約70kmで中国海軍4隻が確認され、その後大隅海峡を西進して東シナ海へ向かった。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-24）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261124_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261124-01</guid>
       <pubDate>2026-11-24 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部の発表によると、11月24日04:00 JST頃、都井岬南東約70kmで中国海軍4隻が確認され、その後大隅海峡を西進して東シナ海へ向かった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-24）</description>
     </item>
     <item>
-      <title>台湾国防部：共機24機、共艦11隻、気球2</title>
+      <title>Taiwan Ministry of National Defense（2026-11-21）</title>
       <link>https://www.mnd.gov.tw/news/plaact/88316</link>
       <guid isPermaLink="false">pressure-monitor:b369bb4019fbf0c6</guid>
       <pubDate>2026-11-21 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>迄0600時止，偵獲共機24架次（逾越中線進入中部及西南空域計17架次）、共艦11艘及公務船1艘，持續在臺海周邊活動。 三、中共空飄氣球活動： 中共空飄氣球計偵獲2顆。</description>
     </item>
     <item>
@@ -444,35 +444,35 @@
       <link>https://www.mfa.gov.cn/mfa_eng./xw/fyrbt/lxjzh/202611/t20261120_12064156.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261120-01</guid>
       <pubDate>2026-11-20 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部は11月20日の定例会見で、台湾問題に関して日本に対する要求を述べた。</description>
     </item>
     <item>
-      <title>台湾外交部：有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下：（台方表态）</title>
+      <title>台湾外交部：有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下：（台湾側の公式立場）</title>
       <link>https://www.mofa.gov.tw/News_Content.aspx?n=97&amp;s=123488</link>
       <guid isPermaLink="false">pressure-monitor:0dc1029d37d91ca6</guid>
       <pubDate>2026-11-20 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
       <description>有關中國官媒宣稱中印尼雙邊會談時印尼表示奉行一中政策等相關內容，外交部駁斥說明如下：。 2026/11/20 有關中國國家主席習近平於11月20日與印尼總統普拉伯沃（Prabowo Subianto）舉行雙邊會談，會後中國官媒新華社謬指「印尼堅定奉行一中政策，認為台灣是中華人民共和國的一個省」，內容報導不實，外交部予以嚴正駁斥。 經查印尼總統府新聞稿及國務秘書部新聞稿等官方文件，均無此等文字內容，顯見中國官媒再次以片面之詞企圖替其他國家發言，蓄意矮化台灣主權地位，行為卑劣。</description>
     </item>
     <item>
-      <title>中方表态：外交部例行记者会（2026-11-20、日本）</title>
+      <title>中国側の公式立場：外交部定例記者会見（2026-11-20、日本）</title>
       <link>https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261120_12063932.shtml</link>
       <guid isPermaLink="false">pressure-monitor:085be2c5d4758d29</guid>
       <pubDate>2026-11-20 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
-      <description>中方表态：外交部例行记者会（2026-11-20、日本）</description>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：外交部定例記者会見（2026-11-20、日本）</description>
     </item>
     <item>
       <title>中国外交部報道官は11月19日の会見で、APECでの日本の首相との首脳会談について問われ、中国・日本関係に対する立場は明確と述べた。</title>
       <link>https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202611/t20261119_12062986.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261119-02</guid>
       <pubDate>2026-11-19 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は11月19日の会見で、APECでの日本の首相との首脳会談について問われ、中国・日本関係に対する立場は明確と述べた。</description>
     </item>
     <item>
@@ -480,17 +480,17 @@
       <link>https://www.mod.go.jp/js/pdf/2026/p20261119_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261119-01</guid>
       <pubDate>2026-11-19 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
+      <category>中 → 日</category>
+      <category>軍事</category>
       <description>11月19日、中国軍のTB-001 1機が東シナ海上を男女群島南西沖まで飛行後、沖縄本島沖を通過し、航空自衛隊南西航空方面隊の戦闘機が緊急発進した。</description>
     </item>
     <item>
-      <title>台湾海巡署：首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪（台方表态）</title>
+      <title>台湾海巡署：首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170577&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:eaffb230ed0659e0</guid>
       <pubDate>2026-11-18 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>首艘高緯度遠洋巡護船「西拉雅號」正式交船 管碧玲：漁民走多遠、海巡的守護就跟到哪。 海巡署艦隊分署今（18）日於臺灣國際造船股份有限公司高雄廠舉行「高緯度遠洋巡護船首艘船西拉雅號交船典禮」，由行政院長卓榮泰親自出席監交，海洋委員會主任委員管碧玲、台船公司董事長陳政宏、行政院發言人李慧芝、海巡之友總會長胡惠森、原民會副主委陳義信及西拉雅族段洪坤長老（Alak Akatuang）等貴賓共同見證。</description>
     </item>
     <item>
@@ -498,26 +498,26 @@
       <link>https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_7f1108392a314a2586e106b81b68f54f.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261118-01</guid>
       <pubDate>2026-11-18 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部公告49–51号（10月19日公表）による無人機関連品目、シールド掘進機等の品目、浚渫船関連品目の輸出管理が11月18日から実施された。</description>
     </item>
     <item>
-      <title>中方表态：国台办新闻发布会（2026-11-18）</title>
+      <title>中国側の公式立場：国務院台湾弁公室記者会見（2026-11-18）</title>
       <link>https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202611/t20261118_12823751.htm</link>
       <guid isPermaLink="false">pressure-monitor:523fed92efd6e5b8</guid>
       <pubDate>2026-11-18 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：国台办新闻发布会（2026-11-18）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：国務院台湾弁公室記者会見（2026-11-18）</description>
     </item>
     <item>
       <title>中国外交部報道官は11月16日の定例会見で、化学兵器禁止条約および両国間覚書上の責任・義務を果たし、遺棄化学兵器を除去するよう日本に求めると述べた。</title>
       <link>https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/202611/t20261116_12060306.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261116-03</guid>
       <pubDate>2026-11-16 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は11月16日の定例会見で、化学兵器禁止条約および両国間覚書上の責任・義務を果たし、遺棄化学兵器を除去するよう日本に求めると述べた。</description>
     </item>
     <item>
@@ -525,8 +525,8 @@
       <link>https://www.mod.go.jp/js/pdf/2026/p20261116_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261116-02</guid>
       <pubDate>2026-11-16 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
+      <category>中 → 日</category>
+      <category>軍事</category>
       <description>11月16日、中国軍のY-9情報収集機1機が東シナ海上で男女群島南方沖から奄美大島北西沖にかけて往復飛行し、航空自衛隊の戦闘機が緊急発進した。</description>
     </item>
     <item>
@@ -534,8 +534,8 @@
       <link>https://www.mod.go.jp/js/pdf/2026/p20261116_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261116-01</guid>
       <pubDate>2026-11-16 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
+      <category>中 → 日</category>
+      <category>軍事</category>
       <description>11月16日、海上自衛隊は久米島西約60kmで北進する中国海軍のルーヤンⅢ級ミサイル駆逐艦（艦番号121）とフチ級補給艦（艦番号890）の計2隻を確認した。</description>
     </item>
     <item>
@@ -543,17 +543,17 @@
       <link>https://www.mnd.gov.tw/news/plaact/88216</link>
       <guid isPermaLink="false">pressure-monitor:80a14706dc2c862e</guid>
       <pubDate>2026-11-15 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>迄0600時止，偵獲共機4架次（逾越中線進入中部、西南及東部空域4架次）、共艦7艘及公務船3艘，持續在臺海周邊活動。</description>
     </item>
     <item>
-      <title>台湾海巡署：中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播（台方表态）</title>
+      <title>台湾海巡署：中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=169519&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:7765224fbe30d416</guid>
       <pubDate>2026-11-14 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>中國海警船在東部海域假執法真擴權 海巡署花蓮艦嚴正駁斥中方統戰廣播。 海巡署「花蓮艦」於前（12）日15時許，在蘭嶼東南方40浬（限制水域外14浬）偵獲中國海警「2503」，「花蓮艦」在驅離過程中，海警船竟透過無線電進行統戰廣播，矮化我國主權如下：「中國臺灣CG-1006艦，這裡是中國海警2503艦，現在中國臺灣以東海域執行執法巡查任務。你所謂的中華民國不存在，世界上只有一個中國，中華人民共和國是代表全中國的唯一合法政府，臺灣是中國領土不可分割的一部分」，並要求航行船舶遵守中國法律。</description>
     </item>
     <item>
@@ -561,8 +561,8 @@
       <link>http://eng.mod.gov.cn/2025xb/P/16499586.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261113-01</guid>
       <pubDate>2026-11-13 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国国防部報道官は11月13日、日本の「再軍事化」等を批判し、国際社会に対抗措置を呼びかけると述べた。</description>
     </item>
     <item>
@@ -570,17 +570,17 @@
       <link>https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&amp;mp=9996&amp;xItem=169519</link>
       <guid isPermaLink="false">pressure-monitor:eb924c7b4a925be6</guid>
       <pubDate>2026-11-12 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
       <description>台湾海巡署は、11月12日に蘭嶼東方で中国海警2503の無線放送を記録し、統戦・虚偽メッセージと位置づけた。</description>
     </item>
     <item>
-      <title>台湾国防部：共機30機、中間線23機</title>
+      <title>Taiwan Ministry of National Defense（2026-11-12）</title>
       <link>https://www.mnd.gov.tw/en/news/plaact/88210</link>
       <guid isPermaLink="false">pressure-monitor:e16b12fcd43d19cf</guid>
       <pubDate>2026-11-12 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>30 sorties of PLA aircraft, 8 PLAN ships and 3 official ships operating around Taiwan were detected as of 6 a.m. (UTC+8) today. 23 out of 30 sorties crossed the median line of the Taiwan Strait and entered Taiwan’s northern, central, southwestern and eastern ADIZ.</description>
     </item>
     <item>
@@ -588,44 +588,44 @@
       <link>https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261112_12058185.shtml</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261112-04</guid>
       <pubDate>2026-11-12 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は11/12、東京裁判判決78周年に関する質問に対し、日本の防衛政策を「再軍事化」と評し、国際社会に共同で反対するよう呼びかけた。</description>
     </item>
     <item>
-      <title>統合幕僚監部は、11月12日の午前・午後に中国軍関連と推定される無人機各1機を確認し、航空自衛隊が緊急発進したと11月17日に公表した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-12）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261117_02e.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261112-03</guid>
       <pubDate>2026-11-12 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、11月12日の午前・午後に中国軍関連と推定される無人機各1機を確認し、航空自衛隊が緊急発進したと11月17日に公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-12）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、11月12日16時ごろ久米島の西約60kmで中国海軍のルーヤンIII級ミサイル駆逐艦とフユ級高速戦闘支援艦の2隻を確認し、沖縄本島・宮古島間を南東進した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-12）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261113_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261112-02</guid>
       <pubDate>2026-11-12 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、11月12日16時ごろ久米島の西約60kmで中国海軍のルーヤンIII級ミサイル駆逐艦とフユ級高速戦闘支援艦の2隻を確認し、沖縄本島・宮古島間を南東進した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-12）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、11/12、推定中国無人機が午前に1機、午後に1機、与那国島と台湾の間を通過して飛行し、航空自衛隊が緊急発進した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-12）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261112_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261112-01</guid>
       <pubDate>2026-11-12 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、11/12、推定中国無人機が午前に1機、午後に1機、与那国島と台湾の間を通過して飛行し、航空自衛隊が緊急発進した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-12）</description>
     </item>
     <item>
       <title>陸委会の立法院報告：ECFA一部停止と農水産物の輸入手続き停止など</title>
       <link>https://ws.mac.gov.tw/001/Upload/295/relfile/7681/4347/7be0a8b0-f248-4a2b-a193-1169186822d1.pdf</link>
       <guid isPermaLink="false">pressure-monitor:969eed3ca157563d</guid>
       <pubDate>2026-11-12 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>economic</category>
+      <category>中 → 台</category>
+      <category>経済</category>
       <description>2026年11月12日の陸委会書面報告は、中共による貿易障壁調査、ECFA一部早期収穫品目の関税優遇停止、台湾農水産物の輸入停止を経済的強圧として記録している。</description>
     </item>
     <item>
@@ -633,8 +633,8 @@
       <link>https://www.mfa.gov.cn/fyrbt_673021/202611/t20261111_12057499.shtml</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261111-03</guid>
       <pubDate>2026-11-11 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は11/11の定例会見で、APEC開催国として責務を果たす意向と、中日関係について中国側は何度も立場を明らかにしていると述べた。</description>
     </item>
     <item>
@@ -642,44 +642,44 @@
       <link>https://jp.china-embassy.gov.cn/jpn/lcbt/sgfyr/202611/t20261111_12057251.htm</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261111-02</guid>
       <pubDate>2026-11-11 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>在日中国大使館報道官は11/11、11/10の第2回公判に関する質問に対し、法に基づく厳罰、徹底調査・是正、責任ある説明を日本側に求めると述べた。</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、11月11日、中国軍BZK-005偵察型無人機1機と推定中国無人機1機が与那国島と台湾の間を通過して太平洋へ出て反転し、航空自衛隊が緊急発進した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-11）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261111_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261111-01</guid>
       <pubDate>2026-11-11 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、11月11日、中国軍BZK-005偵察型無人機1機と推定中国無人機1機が与那国島と台湾の間を通過して太平洋へ出て反転し、航空自衛隊が緊急発進した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-11）</description>
     </item>
     <item>
-      <title>中方表态：国台办新闻发布会（2026-11-11）</title>
+      <title>中国側の公式立場：国務院台湾弁公室記者会見（2026-11-11）</title>
       <link>https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202611/t20261111_12822584.htm</link>
       <guid isPermaLink="false">pressure-monitor:6062c89dbbeb713d</guid>
       <pubDate>2026-11-11 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：国台办新闻发布会（2026-11-11）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：国務院台湾弁公室記者会見（2026-11-11）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、11月10日午後、中国軍Y-9情報収集機1機が男女群島南方から沖縄本島北西の海域で往復飛行し、航空自衛隊が緊急発進した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-10）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261110_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261110-01</guid>
       <pubDate>2026-11-10 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、11月10日午後、中国軍Y-9情報収集機1機が男女群島南方から沖縄本島北西の海域で往復飛行し、航空自衛隊が緊急発進した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-10）</description>
     </item>
     <item>
       <title>中国商務部・海関総署は11/9の公告第58号で、2025年の輸出管理公告55–58号・61–62号の停止を11/11–2027/1/10まで継続するとした。</title>
       <link>https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261109-01</guid>
       <pubDate>2026-11-09 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部・海関総署は11/9の公告第58号で、2025年の輸出管理公告55–58号・61–62号の停止を11/11–2027/1/10まで継続するとした。</description>
     </item>
     <item>
@@ -687,44 +687,44 @@
       <link>https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=13437&amp;mp=999&amp;xItem=169470</link>
       <guid isPermaLink="false">pressure-monitor:c202a533a88e62ad</guid>
       <pubDate>2026-11-09 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>台湾海巡署は、11月9日に中国海警局所属船4隻が金門制限水域に入り、16時50分に出域したと発表した。</description>
     </item>
     <item>
-      <title>台湾海巡署：海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離（台方表态）</title>
+      <title>台湾海巡署：海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=169469&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:02c073396a58a6e8</guid>
       <pubDate>2026-11-09 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離。 今(9)日東北季風增強，海象惡劣，中國海警船再度以編隊方式侵擾金門限制水域，第十二巡防區機先偵獲，立即調派巡防艇前推部署，強勢對應，並將中國海警船全數驅離。 14時50分，中國海警「14608」、「14531」、「14604」及「14530」等4艘船兩兩一組，分別自料羅東方及翟山西南方航入金門限制水域，海巡艇頂著強風大浪緊密監控其航行意圖，強勢阻擋中國海警船隊深入我國海域，並以中、英文無線電持續廣播驅離，中國海警船最終於16時50分全數航出金門限制水域。</description>
     </item>
     <item>
-      <title>台湾外交部：有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，外交部回應如下：（台方表态）</title>
+      <title>台湾外交部 声明及び応答（2026-11-08）</title>
       <link>https://www.mofa.gov.tw/News_Content.aspx?n=97&amp;s=123382</link>
       <guid isPermaLink="false">pressure-monitor:cb43c6a76bf142e1</guid>
       <pubDate>2026-11-08 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
       <description>有關「對中政策跨國議會聯盟」發布聲明，示警中國境外干預及跨國鎮壓威脅，並呼籲民主國家政府官員，應擴大與台灣政府代表正式接觸事，外交部回應如下：。 2026/11/08 總部位於英國倫敦的「對中政策跨國議會聯盟」（Inter-Parliamentary Alliance on China, IPAC）今（2026）年11月6日在荷蘭海牙舉行的IPAC年會中發布聲明，向國際社會示警，中國對民主國家日益擴大的境外干預及跨國鎮壓行徑。該聲明第六點並呼籲，民主國家政府官員，應擴大與台灣政府代表，以及民主異議人士、人權捍衛者及少數族群之僑民組織的正式接觸與公開諮詢。</description>
     </item>
     <item>
-      <title>中方表态：国台办新闻发布会（2026-11-07）</title>
+      <title>中国側の公式立場：国務院台湾弁公室記者会見（2026-11-07）</title>
       <link>https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202611/t20261125_12826737.htm</link>
       <guid isPermaLink="false">pressure-monitor:6243612126238191</guid>
       <pubDate>2026-11-07 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：国台办新闻发布会（2026-11-07）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：国務院台湾弁公室記者会見（2026-11-07）</description>
     </item>
     <item>
       <title>台湾海巡：11月6日、中国海警4隻が金門制限水域に入域</title>
       <link>https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=13437&amp;mp=999&amp;xItem=169443</link>
       <guid isPermaLink="false">pressure-monitor:ebf440bf361b6ad2</guid>
       <pubDate>2026-11-06 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>台湾海巡署によると、中国海警局所属4隻が9時頃金門制限水域に接近し、11時13分に出域した。</description>
     </item>
     <item>
@@ -732,8 +732,8 @@
       <link>https://www.mfa.gov.cn/eng/xw/fyrbt/202611/t20261106_12055022.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261106-03</guid>
       <pubDate>2026-11-06 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は11/6の会見で、日中関係の困難は日本側の責任とし、台湾関連発言の是正と歴史問題への正しい態度を求めると述べた。</description>
     </item>
     <item>
@@ -741,8 +741,8 @@
       <link>https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_a1a2e9cab0a04f079f319161bc86178a.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261106-02</guid>
       <pubDate>2026-11-06 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部は11月6日付の公告2026年第56号で、EUおよび日本原産の輸入ENBに対する反ダンピング調査の開始を公告した。</description>
     </item>
     <item>
@@ -750,17 +750,17 @@
       <link>http://www.npc.gov.cn/npc/c2/c30834/202611/t20261106_458563.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261106-01</guid>
       <pubDate>2026-11-06 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国の全国人民代表大会常務委員会は2026年11月6日に「反跨境腐敗法」を可決した（中国人大網掲載の法律本文）。</description>
     </item>
     <item>
-      <title>台湾海巡署：東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離（台方表态）</title>
+      <title>台湾海巡署：東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=169441&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:710b8cb3ff5db7c6</guid>
       <pubDate>2026-11-06 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>東北季風增強中國海警趁機侵擾 金門海巡頂風破浪強勢拒止驅離。 受東北季風持續增強影響，近日金門周邊海象日趨惡劣，中國海警船今（6）日編隊進入金門限制水域，海洋委員會海巡署金馬澎分署第十二巡防區立即調派巡防艇前往應處，頂著強風大浪全力拒止監控驅離中國海警船隊，堅守崗位，展現守護海疆的決心。 今日9時許，第十二巡防區偵獲中國海警「14604」、「14530」、「14608」及「14531」等4艘海警船編隊接近金門限制水域，立即調派巡防艇前往，採取「一對一」併航監控拒止，持續利用中英文廣播喊話要求中國海警船航離。</description>
     </item>
     <item>
@@ -768,80 +768,80 @@
       <link>https://www.mfa.gov.cn/eng/xw/fyrbt/202611/t20261105_12053977.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261105-02</guid>
       <pubDate>2026-11-05 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は11月5日の会見で、日本の安保三文書改定や防衛力整備を「再軍事化」と批判し、国際社会に「共同で押し返す」よう呼びかけた。</description>
     </item>
     <item>
-      <title>統合幕僚監部が11月9日に公表した資料によると、TB-001の飛行が11月5日午後にあった。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-05）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261105_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261105-01</guid>
       <pubDate>2026-11-05 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部が11月9日に公表した資料によると、TB-001の飛行が11月5日午後にあった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-05）</description>
     </item>
     <item>
-      <title>台湾海巡署：118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果（台方表态）</title>
+      <title>台湾海巡署：118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=169429&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:a686449a5b94d3d0</guid>
       <pubDate>2026-11-05 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>118海巡節表揚楷模英雄 管碧玲感謝眷屬 把優秀的家人借給國家 同步發布「 2025 海巡年報」展現施政成果。 為迎接專屬於海巡同仁的榮耀節日，並向長年堅守海防最前線、無畏風浪守護海疆的同仁及眷屬致敬，海洋委員會海巡署於今（5）日盛大舉辦118海巡節慶祝表揚典禮。典禮特別邀請海洋委員會管碧玲主任委員及行政院張惇涵秘書長親臨，分別頒發模範海巡人員及單位獎項，共同見證海巡榮光時刻。</description>
     </item>
     <item>
-      <title>統合幕僚監部は、11月4日21:00（JST）ごろ、宮古島北東約130kmで中国海軍ルーヤンIII級駆逐艦1隻を確認し、同艦が沖縄本島・宮古島間を北西進したと公表した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-04）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261105_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261104-01</guid>
       <pubDate>2026-11-04 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、11月4日21:00（JST）ごろ、宮古島北東約130kmで中国海軍ルーヤンIII級駆逐艦1隻を確認し、同艦が沖縄本島・宮古島間を北西進したと公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-04）</description>
     </item>
     <item>
-      <title>台湾海巡署：中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權（台方表态）</title>
+      <title>台湾海巡署：中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=169406&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:ce8312eb356d167b</guid>
       <pubDate>2026-11-04 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>中國海警編隊侵擾金門海域 海巡船艇強勢驅離捍衛主權。 今（4）日下午，中國海警船再度以4艘編隊方式侵擾金門水域，海巡艇立即採取一對一併航，全程嚴密監控，強勢回應，成功將中國海警船全數驅離。 海巡署金馬澎分署第十二巡防區於今日14時許偵獲中國海警船隊集結情事，立即調派巡防艇前推應處，14時52分，中國海警舷號「14608」、「14531」、「14604」及「14530」等4艘海警船採一路縱隊，自烈嶼南方航入金門禁止水域。海巡艇立即實施併航監控與全程蒐證，並持續透過中、英文無線電廣播嚴正告警，要求其立即轉向航離。</description>
     </item>
     <item>
-      <title>中方表态：国台办新闻发布会（2026-11-04）</title>
+      <title>中国側の公式立場：国務院台湾弁公室記者会見（2026-11-04）</title>
       <link>https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202611/t20261104_12821443.htm</link>
       <guid isPermaLink="false">pressure-monitor:15a335bb853f0e88</guid>
       <pubDate>2026-11-04 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：国台办新闻发布会（2026-11-04）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：国務院台湾弁公室記者会見（2026-11-04）</description>
     </item>
     <item>
       <title>防衛省は、11月2日に中国軍のWZ-7無人機2機が東シナ海から沖縄本島と宮古島の間を通過して太平洋に入り、航空自衛隊の戦闘機が緊急発進したと公表した。</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261102_05.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261102-02</guid>
       <pubDate>2026-11-02 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
+      <category>中 → 日</category>
+      <category>軍事</category>
       <description>防衛省は、11月2日に中国軍のWZ-7無人機2機が東シナ海から沖縄本島と宮古島の間を通過して太平洋に入り、航空自衛隊の戦闘機が緊急発進したと公表した。</description>
     </item>
     <item>
-      <title>統合幕僚監部は、11月2日午前1時頃、駆逐艦121とフチ級補給艦890が久米島南西約70kmから南東進し、沖縄本島・宮古島間を通過して太平洋へ向かったと公表した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-02）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261102_04.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261102-01</guid>
       <pubDate>2026-11-02 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、11月2日午前1時頃、駆逐艦121とフチ級補給艦890が久米島南西約70kmから南東進し、沖縄本島・宮古島間を通過して太平洋へ向かったと公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-02）</description>
     </item>
     <item>
-      <title>台湾海巡署：中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權（台方表态）</title>
+      <title>台湾海巡署：中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=169390&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:818bb4458181668b</guid>
       <pubDate>2026-11-02 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>中國海警4艘騷擾金門限制水域 海巡強勢驅離堅定維護國家主權。 中國海警侵擾金門海域不斷，繼10月30日派遣4艘海警船1天2度編隊侵擾後，今（2）日下午再度編隊進入金門限制水域。海巡署金馬澎分署第十二巡防區立即調派4艘巡防艇前往應處，全時掌握周邊海域動態，全力應對中國海警船侵擾作為，展現堅定守護海疆之決心。 今（2）日15時許，第十二巡防區偵獲中國海警「14608」、「14531」、「14602」及「14530」等4艘海警船，分別自金門料羅東方及大帽山西南方兩兩編隊接近並航入金門限制水域。</description>
     </item>
     <item>
@@ -849,53 +849,53 @@
       <link>http://www.mod.gov.cn/gfbw/jmsd/16497468.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261101-02</guid>
       <pubDate>2026-11-01 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国国防部は11月1日付の動画で、日本のテレビドラマVIVANT第2季が歴史を歪曲し日本の侵略史を洗白しようとしていると批判した。</description>
     </item>
     <item>
-      <title>統合幕僚監部は、11月1日正午頃、ルーヤンIII級ミサイル駆逐艦121とフユ級補給艦901が宮古島南東約210kmから北西進し、沖縄本島・宮古島間を通過して東シナ海へ向かったと公表した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-11-01）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261102_04.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261101-01</guid>
       <pubDate>2026-11-01 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、11月1日正午頃、ルーヤンIII級ミサイル駆逐艦121とフユ級補給艦901が宮古島南東約210kmから北西進し、沖縄本島・宮古島間を通過して東シナ海へ向かったと公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-11-01）</description>
     </item>
     <item>
       <title>海上保安庁：尖閣諸島 2026年10月 接続水域のべ110隻、領海侵入のべ4隻</title>
       <link>https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_10.pdf</link>
       <guid isPermaLink="false">pressure-monitor:fba0ae46943932f0</guid>
       <pubDate>2026-10-31 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>海保の令和8年10月表は、当該諸島周辺で接続水域入域28日・のべ110隻、領海侵入1日・のべ4隻。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>海上保安庁：尖閣諸島 2026年10月 接続水域のべ110隻、領海侵入のべ4隻</description>
     </item>
     <item>
-      <title>統合幕僚監部は、ジャンカイII級フリゲート532が10月31日午前0時頃、奄美大島北東沖から横当島との間を南西進したと公表した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-31）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261102_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261031-02</guid>
       <pubDate>2026-10-31 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、ジャンカイII級フリゲート532が10月31日午前0時頃、奄美大島北東沖から横当島との間を南西進したと公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-31）</description>
     </item>
     <item>
-      <title>統合幕僚監部は、10月31日午後、推定中国無人機1機が東シナ海から与那国島と台湾の間を通過して太平洋に進出し、航空自衛隊が緊急発進したと公表した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-31）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261102_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261031-01</guid>
       <pubDate>2026-10-31 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、10月31日午後、推定中国無人機1機が東シナ海から与那国島と台湾の間を通過して太平洋に進出し、航空自衛隊が緊急発進したと公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-31）</description>
     </item>
     <item>
-      <title>台湾海巡署：中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離（台方表态）</title>
+      <title>台湾海巡署：中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離（台湾側の公式立場）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=169376&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:71a4780ba52f4be6</guid>
       <pubDate>2026-10-31 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>中國海警匿蹤侵擾東沙限制水域 海巡巡護七號併航監控強勢驅離。 海巡署東南沙分署東沙指揮部於今（31）日清晨，在東沙島西北方海域偵獲「中國海警3102」未開啟船舶自動識別系統（AIS），以暗船方式隱匿行蹤航向東沙水域，東沙指揮部立即調派線上「巡護七號」前推部署，4時許掌握海警船自東沙島西方進入我限制水域，「巡護七號」立即趨前強勢驅離，目前仍於現場持續對峙中。</description>
     </item>
     <item>
@@ -903,17 +903,17 @@
       <link>https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=650&amp;mp=999&amp;xItem=169379</link>
       <guid isPermaLink="false">pressure-monitor:3fea2bc5074060b5</guid>
       <pubDate>2026-10-31 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>台湾海巡署は、中国海警3102がAISを停止して東沙制限水域に入ったとし、2026年の東沙での駆離は13回・16隻次と発表した。</description>
     </item>
     <item>
-      <title>台湾海巡署：針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，並嚴正駁斥中國海警「假執法、真騷擾」（台方表态）</title>
+      <title>台湾海巡署 海巡新聞（2026-10-31）</title>
       <link>http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=169395&amp;ctNode=650&amp;mp=999</link>
       <guid isPermaLink="false">pressure-monitor:1b48e4c0fe720495</guid>
       <pubDate>2026-10-31 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>military</category>
+      <category>中 → 台</category>
+      <category>軍事</category>
       <description>針對中國海警局宣稱「中國海警虎獅艦編隊位中國台灣島以東海域依法開展常態化執法巡查」案，海巡署已調派「吉安艦」等艦艇全程監控，並嚴正駁斥中國海警「假執法、真騷擾」的認知作戰如下：。 一、海巡署運用聯合情監偵手段，全程嚴密掌握中國海警1308「虎獅艦」、2303「梅山艦」等2船動態，目前由海巡署「吉安艦」等艦艇持續在線上監控中。 二、海巡署表示，中華民國臺灣是主權獨立的國家，與中華人民共和國互不隸屬。國際法遵循「有陸地，始有海洋」原則，我國在臺灣東部專屬經濟海域擁有主權權利與管轄權，中國對臺灣各海域絕無管轄權。</description>
     </item>
     <item>
@@ -921,8 +921,8 @@
       <link>https://www.fmprc.gov.cn/eng/xw/fyrbt/202610/t20261029_12049496.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261029-04</guid>
       <pubDate>2026-10-29 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は10月29日の会見で、日米の安全保障協力は地域の平和を損なってはならないと述べ、日本の文化製品を通じて中国を中傷する勢力があると述べた。</description>
     </item>
     <item>
@@ -930,188 +930,188 @@
       <link>http://eng.mod.gov.cn/2025xb/P/16496913.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261029-03</guid>
       <pubDate>2026-10-29 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国国防部報道官は10月29日、日本の軍事活動を「地域安全保障への現実の脅威」と表現し、台湾をめぐる「軍事的挑発」には「耐え難い代償」を払うことになると述べた。</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月29日14時頃、東調級情報収集艦1隻（船番号798）が宮崎県都井岬の南東約60kmの海域を西進し、大隅海峡を通過して東シナ海へ向かった。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-29）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261030_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261029-02</guid>
       <pubDate>2026-10-29 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月29日14時頃、東調級情報収集艦1隻（船番号798）が宮崎県都井岬の南東約60kmの海域を西進し、大隅海峡を通過して東シナ海へ向かった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-29）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月29日、TB-001偵察・攻撃型無人機1機とY-9哨戒機1機が沖縄本島・宮古島間を通過して太平洋へ進出し、反転後に大陸方面へ向かった。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-29）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261029_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261029-01</guid>
       <pubDate>2026-10-29 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月29日、TB-001偵察・攻撃型無人機1機とY-9哨戒機1機が沖縄本島・宮古島間を通過して太平洋へ進出し、反転後に大陸方面へ向かった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-29）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月28日、BZK-005偵察無人機1機とY-9情報収集機1機が沖縄本島・宮古島間を往復し、別のY-9哨戒機1機が東シナ海上空を飛行した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-28）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261028_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261028-01</guid>
       <pubDate>2026-10-28 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月28日、BZK-005偵察無人機1機とY-9情報収集機1機が沖縄本島・宮古島間を往復し、別のY-9哨戒機1機が東シナ海上空を飛行した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-28）</description>
     </item>
     <item>
-      <title>中方表态：国台办新闻发布会（2026-10-28）</title>
+      <title>中国側の公式立場：国務院台湾弁公室記者会見（2026-10-28）</title>
       <link>https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202610/t20261028_12820309.htm</link>
       <guid isPermaLink="false">pressure-monitor:c95ae76f5ab91ec8</guid>
       <pubDate>2026-10-28 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：国台办新闻发布会（2026-10-28）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：国務院台湾弁公室記者会見（2026-10-28）</description>
     </item>
     <item>
-      <title>( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9</title>
+      <title>海上保安庁 当該諸島周辺の動向（2026-10-28）</title>
       <link>https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_10.pdf</link>
       <guid isPermaLink="false">pressure-monitor:57ce9e63551eccc4</guid>
       <pubDate>2026-10-28 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>海上保安庁 当該諸島周辺の動向（2026-10-28）</description>
     </item>
     <item>
       <title>中国外交部報道官は10月27日の定例会見で、日本の「右翼勢力」が東京裁判判決に抗い侵略を否定・美化していると述べ、国際社会に共同で反対するよう呼びかけた。</title>
       <link>https://www.fmprc.gov.cn/eng/xw/fyrbt/202610/t20261027_12047821.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261027-06</guid>
       <pubDate>2026-10-27 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は10月27日の定例会見で、日本の「右翼勢力」が東京裁判判決に抗い侵略を否定・美化していると述べ、国際社会に共同で反対するよう呼びかけた。</description>
     </item>
     <item>
-      <title>統合幕僚監部の発表によると、中国海軍の艦艇群が10月27日に沖縄本島と宮古島の間を南東進した。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-27）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261124_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261027-05</guid>
       <pubDate>2026-10-27 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部の発表によると、中国海軍の艦艇群が10月27日に沖縄本島と宮古島の間を南東進した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-27）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月27日10時頃、中国海軍艦艇3隻と中国海警船2307の計4隻が口永良部島西方約200kmの海域から大隅海峡を東進し太平洋へ向かった。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-27）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261028_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261027-04</guid>
       <pubDate>2026-10-27 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月27日10時頃、中国海軍艦艇3隻と中国海警船2307の計4隻が口永良部島西方約200kmの海域から大隅海峡を東進し太平洋へ向かった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-27）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月27日、ルーヤンIII級駆逐艦117番艦とジャンカイII級フリゲート546番艦が久米島西方海域で確認され、南東進して太平洋へ向かった。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-27）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261027_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261027-03</guid>
       <pubDate>2026-10-27 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月27日、ルーヤンIII級駆逐艦117番艦とジャンカイII級フリゲート546番艦が久米島西方海域で確認され、南東進して太平洋へ向かった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-27）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月27日、レンハイ級駆逐艦102番艦とフチ級補給艦903番艦が沖縄本島・宮古島間を南東進し太平洋へ向かった。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-27）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261027_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261027-02</guid>
       <pubDate>2026-10-27 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月27日、レンハイ級駆逐艦102番艦とフチ級補給艦903番艦が沖縄本島・宮古島間を南東進し太平洋へ向かった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-27）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月27日、中国軍Y-9情報収集機1機が沖縄本島・宮古島間を通過して太平洋へ進出し、奄美大島沖で反転して大陸方面へ向かった。</title>
+      <title>Japan Joint Staff, Ministry of Defense（2026-10-27）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261027_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261027-01</guid>
       <pubDate>2026-10-27 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月27日、中国軍Y-9情報収集機1機が沖縄本島・宮古島間を通過して太平洋へ進出し、奄美大島沖で反転して大陸方面へ向かった。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Joint Staff, Ministry of Defense（2026-10-27）</description>
     </item>
     <item>
       <title>中国外交部報道官は10月26日の定例会見で、日本の元首相への弔意を示し、日中四つの政治文書に言及して現政権に自己反省を求めたと述べた。</title>
       <link>https://www.fmprc.gov.cn/eng/xw/fyrbt/202610/t20261026_12047091.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261026-02</guid>
       <pubDate>2026-10-26 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は10月26日の定例会見で、日本の元首相への弔意を示し、日中四つの政治文書に言及して現政権に自己反省を求めたと述べた。</description>
     </item>
     <item>
-      <title>中方表态：国台办新闻发布会（2026-10-21）</title>
+      <title>中国側の公式立場：国務院台湾弁公室記者会見（2026-10-21）</title>
       <link>https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202610/t20261021_12819177.htm</link>
       <guid isPermaLink="false">pressure-monitor:e0fb216bf9f6464b</guid>
       <pubDate>2026-10-21 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：国台办新闻发布会（2026-10-21）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：国務院台湾弁公室記者会見（2026-10-21）</description>
     </item>
     <item>
-      <title>中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ、その目的を日本の再軍事化・核兵器保有の試みを阻止することと説明した。</title>
+      <title>中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ</title>
       <link>https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202610/t20261021_12044543.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261021-02</guid>
       <pubDate>2026-10-21 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
-      <description>中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ、その目的を日本の再軍事化・核兵器保有の試みを阻止することと説明した。</description>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
+      <description>中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ、</description>
     </item>
     <item>
-      <title>統合幕僚監部は10月21日、Y-9情報収集機1機が東シナ海から沖縄本島・宮古島間を通過して太平洋へ進出し、奄美大島沖で反転後、大陸方面へ飛行したと公表した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-21）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261021_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261021-01</guid>
       <pubDate>2026-10-21 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は10月21日、Y-9情報収集機1機が東シナ海から沖縄本島・宮古島間を通過して太平洋へ進出し、奄美大島沖で反転後、大陸方面へ飛行したと公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-21）</description>
     </item>
     <item>
-      <title>統合幕僚監部は10月20日、Y-9哨戒機1機が沖縄本島–宮古島間を通過して奄美大島沖まで飛行し、別のY-9情報収集機が東シナ海上を往復飛行したと公表した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-20）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261020_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261020-01</guid>
       <pubDate>2026-10-20 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は10月20日、Y-9哨戒機1機が沖縄本島–宮古島間を通過して奄美大島沖まで飛行し、別のY-9情報収集機が東シナ海上を往復飛行したと公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-20）</description>
     </item>
     <item>
-      <title>中国外交部報道官は10月19日の定例会見で、日本側の靖国神社関連の動きに「断固反対し、強く非難する」と述べ、日本側に「厳正な申し入れと強い抗議」を行ったと表明した。</title>
+      <title>中国外交部報道官は10月19日の定例会見で、日本側の靖国神社関連の動きに「断固反対し、強く非難する」と述べ、日本側に「厳正な申し入れと強い抗議」</title>
       <link>https://www.fmprc.gov.cn/eng/xw/fyrbt/202610/t20261019_12042922.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261019-07</guid>
       <pubDate>2026-10-19 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
-      <description>中国外交部報道官は10月19日の定例会見で、日本側の靖国神社関連の動きに「断固反対し、強く非難する」と述べ、日本側に「厳正な申し入れと強い抗議」を行ったと表明した。</description>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
+      <description>中国外交部報道官は10月19日の定例会見で、日本側の靖国神社関連の動きに「断固反対し、強く非難する」と述べ、日本側に「厳正な申し入れと強い抗議」</description>
     </item>
     <item>
-      <title>統合幕僚監部は、ジャンカイⅡ級フリゲート（艦番号532）が10月19日16時頃に口永良部島西方で確認され、10月19–20日に大隅海峡を東進したと発表した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-19）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261020_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261019-06</guid>
       <pubDate>2026-10-19 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、ジャンカイⅡ級フリゲート（艦番号532）が10月19日16時頃に口永良部島西方で確認され、10月19–20日に大隅海峡を東進したと発表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-19）</description>
     </item>
     <item>
-      <title>統合幕僚監部は10月19日付で、BZK-005無人機1機とY-9情報収集機1機が沖縄本島・宮古島間を、TB-001無人機1機が与那国島・台湾間を通過し太平洋へ進出したと発表した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-19）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261019_06.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261019-05</guid>
       <pubDate>2026-10-19 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は10月19日付で、BZK-005無人機1機とY-9情報収集機1機が沖縄本島・宮古島間を、TB-001無人機1機が与那国島・台湾間を通過し太平洋へ進出したと発表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-19）</description>
     </item>
     <item>
       <title>中国商務部・海関総署は10月19日付の公告第52号を同日施行し、両用品目の疑いがある輸出貨物への税関照会と7営業日以内の資料提出、照会中の通関保留を定めた。</title>
       <link>https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_bd9c3f79b64e4700bede88d06edac2d4.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261019-04</guid>
       <pubDate>2026-10-19 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部・海関総署は10月19日付の公告第52号を同日施行し、両用品目の疑いがある輸出貨物への税関照会と7営業日以内の資料提出、照会中の通関保留を定めた。</description>
     </item>
     <item>
@@ -1119,8 +1119,8 @@
       <link>https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_24e42675dd30435a944eee87427a94d2.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261019-03</guid>
       <pubDate>2026-10-19 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部等は10月19日付の公告第51号で、浚渫船用ポンプ、ドラグヘッド、カッターヘッド等の輸出管理調整を公表した。</description>
     </item>
     <item>
@@ -1128,8 +1128,8 @@
       <link>https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_e6e636a37bff4e69a9ce115e96b4c980.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261019-02</guid>
       <pubDate>2026-10-19 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部等は10月19日、公告第50号でトンネル掘進機・部品、歩行式掘削機、高地用吹付機等を輸出管理の対象に含め、11月18日施行とした。</description>
     </item>
     <item>
@@ -1137,8 +1137,8 @@
       <link>http://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_f71c27f81b8f4097b876818abbd19851.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261019-01</guid>
       <pubDate>2026-10-19 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部等は10月19日、公告第49号で特定の無人航空機、部品、ソフトウェア・関連技術等の輸出管理を調整し、11月18日施行とした。</description>
     </item>
     <item>
@@ -1146,116 +1146,116 @@
       <link>https://jp.china-embassy.gov.cn/lcbt/sgfyr/202610/t20261017_12042264.htm</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261017-02</guid>
       <pubDate>2026-10-17 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>駐日中国大使館報道官は10/17、靖国神社への首相の供物奉納および閣僚・議員の参拝を強く非難し、軍国主義との決別と侵略の歴史への反省を要求した。</description>
     </item>
     <item>
-      <title>統合幕僚監部は、10月17日にドンディアオ級情報収集艦2隻（艦番号796・798）が確認され、796は沖縄本島・宮古島間を南進し、798は10月17〜18日に大隅海峡を東進したと公表した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-17）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261019_04.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261017-01</guid>
       <pubDate>2026-10-17 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、10月17日にドンディアオ級情報収集艦2隻（艦番号796・798）が確認され、796は沖縄本島・宮古島間を南進し、798は10月17〜18日に大隅海峡を東進したと公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-17）</description>
     </item>
     <item>
       <title>中国外交部報道官は10月16日の定例会見で、日本側に「核兵器保有の野心」があると主張し、戦後国際秩序と不拡散義務を守るよう求めた。</title>
       <link>https://www.fmprc.gov.cn/eng/xw/fyrbt/202610/t20261016_12041993.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261016-03</guid>
       <pubDate>2026-10-16 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は10月16日の定例会見で、日本側に「核兵器保有の野心」があると主張し、戦後国際秩序と不拡散義務を守るよう求めた。</description>
     </item>
     <item>
-      <title>統合幕僚監部は、10月16日午後に宮古島南約220kmでルーヤンIII級（122）・ジャンカイII級（576）・フチ級（889）の3隻が確認され、10月17日に沖縄本島・宮古島間を北西進したと公表した。別資料で、ルーヤンIII級（121）とフユ級（901）の2隻が10月16日夜に口永良部島西方で確認され、10月17日に大隅海峡を東進したとも公表した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-16）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261019_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261016-02</guid>
       <pubDate>2026-10-16 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部は、10月16日午後に宮古島南約220kmでルーヤンIII級（122）・ジャンカイII級（576）・フチ級（889）の3隻が確認され、10月17日に沖縄本島・宮古島間を北西進したと公表した。別資料で、ルーヤンIII級（121）とフユ級（901）の2隻が10月16日夜に口永良部島西方で確認され、10月17日に大隅海峡を東進したとも公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-16）</description>
     </item>
     <item>
-      <title>中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し、特定国を対象としないと説明した。</title>
+      <title>中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し</title>
       <link>https://www.mofcom.gov.cn/syxwfb/art/2026/art_a4acff07e134447fbe7bbeb486df3ea6.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261016-01</guid>
       <pubDate>2026-10-16 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
-      <description>中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し、特定国を対象としないと説明した。</description>
+      <category>中 → 日</category>
+      <category>経済</category>
+      <description>中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し、</description>
     </item>
     <item>
       <title>中国外交部報道官は10月15日の定例会見で、靖国神社の合祀決定に関する記録を挙げ「良知はどこにあるのか」と述べ、軍国主義の過去との決別を日本側に求めた。</title>
       <link>https://www.fmprc.gov.cn/eng/xw/fyrbt/202610/t20261015_12041050.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261015-02</guid>
       <pubDate>2026-10-15 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は10月15日の定例会見で、靖国神社の合祀決定に関する記録を挙げ「良知はどこにあるのか」と述べ、軍国主義の過去との決別を日本側に求めた。</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月15日午後、Y-9情報収集機1機が東シナ海上の男女群島南方沖から沖縄本島北西沖にかけて往復飛行し、空自が戦闘機を緊急発進させた。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-15）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261015_03.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261015-01</guid>
       <pubDate>2026-10-15 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月15日午後、Y-9情報収集機1機が東シナ海上の男女群島南方沖から沖縄本島北西沖にかけて往復飛行し、空自が戦闘機を緊急発進させた。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-15）</description>
     </item>
     <item>
-      <title>中方表态：国台办新闻发布会（2026-10-14）</title>
+      <title>中国側の公式立場：国務院台湾弁公室記者会見（2026-10-14）</title>
       <link>https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202610/t20261014_12817974.htm</link>
       <guid isPermaLink="false">pressure-monitor:e4038b70fa7e67e4</guid>
       <pubDate>2026-10-14 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>中方表态：国台办新闻发布会（2026-10-14）</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>中国側の公式立場：国務院台湾弁公室記者会見（2026-10-14）</description>
     </item>
     <item>
       <title>中国外交部報道官は10月14日の定例会見で、日本側の立場伝達に関する質問に「反ファシズム戦争の勝利の成果は尊重され、維持されるべき」と述べた。</title>
       <link>https://www.mfa.gov.cn/eng/xw/fyrbt/202610/t20261014_12040329.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261014-03</guid>
       <pubDate>2026-10-14 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>opinion</category>
+      <category>中 → 日</category>
+      <category>世論／情報</category>
       <description>中国外交部報道官は10月14日の定例会見で、日本側の立場伝達に関する質問に「反ファシズム戦争の勝利の成果は尊重され、維持されるべき」と述べた。</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月14日に石垣島南方約250kmで遼寧を含む艦艇群が確認され、発着艦約10回が観測された。10月15日に計4隻が南シナ海方向へ航行した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-14）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261015_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261014-02</guid>
       <pubDate>2026-10-14 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月14日に石垣島南方約250kmで遼寧を含む艦艇群が確認され、発着艦約10回が観測された。10月15日に計4隻が南シナ海方向へ航行した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-14）</description>
     </item>
     <item>
-      <title>統合幕僚監部によると、10月14日に推定中国無人機1機が与那国島・台湾間を通過し、Y-9情報収集機1機とWZ-7偵察型無人機1機が東シナ海を飛行した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-14）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261014_02.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261014-01</guid>
       <pubDate>2026-10-14 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>統合幕僚監部によると、10月14日に推定中国無人機1機が与那国島・台湾間を通過し、Y-9情報収集機1機とWZ-7偵察型無人機1機が東シナ海を飛行した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-14）</description>
     </item>
     <item>
-      <title>防衛省統合幕僚監部は10月13日付のY-9に関する航空活動の資料を公表した。</title>
+      <title>Japan Ministry of Defense Joint Staff（2026-10-13）</title>
       <link>https://www.mod.go.jp/js/pdf/2026/p20261013_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261013-02</guid>
       <pubDate>2026-10-13 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
-      <description>防衛省統合幕僚監部は10月13日付のY-9に関する航空活動の資料を公表した。</description>
+      <category>中 → 日</category>
+      <category>軍事</category>
+      <description>Japan Ministry of Defense Joint Staff（2026-10-13）</description>
     </item>
     <item>
       <title>中国商務部は10月13日付で民用航空分野の両用品目輸出証明書管理案の意見募集を掲載した。締切は2026-11-13。</title>
       <link>https://aqygzj.mofcom.gov.cn/zhxx/art/2026/art_6878d2c700114ad39a0e1d3958b02ee6.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261013-01</guid>
       <pubDate>2026-10-13 (UTC+8)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中国商務部は10月13日付で民用航空分野の両用品目輸出証明書管理案の意見募集を掲載した。締切は2026-11-13。</description>
     </item>
     <item>
@@ -1263,53 +1263,53 @@
       <link>https://www.mod.go.jp/js/pdf/2026/p20261014_01.pdf</link>
       <guid isPermaLink="false">pressure-monitor:30179e5a1d95dfc5</guid>
       <pubDate>2026-10-13 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>military</category>
+      <category>中 → 日</category>
+      <category>軍事</category>
       <description>10月13–14日、海自は空母「遼寧」（16）ほか駆逐艦3隻が沖縄本島と宮古島の間を南東進し太平洋へ向かったこと、石垣島南約250kmで発着艦があったことを確認。空自戦闘機が緊急発進した。</description>
     </item>
     <item>
-      <title>台湾外交部：有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，外交部嚴正譴責及駁斥如下：（台方表态）</title>
+      <title>台湾外交部 声明及び応答（2026-10-12）</title>
       <link>https://www.mofa.gov.tw/News_Content.aspx?n=97&amp;s=123251</link>
       <guid isPermaLink="false">pressure-monitor:b1ef287b34a49978</guid>
       <pubDate>2026-10-12 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
       <description>有關中國外交部於2026年10月12日發布新聞稿制裁我國友邦貝里斯外交暨外貿部長與巴拉圭資通訊科技部長事，外交部嚴正譴責及駁斥如下：。 2026/10/12 外交部嚴正譴責及駁斥中國外交部宣稱將制裁貝里斯外交暨外貿部長馮賽卡（Francis Fonseca）與巴拉圭資通訊科技部長畢亞德（Gustavo Villate）的新聞稿內容，其內容荒謬至極，公然干涉他國主權及外交政策，違反國際法原則，赤裸展現中國妄圖以政治恫嚇與跨國鎮壓手段，迫使他國屈從其政治企圖，並破壞台灣與貝里斯及巴拉圭長久以來篤實緊密邦誼，心態可議、手段卑劣。</description>
     </item>
     <item>
-      <title>台湾外交部：有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：（台方表态）</title>
+      <title>台湾外交部：有關中國国務院台湾弁公室就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：（台湾側の公式立場）</title>
       <link>https://www.mofa.gov.tw/News_Content.aspx?n=97&amp;s=123216</link>
       <guid isPermaLink="false">pressure-monitor:ac34d59f352fe0fd</guid>
       <pubDate>2026-10-11 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
-      <description>有關中國國台辦就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：。 2026/10/11 外交部嚴正重申，中華民國台灣與中華人民共和國對等存在、互不隸屬，是國際社會公認的客觀現狀與事實，也是台灣人民的堅定共識。台灣的前途只能由台灣2,300萬人民共同決定，中國無權置喙。 外交部再次呼籲，北京當局應正視兩岸民主與威權的制度差異與互不隸屬的客觀事實，停止可能導致兩岸對立升高的惡意攻訐，放棄以武力及脅迫方式改變台海現狀，共同努力維護台海及印太和平穩定，創造人民更多福祉。</description>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
+      <description>有關中國国務院台湾弁公室就賴清德總統115年國慶演說內容的相關不當發言，外交部嚴正駁斥如下：。 2026/10/11 外交部嚴正重申，中華民國台灣與中華人民共和國對等存在、互不隸屬，是國際社會公認的客觀現狀與事實，也是台灣人民的堅定共識。台灣的前途只能由台灣2,300萬人民共同決定，中國無權置喙。 外交部再次呼籲，北京當局應正視兩岸民主與威權的制度差異與互不隸屬的客觀事實，停止可能導致兩岸對立升高的惡意攻訐，放棄以武力及脅迫方式改變台海現狀，共同努力維護台海及印太和平穩定，創造人民更多福祉。</description>
     </item>
     <item>
-      <title>台湾外交部：歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝（台方表态）</title>
+      <title>台湾外交部：歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝（台湾側の公式立場）</title>
       <link>https://www.mofa.gov.tw/News_Content.aspx?n=97&amp;s=123212</link>
       <guid isPermaLink="false">pressure-monitor:99a2e00b7f502897</guid>
       <pubDate>2026-10-09 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>opinion</category>
+      <category>中 → 台</category>
+      <category>世論／情報</category>
       <description>歐洲議會通過「歐中政治關係建議」報告案，肯定台歐盟緊密夥伴關係並反對中國脅迫限縮台灣國際參與，外交部表達誠摯歡迎與感謝。 2026/10/09 歐洲議會於今（2026）年10月7日通過「歐中政治關係建議」報告案（Recommendation on EU-China political relations），肯定台歐盟共享民主價值及經貿科技夥伴關係，支持台海和平穩定，並反對中國脅迫限縮台灣國際參與。外交部長林佳龍對此表達誠摯歡迎與感謝。</description>
     </item>
     <item>
-      <title>台湾財政部：対中国大陸輸出 2026年10月（台方表态）</title>
+      <title>台湾財政部：対中国大陸輸出 2026年10月（台湾側の公式立場）</title>
       <link>https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv</link>
       <guid isPermaLink="false">pressure-monitor:0dbd7e65b7106411</guid>
       <pubDate>2026-10-01 (UTC+8)</pubDate>
-      <category>china_taiwan</category>
-      <category>economic</category>
+      <category>中 → 台</category>
+      <category>経済</category>
       <description>Exports to Country (Unit: US$ Thousand) 2026年10月；中國大陸(千元) 12565662</description>
     </item>
     <item>
-      <title>農水省：対華の輸入規制ページ（2025-06-30、日方表态）</title>
+      <title>農水省：対華の輸入規制ページ（2025-06-30、日本側の公式立場）</title>
       <link>https://www.maff.go.jp/j/shokusan/hq/i-4/china_suisan.html</link>
       <guid isPermaLink="false">pressure-monitor:3f7b09b39636d666</guid>
       <pubDate>2025-06-30 (JST)</pubDate>
-      <category>china_japan</category>
-      <category>economic</category>
+      <category>中 → 日</category>
+      <category>経済</category>
       <description>中華人民共和国向け輸出水産食品及び活水産物取扱施設の輸出再開に向けた手続について 令和7年6月30日 令和5年8月のALPS処理水の海洋放出に伴い停止されていた日本産水産物の中国向け輸出に関し、日中当局間で輸出再開のために必要な技術的要件に合意しました。 中国向けの輸出再開に当たっては、（1）中華人民共和国向け輸出水産食品の取扱要綱及び（2）中華人民共和国向け輸出活水産物の取扱要綱に基づいて中国において登録されている認定施設（（1）最終加工施設・最終保管施設、（2）養殖場・包装施設）の中国側への再登録が求められています。</description>
     </item>
   </channel>

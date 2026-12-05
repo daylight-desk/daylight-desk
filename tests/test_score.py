@@ -272,6 +272,10 @@ class TimezoneTests(unittest.TestCase):
         )
         (tmp / "feed.xml").write_text(feed, encoding="utf-8")
         (tmp / "weekly.xml").write_text(feed, encoding="utf-8")
+        (tmp / "feed-en.xml").write_text(feed, encoding="utf-8")
+        (tmp / "feed-zh-Hant.xml").write_text(feed, encoding="utf-8")
+        (tmp / "weekly-en.xml").write_text(feed, encoding="utf-8")
+        (tmp / "weekly-zh-Hant.xml").write_text(feed, encoding="utf-8")
         assert_build_clocks(tmp)
 
 
