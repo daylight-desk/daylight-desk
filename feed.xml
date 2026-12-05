@@ -3,10 +3,10 @@
   <channel>
     <title>圧力モニター（デイライト・デスク）</title>
     <link>./</link>
-    <description>編集：デイライト・デスク（Daylight Desk）。第1版は中→日と中→台のみ。日本・台湾・米国政府の一次公表に基づく観測記録。訂正：daylight.editor@proton.me</description>
+    <description>編集：デイライト・デスク（Daylight Desk）。第1版は中→日と中→台のみ。日本・台湾・米国政府の一次公表に基づく観測記録。通知は本サイトとRSSのみ。訂正：daylight.editor@proton.me</description>
     <copyright>© Daylight Desk</copyright>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:49:57 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:30:58 +0100</lastBuildDate>
     <item>
       <title>農水省：対華の輸入規制ページ（2026-12-05、日方表态）</title>
       <link>https://www.maff.go.jp/j/export/e_info/hukushima_kakukokukensa.html</link>
@@ -206,7 +206,7 @@
       <description>海自は12月1日、中国海軍レンハイ級「102」、ルーヤンⅢ級「117」、ジャンカイⅡ級「546」が対馬海峡を南西進し東シナ海へ向かったと確認した。</description>
     </item>
     <item>
-      <title>海上保安庁：尖閣諸島／钓鱼岛群岛／釣魚臺列嶼 2026年11月 接続水域のべ113隻、領海侵入のべ8隻</title>
+      <title>海上保安庁：尖閣諸島 2026年11月 接続水域のべ113隻、領海侵入のべ8隻</title>
       <link>https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf</link>
       <guid isPermaLink="false">pressure-monitor:d374f51e977c779b</guid>
       <pubDate>2026-11-30 (JST)</pubDate>
@@ -248,7 +248,7 @@
       <pubDate>2026-11-30 (JST)</pubDate>
       <category>china_japan</category>
       <category>military</category>
-      <description>( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数) 日 接続水域入域 R8 11 17 3 18 4 19 4 21 2 20 4 22 2 23 2 24 4 4 25 4 26 4 27 4 28 4 29 4 3</description>
+      <description>( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による当該諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数) 日 接続水域入域 R8 11 17 3 18 4 19 4 21 2 20 4 22 2 23 2 24 4 4 25 4 26 4 27 4 28 4 29 4 3</description>
     </item>
     <item>
       <title>台湾海巡署：針對中國海警今（30）日聲稱「福建海警位金門附近海域依法開展常態執法巡查」案，海巡艦艇全程掌握監控，並嚴正駁斥中國海警「假執法、真侵擾」的認知作戰如下：（台方表态）</title>
@@ -341,7 +341,7 @@
       <description>統幕：中国艦艇の動向（2026-11-27、日方表态）</description>
     </item>
     <item>
-      <title>中国外交部は11/26、日本船舶が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。</title>
+      <title>中国外交部は11/26、日本船舶が尖閣諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。</title>
       <link>https://www.mfa.gov.cn/eng/xw/fyrbt/202611/t20261126_12067809.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261126-06</guid>
       <pubDate>2026-11-26 (UTC+8)</pubDate>
@@ -350,7 +350,7 @@
       <description>中国外交部は11/26、日本船舶が当該諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。</description>
     </item>
     <item>
-      <title>中国外交部報道官は11月26日、尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。</title>
+      <title>中国外交部報道官は11月26日、尖閣諸島周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。</title>
       <link>https://asean.china-mission.gov.cn/eng/fyrth/202611/t20261126_12067809.htm</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261126-05</guid>
       <pubDate>2026-11-26 (UTC+8)</pubDate>
@@ -377,7 +377,7 @@
       <description>統合幕僚監部によれば、11/26 09:00頃、対馬南西約60kmで中国海軍艦艇3隻が北東進し、対馬海峡を経て日本海へ向かった。</description>
     </item>
     <item>
-      <title>中国海警局報道官は、日本漁船が木曜日に尖閣諸島／钓鱼岛群岛／釣魚臺列嶼の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。</title>
+      <title>中国海警局報道官は、日本漁船が木曜日に尖閣諸島の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。</title>
       <link>http://eng.mod.gov.cn/2025xb/N/T/16502428.html</link>
       <guid isPermaLink="false">pressure-monitor:cnjp-20261126-01</guid>
       <pubDate>2026-11-26 (UTC+8)</pubDate>
@@ -863,7 +863,7 @@
       <description>統合幕僚監部は、11月1日正午頃、ルーヤンIII級ミサイル駆逐艦121とフユ級補給艦901が宮古島南東約210kmから北西進し、沖縄本島・宮古島間を通過して東シナ海へ向かったと公表した。</description>
     </item>
     <item>
-      <title>海上保安庁：尖閣諸島／钓鱼岛群岛／釣魚臺列嶼 2026年10月 接続水域のべ110隻、領海侵入のべ4隻</title>
+      <title>海上保安庁：尖閣諸島 2026年10月 接続水域のべ110隻、領海侵入のべ4隻</title>
       <link>https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_10.pdf</link>
       <guid isPermaLink="false">pressure-monitor:fba0ae46943932f0</guid>
       <pubDate>2026-10-31 (JST)</pubDate>
@@ -977,7 +977,7 @@
       <pubDate>2026-10-28 (JST)</pubDate>
       <category>china_japan</category>
       <category>military</category>
-      <description>( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年10月－ 領海侵入 (接続水</description>
+      <description>( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による当該諸島接近（接続水域入域・領海侵入）状況 －令和８年10月－ 領海侵入 (接続水</description>
     </item>
     <item>
       <title>中国外交部報道官は10月27日の定例会見で、日本の「右翼勢力」が東京裁判判決に抗い侵略を否定・美化していると述べ、国際社会に共同で反対するよう呼びかけた。</title>

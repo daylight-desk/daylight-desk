@@ -188,9 +188,9 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
-        "en": "According to Japan Coast Guard data, 4 vessels belonging to the China Coast Guard entered the territorial sea around the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets on 9 November.",
-        "zh-Hant": "依日本海上保安廳公布的資料，11月9日有中國海警局所屬船隻4艘進入尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周邊領海。"
+        "ja": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が尖閣諸島周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 4 vessels belonging to the China Coast Guard entered the territorial sea around the Diaoyutai / Senkaku Islands on 9 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月9日有中國海警局所屬船隻4艘進入釣魚臺列嶼周邊領海。"
       },
       "summary": {
         "ja": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が当該諸島周辺の領海に侵入した。",
@@ -217,7 +217,7 @@
           "publisher": "Japan Coast Guard",
           "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
           "published_at": "2026-11-09",
-          "quote": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+          "quote": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が尖閣諸島周辺の領海に侵入した。",
           "role": "primary",
           "quote_origin": "machine_draft",
           "quote_lang": "ja"
@@ -229,7 +229,7 @@
           "publisher": "Japan Coast Guard",
           "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
           "published_at": "2026-11-09",
-          "quote": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。"
+          "quote": "海上保安庁の公表データによると、11月9日に中国海警局所属の船舶4隻が釣魚臺列嶼周辺の領海に侵入した。"
         },
         "taiwan": {
           "status": "none"
@@ -364,9 +364,9 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
-        "en": "According to Japan Coast Guard data, 2 vessels belonging to the China Coast Guard entered the territorial sea around the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets on 26 November.",
-        "zh-Hant": "依日本海上保安廳公布的資料，11月26日有中國海警局所屬船隻2艘進入尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周邊領海。"
+        "ja": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が尖閣諸島周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 2 vessels belonging to the China Coast Guard entered the territorial sea around the Diaoyutai / Senkaku Islands on 26 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月26日有中國海警局所屬船隻2艘進入釣魚臺列嶼周邊領海。"
       },
       "summary": {
         "ja": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が当該諸島周辺の領海に侵入した。",
@@ -393,7 +393,7 @@
           "publisher": "Japan Coast Guard",
           "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
           "published_at": "2026-11-26",
-          "quote": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+          "quote": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が尖閣諸島周辺の領海に侵入した。",
           "role": "primary",
           "quote_origin": "machine_draft",
           "quote_lang": "ja"
@@ -405,7 +405,7 @@
           "publisher": "Japan Coast Guard",
           "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
           "published_at": "2026-11-26",
-          "quote": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。"
+          "quote": "海上保安庁の公表データによると、11月26日に中国海警局所属の船舶2隻が釣魚臺列嶼周辺の領海に侵入した。"
         },
         "taiwan": {
           "status": "none"
@@ -451,9 +451,9 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
-        "en": "According to Japan Coast Guard data, 2 vessels belonging to the China Coast Guard entered the territorial sea around the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets on 27 November.",
-        "zh-Hant": "依日本海上保安廳公布的資料，11月27日有中國海警局所屬船隻2艘進入尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周邊領海。"
+        "ja": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が尖閣諸島周辺の領海に侵入した。",
+        "en": "According to Japan Coast Guard data, 2 vessels belonging to the China Coast Guard entered the territorial sea around the Diaoyutai / Senkaku Islands on 27 November.",
+        "zh-Hant": "依日本海上保安廳公布的資料，11月27日有中國海警局所屬船隻2艘進入釣魚臺列嶼周邊領海。"
       },
       "summary": {
         "ja": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が当該諸島周辺の領海に侵入した。",
@@ -480,7 +480,7 @@
           "publisher": "Japan Coast Guard",
           "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
           "published_at": "2026-11-27",
-          "quote": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。",
+          "quote": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が尖閣諸島周辺の領海に侵入した。",
           "role": "primary",
           "quote_origin": "machine_draft",
           "quote_lang": "ja"
@@ -492,7 +492,7 @@
           "publisher": "Japan Coast Guard",
           "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf",
           "published_at": "2026-11-27",
-          "quote": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺の領海に侵入した。"
+          "quote": "海上保安庁の公表データによると、11月27日に中国海警局所属の船舶2隻が釣魚臺列嶼周辺の領海に侵入した。"
         },
         "taiwan": {
           "status": "none"

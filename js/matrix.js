@@ -1,4 +1,4 @@
-let DATA, SCORES, selected = { direction: "china_taiwan", domain: "military" };
+let DATA, SCORES, NOTICES, selected = { direction: "china_taiwan", domain: "military" };
 
 function isRecordCell(cell) {
   return cell && cell.view === "record";
@@ -49,15 +49,15 @@ function renderIndicators() {
 function renderGeo() {
   const el = document.getElementById("geo-note");
   if (!el) return;
-  const triple = t("islandsTriple");
   el.innerHTML = `
-    <div class="map-layer" title="${triple}">
+    <div class="map-layer">
       <div class="map-layer-label">${t("geoLayer")}</div>
       <div class="map-layer-canvas" aria-hidden="true"></div>
     </div>
     <div class="map-legend">
       <div class="map-legend-k">${t("geoLegendLabel")}</div>
-      <div>${triple}</div>
+      <div>${t("islandsTriple")}</div>
+      <div class="map-legend-note">${t("islandsAlso")}</div>
       <div class="map-legend-note">${t("geoLegendNote")}</div>
     </div>`;
 }
@@ -136,8 +136,28 @@ function renderJcgChart(on) {
     <div class="jcg-row terr">${terr}</div>`;
 }
 
+function renderNoticesStrip() {
+  const el = document.getElementById("notices-strip");
+  if (!el) return;
+  const items = (NOTICES && NOTICES.items) || [];
+  if (!items.length) {
+    el.hidden = true;
+    el.innerHTML = "";
+    return;
+  }
+  el.hidden = false;
+  const preview = items
+    .slice(0, 3)
+    .map((item) => `<li><a href="${item.href || "alerts.html"}">${locText(item.title)}</a></li>`)
+    .join("");
+  el.innerHTML = `<h3><a href="alerts.html">${t("navNotices")}</a></h3>
+    <p>${t("noticesLead")}</p>
+    <ul>${preview}</ul>`;
+}
+
 function renderAll() {
   document.getElementById("asof").textContent = `${t("asOf")} ${formatAsOf(SCORES.as_of, SCORES.as_of_timezone || DATA.as_of_timezone)} · ${t("updated")} ${formatSiteStamp(DATA.updated_at)}`;
+  renderNoticesStrip();
   renderGeo();
   renderMatrix();
   renderIndicators();
@@ -148,6 +168,11 @@ async function boot() {
   mountChrome("index");
   DATA = await loadJSON("data/events.json");
   SCORES = await loadJSON("data/scores.json");
+  try {
+    NOTICES = await loadJSON("data/alerts.json");
+  } catch (err) {
+    NOTICES = { items: [] };
+  }
   const q = new URLSearchParams(location.search);
   if (isPublicDirection(q.get("dir")) && DOMS.includes(q.get("dom"))) {
     selected = { direction: q.get("dir"), domain: q.get("dom") };

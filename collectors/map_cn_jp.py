@@ -7,9 +7,13 @@ verbatim extracts. They are labelled machine_draft.
 
 from __future__ import annotations
 
+import re
+
 from collectors.schema import (
     ISLANDS_EN,
-    ISLANDS_JA_ZH,
+    ISLANDS_JA,
+    ISLANDS_NEUTRAL,
+    ISLANDS_ZH,
     MASTER_LANG,
     TEXT_ORIGIN,
     is_china_position_url,
@@ -34,17 +38,35 @@ MACHINE_DRAFT = {
 }
 
 NONE = {"status": "none"}
-_EN_OLD = "Senkaku Islands / Diaoyudao Islands / Diaoyutai Islands"
-_EN_NEW = ISLANDS_EN
+_OLD_CJK_TRIPLE = re.compile(r"尖閣諸島／[^／]+／釣魚臺列嶼")
+_EN_FORMS = (
+    ISLANDS_EN,
+    "Senkaku Islands / Diaoyudao Islands / Diaoyutai Islands",
+    "Diaoyutai Islands",
+    "Diaoyudao Islands",
+)
+
+
+def _rewrite_cjk(text: str, name: str) -> str:
+    return _OLD_CJK_TRIPLE.sub(name, text or "")
+
+
+def _rewrite_en_first(text: str) -> str:
+    out = text or ""
+    out = out.replace("Isl" + "ets", "Islands")
+    for form in _EN_FORMS:
+        out = out.replace(form, ISLANDS_EN)
+    return out
 
 
 def _has_en_islands(text: str) -> bool:
-    return _EN_NEW in (text or "") or _EN_OLD in (text or "") or "Diaoyutai Islands" in (text or "")
+    blob = _rewrite_en_first(text)
+    return any(form in blob for form in _EN_FORMS) or ISLANDS_EN in blob
 
 
 def _neutral_en(text: str) -> str:
-    out = text or ""
-    for form in (_EN_OLD, _EN_NEW):
+    out = _rewrite_en_first(text)
+    for form in (ISLANDS_EN, *_EN_FORMS):
         out = out.replace(f"the {form}", "the islands").replace(form, "the islands")
     return out
 
@@ -105,9 +127,9 @@ def map_event(raw: dict) -> dict:
     domain = raw.get("domain") or ""
     occurred = raw.get("date") or ""
     url = raw.get("source_url") or ""
-    ja = raw.get("summary_ja") or ""
-    en = (raw.get("summary_en") or ja).replace("Diaoyutai Islands", "Diaoyutai Islets")
-    zh = raw.get("summary_zh_hant") or ja
+    ja = _rewrite_cjk(raw.get("summary_ja") or "", ISLANDS_JA)
+    en = _rewrite_en_first(raw.get("summary_en") or ja)
+    zh = _rewrite_cjk(raw.get("summary_zh_hant") or ja, ISLANDS_ZH).replace(ISLANDS_JA, ISLANDS_ZH)
     org = raw.get("source_org") or ""
     source_type = raw.get("source_type") or ""
     china = source_type == "中方自述" or is_china_position_url(url)
@@ -117,9 +139,9 @@ def map_event(raw: dict) -> dict:
 
     title = {"ja": ja, "en": en, "zh-Hant": zh}
     summary = {
-        "ja": (ja.replace(ISLANDS_JA_ZH, "当該諸島") if ISLANDS_JA_ZH in ja else ja),
+        "ja": ja.replace(ISLANDS_JA, ISLANDS_NEUTRAL["ja"]),
         "en": _neutral_en(en) if _has_en_islands(en) else en,
-        "zh-Hant": (zh.replace(ISLANDS_JA_ZH, "該島群") if ISLANDS_JA_ZH in zh else zh),
+        "zh-Hant": zh.replace(ISLANDS_ZH, ISLANDS_NEUTRAL["zh-Hant"]),
     }
     perspectives = {
         "japan": dict(NONE),

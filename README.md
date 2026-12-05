@@ -28,7 +28,10 @@ python3 -m collectors publish
         → data/scores.json
         → data/health.json
         → feed.xml
-index.html …         static pages (no tracker, no CDN fonts)
+        → weekly.xml
+        → data/alerts.json
+        → data/weekly.json
+index.html …         static pages (no tracker, no CDN fonts, no social posting)
 ```
 
 One published row is one direction × domain event, not one article. Staged publishing: fetchers never write `events.json`. Optional LLM extraction is off unless `PRESSURE_MONITOR_LLM=1` (API key from the environment only; none in the repo).
@@ -149,9 +152,11 @@ Opinion: protest/demarche 6; disinformation attribution 4; other official statem
 
 Source authority (confidence chip): the strongest JP/TW/US primary source sets 90. Echoes add nothing.
 
-The map layer itself carries no island name. The three names appear only in the legend, in tooltips, and at first mention in body text: 尖閣諸島／钓鱼岛群岛／釣魚臺列嶼 (English: Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets). The order is typographical only and implies no position. After the first mention, body text uses 当該諸島 / 該島群 / the islands. Quotations keep the source’s original wording.
+The map layer itself carries no island name. Japanese pages use 尖閣諸島; Traditional Chinese pages use 釣魚臺列嶼; English first mention is Diaoyutai / Senkaku Islands, later mentions the islands. The legend lists the other-language names. Quotations keep the source’s original wording.
 
-China → Taiwan military also shows eleven indicators (observation level 1–4): travel information, naval deployment, coast guard activity, GPS interference, ADIZ activity, NOTAM, forward deployment, maritime militia, ro-ro/civilian ship requisition, outlying-island/airspace, subsea cables. Missing evidence is observation level 1, not invented.
+China → Taiwan military also shows eleven indicators (observation level 1–4): travel information, naval deployment, coast guard activity, GPS interference, ADIZ activity, NOTAM, forward deployment, maritime militia, ro-ro/civilian ship requisition, outlying-island/airspace, subsea cables. Missing evidence is observation level 1, not invented. Freight and semiconductor indicators are **not yet calculated** in v1; they are listed on the method page only.
+
+Notices of change are **on this site and via RSS only**. There is no social posting. A weekly summary page is published as `weekly.html` / `weekly.xml`. Readers can turn the RSS feed into email themselves; this site does not send email.
 
 Each event has `master_lang: "ja"` and `title_origin` / `summary_origin` marking English and Traditional Chinese as translations.
 

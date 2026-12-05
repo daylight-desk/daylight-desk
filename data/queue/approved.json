@@ -5803,9 +5803,9 @@
       "direction": "china_japan",
       "domain": "military",
       "title": {
-        "ja": "中国海警局報道官は、日本漁船が木曜日に尖閣諸島／钓鱼岛群岛／釣魚臺列嶼の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
-        "en": "A China Coast Guard spokesperson stated that a Japanese fishing boat entered the territorial sea of the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets on Thursday and that its vessels warned it and drove it away.",
-        "zh-Hant": "中國海警局發言人表示，日本漁船於週四進入尖閣諸島／钓鱼岛群岛／釣魚臺列嶼領海，中國海警船採取警告、驅離措施。"
+        "ja": "中国海警局報道官は、日本漁船が木曜日に尖閣諸島の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
+        "en": "A China Coast Guard spokesperson stated that a Japanese fishing boat entered the territorial sea of the Diaoyutai / Senkaku Islands on Thursday and that its vessels warned it and drove it away.",
+        "zh-Hant": "中國海警局發言人表示，日本漁船於週四進入釣魚臺列嶼領海，中國海警船採取警告、驅離措施。"
       },
       "summary": {
         "ja": "中国海警局報道官は、日本漁船が木曜日に当該諸島の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
@@ -5832,7 +5832,7 @@
           "publisher": "Ministry of National Defense of the PRC",
           "url": "http://eng.mod.gov.cn/2025xb/N/T/16502428.html",
           "published_at": "2026-11-28",
-          "quote": "中国海警局報道官は、日本漁船が木曜日に尖閣諸島／钓鱼岛群岛／釣魚臺列嶼の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
+          "quote": "中国海警局報道官は、日本漁船が木曜日に釣魚臺列嶼の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
           "role": "china_stated_position",
           "label": "China's own stated position",
           "quote_origin": "machine_draft",
@@ -5854,7 +5854,7 @@
           "publisher": "Ministry of National Defense of the PRC",
           "url": "http://eng.mod.gov.cn/2025xb/N/T/16502428.html",
           "published_at": "2026-11-28",
-          "quote": "中国海警局報道官は、日本漁船が木曜日に尖閣諸島／钓鱼岛群岛／釣魚臺列嶼の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
+          "quote": "中国海警局報道官は、日本漁船が木曜日に釣魚臺列嶼の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
           "label": "China's own stated position",
           "note": "China's own stated position. Not a Japan, Taiwan or US primary source."
         }
@@ -6073,9 +6073,9 @@
       "direction": "china_japan",
       "domain": "opinion",
       "title": {
-        "ja": "中国外交部報道官は11月26日、尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
-        "en": "On November 26, the PRC MFA spokesperson stated that Japanese vessels had entered Chinese territorial waters near the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets and that China had lodged solemn representations.",
-        "zh-Hant": "中國外交部發言人11月26日表示，日方船隻在尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周邊侵入中國領海，中方已提出「嚴正交涉」。"
+        "ja": "中国外交部報道官は11月26日、尖閣諸島周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
+        "en": "On November 26, the PRC MFA spokesperson stated that Japanese vessels had entered Chinese territorial waters near the Diaoyutai / Senkaku Islands and that China had lodged solemn representations.",
+        "zh-Hant": "中國外交部發言人11月26日表示，日方船隻在釣魚臺列嶼周邊侵入中國領海，中方已提出「嚴正交涉」。"
       },
       "summary": {
         "ja": "中国外交部報道官は11月26日、当該諸島周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
@@ -6102,7 +6102,7 @@
           "publisher": "Mission of the PRC to ASEAN (PRC MFA press conference record)",
           "url": "https://asean.china-mission.gov.cn/eng/fyrth/202611/t20261126_12067809.htm",
           "published_at": "2026-11-27",
-          "quote": "中国外交部報道官は11月26日、尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
+          "quote": "中国外交部報道官は11月26日、釣魚臺列嶼周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
           "role": "china_stated_position",
           "label": "China's own stated position",
           "quote_origin": "machine_draft",
@@ -6124,7 +6124,7 @@
           "publisher": "Mission of the PRC to ASEAN (PRC MFA press conference record)",
           "url": "https://asean.china-mission.gov.cn/eng/fyrth/202611/t20261126_12067809.htm",
           "published_at": "2026-11-27",
-          "quote": "中国外交部報道官は11月26日、尖閣諸島／钓鱼岛群岛／釣魚臺列嶼周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
+          "quote": "中国外交部報道官は11月26日、釣魚臺列嶼周辺で日本側船舶が中国領海に侵入したと主張し、「厳正な申し入れ」を行ったと述べた。",
           "label": "China's own stated position",
           "note": "China's own stated position. Not a Japan, Taiwan or US primary source."
         }
@@ -6159,9 +6159,9 @@
       "direction": "china_japan",
       "domain": "opinion",
       "title": {
-        "ja": "中国外交部は11/26、日本船舶が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
-        "en": "The PRC MFA stated on 11/26 that a Japanese vessel had entered the territorial sea of the Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets and that it had lodged solemn representations.",
-        "zh-Hant": "中國外交部11/26表示，日本船舶侵入尖閣諸島／钓鱼岛群岛／釣魚臺列嶼領海，中方已提出嚴正交涉。"
+        "ja": "中国外交部は11/26、日本船舶が尖閣諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
+        "en": "The PRC MFA stated on 11/26 that a Japanese vessel had entered the territorial sea of the Diaoyutai / Senkaku Islands and that it had lodged solemn representations.",
+        "zh-Hant": "中國外交部11/26表示，日本船舶侵入釣魚臺列嶼領海，中方已提出嚴正交涉。"
       },
       "summary": {
         "ja": "中国外交部は11/26、日本船舶が当該諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
@@ -6188,7 +6188,7 @@
           "publisher": "Ministry of Foreign Affairs of the PRC",
           "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/202611/t20261126_12067809.html",
           "published_at": "2026-11-28",
-          "quote": "中国外交部は11/26、日本船舶が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
+          "quote": "中国外交部は11/26、日本船舶が釣魚臺列嶼の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
           "role": "china_stated_position",
           "label": "China's own stated position",
           "quote_origin": "machine_draft",
@@ -6210,7 +6210,7 @@
           "publisher": "Ministry of Foreign Affairs of the PRC",
           "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/202611/t20261126_12067809.html",
           "published_at": "2026-11-28",
-          "quote": "中国外交部は11/26、日本船舶が尖閣諸島／钓鱼岛群岛／釣魚臺列嶼の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
+          "quote": "中国外交部は11/26、日本船舶が釣魚臺列嶼の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
           "label": "China's own stated position",
           "note": "China's own stated position. Not a Japan, Taiwan or US primary source."
         }
@@ -7443,9 +7443,9 @@
         "zh-Hant": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9"
       },
       "summary": {
-        "ja": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数) 日 接続水域入域 R8 11 17 3 18 4 19 4 21 2 20 4 22 2 23 2 24 4 4 25 4 26 4 27 4 28 4 29 4 3",
+        "ja": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による当該諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数) 日 接続水域入域 R8 11 17 3 18 4 19 4 21 2 20 4 22 2 23 2 24 4 4 25 4 26 4 27 4 28 4 29 4 3",
         "en": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数) 日 接続水域入域 R8 11 17 3 18 4 19 4 21 2 20 4 22 2 23 2 24 4 4 25 4 26 4 27 4 28 4 29 4 3",
-        "zh-Hant": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数) 日 接続水域入域 R8 11 17 3 18 4 19 4 21 2 20 4 22 2 23 2 24 4 4 25 4 26 4 27 4 28 4 29 4 3"
+        "zh-Hant": "( 11/30 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 2 2 11 4 2 12 4 13 4 14 4 15 2 16 4 ３０ 113 ３ ８ 中国海警局に所属する船舶等による該島群接近（接続水域入域・領海侵入）状況 －令和８年11月－ 領海侵入 (接続水域入域の内数) 日 接続水域入域 R8 11 17 3 18 4 19 4 21 2 20 4 22 2 23 2 24 4 4 25 4 26 4 27 4 28 4 29 4 3"
       },
       "assets": {
         "days": 30,
@@ -7527,9 +7527,9 @@
         "zh-Hant": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9"
       },
       "summary": {
-        "ja": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年10月－ 領海侵入 (接続水",
+        "ja": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による当該諸島接近（接続水域入域・領海侵入）状況 －令和８年10月－ 領海侵入 (接続水",
         "en": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年10月－ 領海侵入 (接続水",
-        "zh-Hant": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による尖閣諸島接近（接続水域入域・領海侵入）状況 －令和８年10月－ 領海侵入 (接続水"
+        "zh-Hant": "( 10/31 現在) （隻） 年 月 日 接続水域入域 領海侵入 (接続水域入域の内数) 1 8 2 4 3 4 4 4 5 4 6 4 7 4 8 4 9 4 10 4 11 4 12 4 13 4 14 4 15 4 16 4 ２８ 110 １ ４ 30 4 領海侵入(接続水域入域の内数)； 日、のべ 隻 31 4 接続水域入域； 日、のべ 隻 28 4 29 4 4 26 4 27 4 24 25 4 22 23 21 2 20 4 中国海警局に所属する船舶等による該島群接近（接続水域入域・領海侵入）状況 －令和８年10月－ 領海侵入 (接続水"
       },
       "assets": {
         "days": 28,

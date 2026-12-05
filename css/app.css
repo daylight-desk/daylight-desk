@@ -173,6 +173,10 @@ td .chip { white-space: nowrap; margin-top: 4px; }
 .footer .copyright { font-size: 13px; color: var(--ink); margin: 0 0 6px; }
 .footer .legal-draft { margin-top: 12px; }
 .empty { padding: 20px; border: 1px dashed var(--rule); color: var(--ink-soft); }
+.notice, .week-block { border-top: 1px solid var(--rule); padding: 12px 0; }
+.notice h3, .week-block h3 { margin: 0 0 6px; font-size: 16px; }
+#notices-strip ul { margin: 8px 0 0; padding-left: 1.2em; }
+#notices-strip h3 { margin: 0 0 6px; font-size: 16px; }
 
 @media (max-width: 900px) {
   .matrix { grid-template-columns: 1fr; }

@@ -9,6 +9,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from collectors.authority import score_sources
+from collectors.digest import build_notices, build_weekly, week_end_rfc
 from collectors.httputil import dump_json
 from collectors.queue import APPROVED, _load
 from collectors.schema import COPYRIGHT_LINE, CORRECTIONS_CONTACT, EDITORIAL, MASTER_LANG, V1_DIRECTIONS
@@ -104,8 +105,15 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
     jcg_daily = None
     if jcg_path.exists():
         jcg_daily = json.loads(jcg_path.read_text(encoding="utf-8")).get("daily")
-    dump_json(DATA / "scores.json", build_scores(accepted, as_of, jcg_daily=jcg_daily))
-    _write_rss([e for e in accepted if e.get("direction") in V1_DIRECTIONS], payload["updated_at"])
+    scores = build_scores(accepted, as_of, jcg_daily=jcg_daily)
+    dump_json(DATA / "scores.json", scores)
+    public_events = [e for e in accepted if e.get("direction") in V1_DIRECTIONS]
+    notices = build_notices(public_events, scores, as_of)
+    weekly = build_weekly(public_events, as_of)
+    dump_json(DATA / "alerts.json", notices)
+    dump_json(DATA / "weekly.json", weekly)
+    _write_rss(public_events)
+    _write_weekly_rss(weekly)
     dump_json(
         DATA / "health.json",
         {
@@ -210,7 +218,24 @@ def _write_sources_json(events: list[dict]) -> None:
     )
 
 
-def _write_rss(events: list[dict], updated_at: str) -> None:
+def _rss_wrap(title: str, link: str, description: str, items: list[str]) -> str:
+    body = "\n".join(items)
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>{escape(title)}</title>
+    <link>{escape(link)}</link>
+    <description>{escape(description)}</description>
+    <copyright>{escape(COPYRIGHT_LINE)}</copyright>
+    <language>ja</language>
+    <lastBuildDate>{escape(now_rfc2822())}</lastBuildDate>
+{body}
+  </channel>
+</rss>
+"""
+
+
+def _write_rss(events: list[dict]) -> None:
     items = []
     for event in events:
         title = (event.get("title") or {}).get("ja") or (event.get("title") or {}).get("en") or event.get("id")
@@ -233,17 +258,41 @@ def _write_rss(events: list[dict], updated_at: str) -> None:
       <description>{summary}</description>
     </item>"""
         )
-    xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>圧力モニター（{escape(EDITORIAL["ja"])}）</title>
-    <link>./</link>
-    <description>編集：{escape(EDITORIAL["ja"])}（{escape(EDITORIAL["en"])}）。第1版は中→日と中→台のみ。日本・台湾・米国政府の一次公表に基づく観測記録。訂正：{escape(CORRECTIONS_CONTACT)}</description>
-    <copyright>{escape(COPYRIGHT_LINE)}</copyright>
-    <language>ja</language>
-    <lastBuildDate>{escape(now_rfc2822())}</lastBuildDate>
-{chr(10).join(items)}
-  </channel>
-</rss>
-"""
+    xml = _rss_wrap(
+        f"圧力モニター（{EDITORIAL['ja']}）",
+        "./",
+        (
+            f"編集：{EDITORIAL['ja']}（{EDITORIAL['en']}）。第1版は中→日と中→台のみ。"
+            f"日本・台湾・米国政府の一次公表に基づく観測記録。通知は本サイトとRSSのみ。"
+            f"訂正：{CORRECTIONS_CONTACT}"
+        ),
+        items,
+    )
     (ROOT / "feed.xml").write_text(xml, encoding="utf-8")
+
+
+def _write_weekly_rss(weekly: dict) -> None:
+    items = []
+    for week in weekly.get("weeks") or []:
+        title = (week.get("title") or {}).get("ja") or week.get("id")
+        summary = escape((week.get("summary") or {}).get("ja") or "")
+        end = date.fromisoformat(week["end"])
+        items.append(
+            f"""    <item>
+      <title>{escape(title)}</title>
+      <link>./weekly.html#{escape(week.get('id') or '')}</link>
+      <guid isPermaLink="false">pressure-monitor-week:{escape(week.get('id') or '')}</guid>
+      <pubDate>{escape(week_end_rfc(end))}</pubDate>
+      <description>{summary}</description>
+    </item>"""
+        )
+    xml = _rss_wrap(
+        f"圧力モニター 週次要約（{EDITORIAL['ja']}）",
+        "./weekly.html",
+        (
+            f"編集：{EDITORIAL['ja']}（{EDITORIAL['en']}）。週次要約。RSSを自分でメールに変換できる。"
+            f"本サイトはメールを送らない。訂正：{CORRECTIONS_CONTACT}"
+        ),
+        items,
+    )
+    (ROOT / "weekly.xml").write_text(xml, encoding="utf-8")

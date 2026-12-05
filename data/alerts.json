@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/Zurich",
+  "updated_at": "2026-12-05T18:30:58+01:00",
+  "as_of": "2026-12-05",
+  "as_of_timezone": "Europe/Zurich",
+  "channels": {
+    "on_site": true,
+    "rss": true,
+    "social_posting": false,
+    "email": false
+  },
+  "published_events": 145,
+  "items": [
+    {
+      "id": "obs:china_taiwan:military",
+      "kind": "observation_level",
+      "direction": "china_taiwan",
+      "domain": "military",
+      "observation_level": 4,
+      "href": "index.html?dir=china_taiwan&dom=military",
+      "title": {
+        "ja": "中 → 台 · 軍事 · 観察レベル 4",
+        "en": "China → Taiwan · Military · observation level 4",
+        "zh-Hant": "中 → 臺 · 軍事 · 觀察等級 4"
+      },
+      "summary": {
+        "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
+        "en": "Observation level from the 30-day index. It is not an evacuation or warning.",
+        "zh-Hant": "此為30日指數的觀察等級，不是疏散或警報。"
+      }
+    },
+    {
+      "id": "obs:china_taiwan:opinion",
+      "kind": "observation_level",
+      "direction": "china_taiwan",
+      "domain": "opinion",
+      "observation_level": 3,
+      "href": "index.html?dir=china_taiwan&dom=opinion",
+      "title": {
+        "ja": "中 → 台 · 世論／情報 · 観察レベル 3",
+        "en": "China → Taiwan · Opinion / information · observation level 3",
+        "zh-Hant": "中 → 臺 · 輿論／資訊 · 觀察等級 3"
+      },
+      "summary": {
+        "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
+        "en": "Observation level from the 30-day index. It is not an evacuation or warning.",
+        "zh-Hant": "此為30日指數的觀察等級，不是疏散或警報。"
+      }
+    },
+    {
+      "id": "obs:china_japan:military",
+      "kind": "observation_level",
+      "direction": "china_japan",
+      "domain": "military",
+      "observation_level": 4,
+      "href": "index.html?dir=china_japan&dom=military",
+      "title": {
+        "ja": "中 → 日 · 軍事 · 観察レベル 4",
+        "en": "China → Japan · Military · observation level 4",
+        "zh-Hant": "中 → 日 · 軍事 · 觀察等級 4"
+      },
+      "summary": {
+        "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
+        "en": "Observation level from the 30-day index. It is not an evacuation or warning.",
+        "zh-Hant": "此為30日指數的觀察等級，不是疏散或警報。"
+      }
+    },
+    {
+      "id": "obs:china_japan:economic",
+      "kind": "observation_level",
+      "direction": "china_japan",
+      "domain": "economic",
+      "observation_level": 4,
+      "href": "index.html?dir=china_japan&dom=economic",
+      "title": {
+        "ja": "中 → 日 · 経済 · 観察レベル 4",
+        "en": "China → Japan · Economic · observation level 4",
+        "zh-Hant": "中 → 日 · 經濟 · 觀察等級 4"
+      },
+      "summary": {
+        "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
+        "en": "Observation level from the 30-day index. It is not an evacuation or warning.",
+        "zh-Hant": "此為30日指數的觀察等級，不是疏散或警報。"
+      }
+    },
+    {
+      "id": "obs:china_japan:opinion",
+      "kind": "observation_level",
+      "direction": "china_japan",
+      "domain": "opinion",
+      "observation_level": 3,
+      "href": "index.html?dir=china_japan&dom=opinion",
+      "title": {
+        "ja": "中 → 日 · 世論／情報 · 観察レベル 3",
+        "en": "China → Japan · Opinion / information · observation level 3",
+        "zh-Hant": "中 → 日 · 輿論／資訊 · 觀察等級 3"
+      },
+      "summary": {
+        "ja": "30日指数に基づく観察レベルです。避難や警報の意味はありません。",
+        "en": "Observation level from the 30-day index. It is not an evacuation or warning.",
+        "zh-Hant": "此為30日指數的觀察等級，不是疏散或警報。"
+      }
+    }
+  ]
+}

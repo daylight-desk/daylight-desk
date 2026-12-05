@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/Zurich",
+  "updated_at": "2026-12-05T18:30:58+01:00",
+  "as_of": "2026-12-05",
+  "as_of_timezone": "Europe/Zurich",
+  "channels": {
+    "on_site": true,
+    "rss": true,
+    "social_posting": false,
+    "email": false
+  },
+  "weeks": [
+    {
+      "id": "2026-W49",
+      "week": "2026-W49",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "event_count": 30,
+      "counts": [
+        {
+          "direction": "china_taiwan",
+          "domain": "military",
+          "n": 9
+        },
+        {
+          "direction": "china_taiwan",
+          "domain": "opinion",
+          "n": 3
+        },
+        {
+          "direction": "china_japan",
+          "domain": "military",
+          "n": 10
+        },
+        {
+          "direction": "china_japan",
+          "domain": "economic",
+          "n": 4
+        },
+        {
+          "direction": "china_japan",
+          "domain": "opinion",
+          "n": 4
+        }
+      ],
+      "event_ids": [
+        "52b369eb14f6e145",
+        "2ce3b318b03f2c25",
+        "e7f29ab10fb21bf6",
+        "4a98c8e70e976cad",
+        "1201e682ccc40b81",
+        "d7b0726f63353e9d",
+        "cnjp-20261203-02",
+        "c095119f30058aa6",
+        "95ed4820ec5dccc2",
+        "5afc89e81645f8a6",
+        "f41070365a7953f6",
+        "e32017772c93a382",
+        "d465c7aa5be23166",
+        "cnjp-20261202-01",
+        "c6d6a9fb23130c5f",
+        "b95b8da11727a37a",
+        "3f7d21fc827d1e41",
+        "2872370705b4a1e2",
+        "fb5f9de0d555fa77",
+        "f98a5e2188d058e9",
+        "cnjp-20261201-02",
+        "3643c3452c0451aa",
+        "d374f51e977c779b",
+        "cnjp-20261130-03",
+        "cnjp-20261130-02",
+        "cnjp-20261130-01",
+        "ab2764493563f6dd",
+        "461caca9d70f45cf",
+        "458a81761ad7a4b5",
+        "29b6738b365ac394"
+      ],
+      "title": {
+        "ja": "週次要約 2026-W49（2026-11-30〜2026-12-06）",
+        "en": "Weekly summary 2026-W49 (2026-11-30 – 2026-12-06)",
+        "zh-Hant": "每週摘要 2026-W49（2026-11-30～2026-12-06）"
+      },
+      "summary": {
+        "ja": "中→日と中→台の公表事象は30件。中 → 台 · 軍事 9件。中 → 台 · 世論／情報 3件。中 → 日 · 軍事 10件。中 → 日 · 経済 4件。中 → 日 · 世論／情報 4件。",
+        "en": "30 published events for China→Japan and China→Taiwan. China → Taiwan · Military: 9. China → Taiwan · Opinion / information: 3. China → Japan · Military: 10. China → Japan · Economic: 4. China → Japan · Opinion / information: 4.",
+        "zh-Hant": "中→日與中→臺已公布事件共30則。中 → 臺 · 軍事 9則。中 → 臺 · 輿論／資訊 3則。中 → 日 · 軍事 10則。中 → 日 · 經濟 4則。中 → 日 · 輿論／資訊 4則。"
+      }
+    },
+    {
+      "id": "2026-W48",
+      "week": "2026-W48",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "event_count": 17,
+      "counts": [
+        {
+          "direction": "china_taiwan",
+          "domain": "military",
+          "n": 2
+        },
+        {
+          "direction": "china_japan",
+          "domain": "military",
+          "n": 11
+        },
+        {
+          "direction": "china_japan",
+          "domain": "opinion",
+          "n": 4
+        }
+      ],
+      "event_ids": [
+        "9a60b42510f8af49",
+        "cnjp-20261128-01",
+        "a18b394978603b4c",
+        "82dea0da6fa3f0cd",
+        "da7872e4da733aba",
+        "cnjp-20261127-02",
+        "b0a536b06fa8f327",
+        "cnjp-20261126-06",
+        "cnjp-20261126-05",
+        "cnjp-20261126-04",
+        "cnjp-20261126-03",
+        "cnjp-20261126-01",
+        "2e15efcb3ec6985b",
+        "1de256ea32530857",
+        "cnjp-20261125-02",
+        "cnjp-20261125-01",
+        "cnjp-20261124-01"
+      ],
+      "title": {
+        "ja": "週次要約 2026-W48（2026-11-23〜2026-11-29）",
+        "en": "Weekly summary 2026-W48 (2026-11-23 – 2026-11-29)",
+        "zh-Hant": "每週摘要 2026-W48（2026-11-23～2026-11-29）"
+      },
+      "summary": {
+        "ja": "中→日と中→台の公表事象は17件。中 → 台 · 軍事 2件。中 → 日 · 軍事 11件。中 → 日 · 世論／情報 4件。",
+        "en": "17 published events for China→Japan and China→Taiwan. China → Taiwan · Military: 2. China → Japan · Military: 11. China → Japan · Opinion / information: 4.",
+        "zh-Hant": "中→日與中→臺已公布事件共17則。中 → 臺 · 軍事 2則。中 → 日 · 軍事 11則。中 → 日 · 輿論／資訊 4則。"
+      }
+    },
+    {
+      "id": "2026-W47",
+      "week": "2026-W47",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "event_count": 12,
+      "counts": [
+        {
+          "direction": "china_taiwan",
+          "domain": "military",
+          "n": 2
+        },
+        {
+          "direction": "china_taiwan",
+          "domain": "opinion",
+          "n": 2
+        },
+        {
+          "direction": "china_japan",
+          "domain": "military",
+          "n": 3
+        },
+        {
+          "direction": "china_japan",
+          "domain": "economic",
+          "n": 1
+        },
+        {
+          "direction": "china_japan",
+          "domain": "opinion",
+          "n": 4
+        }
+      ],
+      "event_ids": [
+        "b369bb4019fbf0c6",
+        "cnjp-20261120-01",
+        "0dc1029d37d91ca6",
+        "085be2c5d4758d29",
+        "cnjp-20261119-02",
+        "cnjp-20261119-01",
+        "eaffb230ed0659e0",
+        "cnjp-20261118-01",
+        "523fed92efd6e5b8",
+        "cnjp-20261116-03",
+        "cnjp-20261116-02",
+        "cnjp-20261116-01"
+      ],
+      "title": {
+        "ja": "週次要約 2026-W47（2026-11-16〜2026-11-22）",
+        "en": "Weekly summary 2026-W47 (2026-11-16 – 2026-11-22)",
+        "zh-Hant": "每週摘要 2026-W47（2026-11-16～2026-11-22）"
+      },
+      "summary": {
+        "ja": "中→日と中→台の公表事象は12件。中 → 台 · 軍事 2件。中 → 台 · 世論／情報 2件。中 → 日 · 軍事 3件。中 → 日 · 経済 1件。中 → 日 · 世論／情報 4件。",
+        "en": "12 published events for China→Japan and China→Taiwan. China → Taiwan · Military: 2. China → Taiwan · Opinion / information: 2. China → Japan · Military: 3. China → Japan · Economic: 1. China → Japan · Opinion / information: 4.",
+        "zh-Hant": "中→日與中→臺已公布事件共12則。中 → 臺 · 軍事 2則。中 → 臺 · 輿論／資訊 2則。中 → 日 · 軍事 3則。中 → 日 · 經濟 1則。中 → 日 · 輿論／資訊 4則。"
+      }
+    },
+    {
+      "id": "2026-W46",
+      "week": "2026-W46",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "event_count": 18,
+      "counts": [
+        {
+          "direction": "china_taiwan",
+          "domain": "military",
+          "n": 5
+        },
+        {
+          "direction": "china_taiwan",
+          "domain": "economic",
+          "n": 1
+        },
+        {
+          "direction": "china_taiwan",
+          "domain": "opinion",
+          "n": 2
+        },
+        {
+          "direction": "china_japan",
+          "domain": "military",
+          "n": 5
+        },
+        {
+          "direction": "china_japan",
+          "domain": "economic",
+          "n": 1
+        },
+        {
+          "direction": "china_japan",
+          "domain": "opinion",
+          "n": 4
+        }
+      ],
+      "event_ids": [
+        "80a14706dc2c862e",
+        "7765224fbe30d416",
+        "cnjp-20261113-01",
+        "eb924c7b4a925be6",
+        "e16b12fcd43d19cf",
+        "cnjp-20261112-04",
+        "cnjp-20261112-03",
+        "cnjp-20261112-02",
+        "cnjp-20261112-01",
+        "969eed3ca157563d",
+        "cnjp-20261111-03",
+        "cnjp-20261111-02",
+        "cnjp-20261111-01",
+        "6062c89dbbeb713d",
+        "cnjp-20261110-01",
+        "cnjp-20261109-01",
+        "c202a533a88e62ad",
+        "02c073396a58a6e8"
+      ],
+      "title": {
+        "ja": "週次要約 2026-W46（2026-11-09〜2026-11-15）",
+        "en": "Weekly summary 2026-W46 (2026-11-09 – 2026-11-15)",
+        "zh-Hant": "每週摘要 2026-W46（2026-11-09～2026-11-15）"
+      },
+      "summary": {
+        "ja": "中→日と中→台の公表事象は18件。中 → 台 · 軍事 5件。中 → 台 · 経済 1件。中 → 台 · 世論／情報 2件。中 → 日 · 軍事 5件。中 → 日 · 経済 1件。中 → 日 · 世論／情報 4件。",
+        "en": "18 published events for China→Japan and China→Taiwan. China → Taiwan · Military: 5. China → Taiwan · Economic: 1. China → Taiwan · Opinion / information: 2. China → Japan · Military: 5. China → Japan · Economic: 1. China → Japan · Opinion / information: 4.",
+        "zh-Hant": "中→日與中→臺已公布事件共18則。中 → 臺 · 軍事 5則。中 → 臺 · 經濟 1則。中 → 臺 · 輿論／資訊 2則。中 → 日 · 軍事 5則。中 → 日 · 經濟 1則。中 → 日 · 輿論／資訊 4則。"
+      }
+    },
+    {
+      "id": "2026-W45",
+      "week": "2026-W45",
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "event_count": 16,
+      "counts": [
+        {
+          "direction": "china_taiwan",
+          "domain": "military",
+          "n": 5
+        },
+        {
+          "direction": "china_taiwan",
+          "domain": "opinion",
+          "n": 3
+        },
+        {
+          "direction": "china_japan",
+          "domain": "military",
+          "n": 4
+        },
+        {
+          "direction": "china_japan",
+          "domain": "economic",
+          "n": 2
+        },
+        {
+          "direction": "china_japan",
+          "domain": "opinion",
+          "n": 2
+        }
+      ],
+      "event_ids": [
+        "cb43c6a76bf142e1",
+        "6243612126238191",
+        "ebf440bf361b6ad2",
+        "cnjp-20261106-03",
+        "cnjp-20261106-02",
+        "cnjp-20261106-01",
+        "710b8cb3ff5db7c6",
+        "cnjp-20261105-02",
+        "cnjp-20261105-01",
+        "a686449a5b94d3d0",
+        "cnjp-20261104-01",
+        "ce8312eb356d167b",
+        "15a335bb853f0e88",
+        "cnjp-20261102-02",
+        "cnjp-20261102-01",
+        "818bb4458181668b"
+      ],
+      "title": {
+        "ja": "週次要約 2026-W45（2026-11-02〜2026-11-08）",
+        "en": "Weekly summary 2026-W45 (2026-11-02 – 2026-11-08)",
+        "zh-Hant": "每週摘要 2026-W45（2026-11-02～2026-11-08）"
+      },
+      "summary": {
+        "ja": "中→日と中→台の公表事象は16件。中 → 台 · 軍事 5件。中 → 台 · 世論／情報 3件。中 → 日 · 軍事 4件。中 → 日 · 経済 2件。中 → 日 · 世論／情報 2件。",
+        "en": "16 published events for China→Japan and China→Taiwan. China → Taiwan · Military: 5. China → Taiwan · Opinion / information: 3. China → Japan · Military: 4. China → Japan · Economic: 2. China → Japan · Opinion / information: 2.",
+        "zh-Hant": "中→日與中→臺已公布事件共16則。中 → 臺 · 軍事 5則。中 → 臺 · 輿論／資訊 3則。中 → 日 · 軍事 4則。中 → 日 · 經濟 2則。中 → 日 · 輿論／資訊 2則。"
+      }
+    },
+    {
+      "id": "2026-W44",
+      "week": "2026-W44",
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "event_count": 22,
+      "counts": [
+        {
+          "direction": "china_taiwan",
+          "domain": "military",
+          "n": 3
+        },
+        {
+          "direction": "china_taiwan",
+          "domain": "opinion",
+          "n": 1
+        },
+        {
+          "direction": "china_japan",
+          "domain": "military",
+          "n": 13
+        },
+        {
+          "direction": "china_japan",
+          "domain": "opinion",
+          "n": 5
+        }
+      ],
+      "event_ids": [
+        "cnjp-20261101-02",
+        "cnjp-20261101-01",
+        "fba0ae46943932f0",
+        "cnjp-20261031-02",
+        "cnjp-20261031-01",
+        "71a4780ba52f4be6",
+        "3fea2bc5074060b5",
+        "1b48e4c0fe720495",
+        "cnjp-20261029-04",
+        "cnjp-20261029-03",
+        "cnjp-20261029-02",
+        "cnjp-20261029-01",
+        "cnjp-20261028-01",
+        "c95ae76f5ab91ec8",
+        "57ce9e63551eccc4",
+        "cnjp-20261027-06",
+        "cnjp-20261027-05",
+        "cnjp-20261027-04",
+        "cnjp-20261027-03",
+        "cnjp-20261027-02",
+        "cnjp-20261027-01",
+        "cnjp-20261026-02"
+      ],
+      "title": {
+        "ja": "週次要約 2026-W44（2026-10-26〜2026-11-01）",
+        "en": "Weekly summary 2026-W44 (2026-10-26 – 2026-11-01)",
+        "zh-Hant": "每週摘要 2026-W44（2026-10-26～2026-11-01）"
+      },
+      "summary": {
+        "ja": "中→日と中→台の公表事象は22件。中 → 台 · 軍事 3件。中 → 台 · 世論／情報 1件。中 → 日 · 軍事 13件。中 → 日 · 世論／情報 5件。",
+        "en": "22 published events for China→Japan and China→Taiwan. China → Taiwan · Military: 3. China → Taiwan · Opinion / information: 1. China → Japan · Military: 13. China → Japan · Opinion / information: 5.",
+        "zh-Hant": "中→日與中→臺已公布事件共22則。中 → 臺 · 軍事 3則。中 → 臺 · 輿論／資訊 1則。中 → 日 · 軍事 13則。中 → 日 · 輿論／資訊 5則。"
+      }
+    },
+    {
+      "id": "2026-W43",
+      "week": "2026-W43",
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "event_count": 11,
+      "counts": [
+        {
+          "direction": "china_taiwan",
+          "domain": "opinion",
+          "n": 1
+        },
+        {
+          "direction": "china_japan",
+          "domain": "military",
+          "n": 4
+        },
+        {
+          "direction": "china_japan",
+          "domain": "economic",
+          "n": 4
+        },
+        {
+          "direction": "china_japan",
+          "domain": "opinion",
+          "n": 2
+        }
+      ],
+      "event_ids": [
+        "e0fb216bf9f6464b",
+        "cnjp-20261021-02",
+        "cnjp-20261021-01",
+        "cnjp-20261020-01",
+        "cnjp-20261019-07",
+        "cnjp-20261019-06",
+        "cnjp-20261019-05",
+        "cnjp-20261019-04",
+        "cnjp-20261019-03",
+        "cnjp-20261019-02",
+        "cnjp-20261019-01"
+      ],
+      "title": {
+        "ja": "週次要約 2026-W43（2026-10-19〜2026-10-25）",
+        "en": "Weekly summary 2026-W43 (2026-10-19 – 2026-10-25)",
+        "zh-Hant": "每週摘要 2026-W43（2026-10-19～2026-10-25）"
+      },
+      "summary": {
+        "ja": "中→日と中→台の公表事象は11件。中 → 台 · 世論／情報 1件。中 → 日 · 軍事 4件。中 → 日 · 経済 4件。中 → 日 · 世論／情報 2件。",
+        "en": "11 published events for China→Japan and China→Taiwan. China → Taiwan · Opinion / information: 1. China → Japan · Military: 4. China → Japan · Economic: 4. China → Japan · Opinion / information: 2.",
+        "zh-Hant": "中→日與中→臺已公布事件共11則。中 → 臺 · 輿論／資訊 1則。中 → 日 · 軍事 4則。中 → 日 · 經濟 4則。中 → 日 · 輿論／資訊 2則。"
+      }
+    },
+    {
+      "id": "2026-W42",
+      "week": "2026-W42",
+      "start": "2026-10-12",
+      "end": "2026-10-18",
+      "event_count": 15,
+      "counts": [
+        {
+          "direction": "china_taiwan",
+          "domain": "opinion",
+          "n": 2
+        },
+        {
+          "direction": "china_japan",
+          "domain": "military",
+          "n": 7
+        },
+        {
+          "direction": "china_japan",
+          "domain": "economic",
+          "n": 2
+        },
+        {
+          "direction": "china_japan",
+          "domain": "opinion",
+          "n": 4
+        }
+      ],
+      "event_ids": [
+        "cnjp-20261017-02",
+        "cnjp-20261017-01",
+        "cnjp-20261016-03",
+        "cnjp-20261016-02",
+        "cnjp-20261016-01",
+        "cnjp-20261015-02",
+        "cnjp-20261015-01",
+        "e4038b70fa7e67e4",
+        "cnjp-20261014-03",
+        "cnjp-20261014-02",
+        "cnjp-20261014-01",
+        "cnjp-20261013-02",
+        "cnjp-20261013-01",
+        "30179e5a1d95dfc5",
+        "b1ef287b34a49978"
+      ],
+      "title": {
+        "ja": "週次要約 2026-W42（2026-10-12〜2026-10-18）",
+        "en": "Weekly summary 2026-W42 (2026-10-12 – 2026-10-18)",
+        "zh-Hant": "每週摘要 2026-W42（2026-10-12～2026-10-18）"
+      },
+      "summary": {
+        "ja": "中→日と中→台の公表事象は15件。中 → 台 · 世論／情報 2件。中 → 日 · 軍事 7件。中 → 日 · 経済 2件。中 → 日 · 世論／情報 4件。",
+        "en": "15 published events for China→Japan and China→Taiwan. China → Taiwan · Opinion / information: 2. China → Japan · Military: 7. China → Japan · Economic: 2. China → Japan · Opinion / information: 4.",
+        "zh-Hant": "中→日與中→臺已公布事件共15則。中 → 臺 · 輿論／資訊 2則。中 → 日 · 軍事 7則。中 → 日 · 經濟 2則。中 → 日 · 輿論／資訊 4則。"
+      }
+    }
+  ]
+}

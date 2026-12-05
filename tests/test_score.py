@@ -262,18 +262,84 @@ class TimezoneTests(unittest.TestCase):
             '{"timezone": "Europe/Zurich", "updated_at": "2026-12-05T12:00:00+01:00"}\n',
             encoding="utf-8",
         )
-        for name in ("scores.json", "health.json", "sources.json"):
-            (tmp / "data" / name).write_text(
-                '{"timezone": "Europe/Zurich", "updated_at": "2026-12-05T12:00:00+01:00"}\n',
-                encoding="utf-8",
-            )
-        (tmp / "feed.xml").write_text(
+        payload = '{"timezone": "Europe/Zurich", "updated_at": "2026-12-05T12:00:00+01:00"}\n'
+        for name in ("scores.json", "health.json", "sources.json", "alerts.json", "weekly.json"):
+            (tmp / "data" / name).write_text(payload, encoding="utf-8")
+        feed = (
             '<?xml version="1.0"?><rss version="2.0"><channel>'
             "<lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0100</lastBuildDate>"
-            "</channel></rss>\n",
-            encoding="utf-8",
+            "</channel></rss>\n"
         )
+        (tmp / "feed.xml").write_text(feed, encoding="utf-8")
+        (tmp / "weekly.xml").write_text(feed, encoding="utf-8")
         assert_build_clocks(tmp)
+
+
+class DigestTests(unittest.TestCase):
+    def test_freight_and_semiconductors_not_in_v1_indicators(self):
+        from collectors.schema import CT_MILITARY_INDICATORS, V1_NOT_YET_CALCULATED
+
+        self.assertEqual(V1_NOT_YET_CALCULATED, ("freight", "semiconductors"))
+        self.assertTrue(set(V1_NOT_YET_CALCULATED).isdisjoint(CT_MILITARY_INDICATORS))
+
+    def test_weekly_groups_iso_week(self):
+        from collectors.digest import build_weekly, iso_week_id
+
+        events = [
+            _event(id="aaaaaaaaaaaaaaaa", occurred_at="2026-12-01", published_at="2026-12-01"),
+            _event(id="bbbbbbbbbbbbbbbb", occurred_at="2026-11-25", published_at="2026-11-25"),
+        ]
+        weekly = build_weekly(events, date(2026, 12, 5))
+        self.assertFalse(weekly["channels"]["social_posting"])
+        self.assertFalse(weekly["channels"]["email"])
+        by_id = {w["id"]: w for w in weekly["weeks"]}
+        self.assertEqual(iso_week_id(date(2026, 12, 1)), "2026-W49")
+        self.assertEqual(by_id["2026-W49"]["event_count"], 1)
+        self.assertEqual(by_id["2026-W48"]["event_count"], 1)
+
+    def test_notices_include_observation_level_and_no_social(self):
+        from collectors.digest import build_notices
+        from collectors.score import build_scores
+
+        events = [_event(grade="alert", tags=["territorial_sea"], occurred_at="2026-12-04")]
+        events[0]["observation_level"] = 4
+        scores = build_scores(events, date(2026, 12, 5))
+        notices = build_notices(events, scores, date(2026, 12, 5))
+        self.assertTrue(notices["channels"]["on_site"])
+        self.assertTrue(notices["channels"]["rss"])
+        self.assertFalse(notices["channels"]["social_posting"])
+        kinds = {item["kind"] for item in notices["items"]}
+        self.assertIn("observation_level", kinds)
+        self.assertNotIn("event", kinds)
+
+    def test_map_event_uses_language_names(self):
+        from collectors.map_cn_jp import map_event
+        from collectors.schema import ISLANDS_EN, ISLANDS_JA, ISLANDS_ZH
+
+        old_cjk = "尖閣諸島／x／釣魚臺列嶼"
+        old_en = "the Senkaku Islands / Diaoyudao Islands / Diaoyutai Isl" + "ets"
+        ev = map_event(
+            {
+                "id": "cnjp-name-1",
+                "date": "2026-11-26",
+                "direction": "CN→JP",
+                "domain": "opinion",
+                "summary_ja": f"日本船舶が{old_cjk}の領海に侵入した。",
+                "summary_en": f"A Japanese vessel entered the territorial sea of {old_en}.",
+                "summary_zh_hant": f"日本船舶侵入{old_cjk}領海。",
+                "source_url": "https://www.mfa.gov.cn/x",
+                "source_org": "MFA",
+                "source_type": "中方自述",
+                "verified": True,
+            }
+        )
+        self.assertEqual(ev["title"]["ja"], f"日本船舶が{ISLANDS_JA}の領海に侵入した。")
+        self.assertEqual(ev["title"]["zh-Hant"], f"日本船舶侵入{ISLANDS_ZH}領海。")
+        self.assertIn(ISLANDS_EN, ev["title"]["en"])
+        self.assertNotIn("Isl" + "ets", ev["title"]["en"])
+        self.assertIn("当該諸島", ev["summary"]["ja"])
+        self.assertIn("the islands", ev["summary"]["en"])
+        self.assertIn("該島群", ev["summary"]["zh-Hant"])
 
 
 if __name__ == "__main__":

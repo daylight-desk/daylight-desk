@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collectors.httputil import dump_json
 from collectors.publish import DATA
-from collectors.schema import ISLANDS_EN, ISLANDS_JA_ZH, ISLANDS_NEUTRAL, MASTER_LANG, TEXT_ORIGIN, event_id
+from collectors.schema import ISLANDS_EN, ISLANDS_JA, ISLANDS_NEUTRAL, ISLANDS_ZH, MASTER_LANG, TEXT_ORIGIN, event_id
 from collectors.timeutil import SEED_STAMP, attach_source_zones
 
 NONE = {"status": "none"}
@@ -605,8 +605,8 @@ def build() -> list[dict]:
             tags=["territorial_sea"],
             title=T(
                 f"Japan Coast Guard: {ISLANDS_EN} November 2026 — 113 contiguous-zone entries, 8 territorial",
-                f"海上保安庁：{ISLANDS_JA_ZH} 2026年11月 接続水域のべ113隻、領海侵入のべ8隻",
-                f"日本海上保安廳：{ISLANDS_JA_ZH} 2026年11月 連接水域共113艘次、領海進入共8艘次",
+                f"海上保安庁：{ISLANDS_JA} 2026年11月 接続水域のべ113隻、領海侵入のべ8隻",
+                f"日本海上保安廳：{ISLANDS_ZH} 2026年11月 連接水域共113艘次、領海進入共8艘次",
             ),
             summary=T(
                 f"JCG monthly table for November 2026 (Reiwa 8) records 30 days / 113 ship-times in the contiguous zone and 3 days / 8 ship-times inside territorial sea around {ISLANDS_NEUTRAL['en']}.",
@@ -646,8 +646,8 @@ def build() -> list[dict]:
             tags=["territorial_sea"],
             title=T(
                 f"Japan Coast Guard: {ISLANDS_EN} October 2026 — 110 contiguous-zone entries, 4 territorial",
-                f"海上保安庁：{ISLANDS_JA_ZH} 2026年10月 接続水域のべ110隻、領海侵入のべ4隻",
-                f"日本海上保安廳：{ISLANDS_JA_ZH} 2026年10月 連接水域共110艘次、領海進入共4艘次",
+                f"海上保安庁：{ISLANDS_JA} 2026年10月 接続水域のべ110隻、領海侵入のべ4隻",
+                f"日本海上保安廳：{ISLANDS_ZH} 2026年10月 連接水域共110艘次、領海進入共4艘次",
             ),
             summary=T(
                 f"JCG monthly table for October 2026 records 28 days / 110 ship-times in the contiguous zone and 1 day / 4 ship-times inside territorial sea around {ISLANDS_NEUTRAL['en']}.",

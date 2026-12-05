@@ -32,7 +32,10 @@ BUILD_OUTPUT_PATHS = (
     "data/scores.json",
     "data/health.json",
     "data/sources.json",
+    "data/alerts.json",
+    "data/weekly.json",
     "feed.xml",
+    "weekly.xml",
 )
 
 TIMESTAMP_KEYS = frozenset(
@@ -218,19 +221,19 @@ def _walk(obj, loc: str, hits: list[str]) -> None:
             _walk(item, f"{loc}[{i}]", hits)
 
 
-def _check_feed(path: Path, hits: list[str]) -> None:
+def _check_feed(path: Path, rel: str, hits: list[str]) -> None:
     tree = ET.parse(path)
     channel = tree.getroot().find("channel")
     if channel is None:
-        hits.append("feed.xml: missing channel")
+        hits.append(f"{rel}: missing channel")
         return
     built = (channel.findtext("lastBuildDate") or "").strip()
     if not is_zurich_rfc(built):
-        hits.append("feed.xml: lastBuildDate must use Europe/Zurich offset")
+        hits.append(f"{rel}: lastBuildDate must use Europe/Zurich offset")
     for i, item in enumerate(channel.findall("item")):
         pub = (item.findtext("pubDate") or "").strip()
         if pub and not _SOURCE_PUBDATE.match(pub) and not is_zurich_rfc(pub):
-            hits.append(f"feed.xml item[{i}]: pubDate must be a source date with zone label")
+            hits.append(f"{rel} item[{i}]: pubDate must be a source date with zone label or a Zurich offset")
 
 
 def assert_build_clocks(root: Path) -> None:
@@ -242,7 +245,7 @@ def assert_build_clocks(root: Path) -> None:
             hits.append(f"{rel}: missing")
             continue
         if rel.endswith(".xml"):
-            _check_feed(path, hits)
+            _check_feed(path, rel, hits)
             continue
         payload = json.loads(path.read_text(encoding="utf-8"))
         _walk(payload, rel, hits)

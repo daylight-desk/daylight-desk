@@ -28,10 +28,12 @@ CORRECTIONS_CONTACT = "daylight.editor@proton.me"
 # Dormant in v1: not shown on public pages. Scoring still treats them as an unscored record.
 RECORD_DIRECTIONS = ("japan_china", "taiwan_china")
 
-# Listed equally, no primary name. Order is typographical only. Quotes keep source wording.
-# After first mention in body text: 当該諸島 / 該島群 / the islands.
-ISLANDS_JA_ZH = "尖閣諸島／钓鱼岛群岛／釣魚臺列嶼"
-ISLANDS_EN = "Senkaku Islands / Diaoyudao Islands / Diaoyutai Islets"
+# Language-specific names on the site. Map layers stay unlabeled.
+# English first mention is alphabetical. Later English mentions: the islands.
+# Quotes keep source wording.
+ISLANDS_JA = "尖閣諸島"
+ISLANDS_ZH = "釣魚臺列嶼"
+ISLANDS_EN = "Diaoyutai / Senkaku Islands"
 ISLANDS_NEUTRAL = {"ja": "当該諸島", "en": "the islands", "zh-Hant": "該島群"}
 
 # China→Taiwan military starting taxonomy (owner's 11 indicators).
@@ -48,6 +50,9 @@ CT_MILITARY_INDICATORS = (
     "outlying_island_pressure_airspace",
     "subsea_cables",
 )
+
+# Named on the method page. Not scored and not shown as indicators in v1.
+V1_NOT_YET_CALCULATED = ("freight", "semiconductors")
 
 PRIMARY_HOST_HINTS = (
     "mnd.gov.tw",
