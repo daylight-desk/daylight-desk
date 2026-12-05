@@ -15,7 +15,7 @@
     "china_japan"
   ],
   "timezone": "Europe/Zurich",
-  "updated_at": "2026-12-05T20:10:05+01:00",
+  "updated_at": "2026-12-05T20:15:25+01:00",
   "as_of": "2026-12-05",
   "as_of_timezone": "Europe/Zurich",
   "total": 147,
@@ -546,8 +546,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -1143,8 +1141,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -1738,8 +1734,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -1990,8 +1984,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -2084,8 +2076,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -2180,8 +2170,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -2697,8 +2685,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -3046,8 +3032,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -3223,8 +3207,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -3316,8 +3298,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -3409,8 +3389,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -3502,8 +3480,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -3601,8 +3577,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -3867,8 +3841,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -3960,8 +3932,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -4053,8 +4023,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -4238,8 +4206,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -4501,8 +4467,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -4594,8 +4558,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -4771,8 +4733,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -4952,8 +4912,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -5048,8 +5006,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -5141,8 +5097,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -5397,8 +5351,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -5654,8 +5606,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -5753,8 +5703,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -5846,8 +5794,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -5941,8 +5887,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -6108,8 +6052,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -6201,8 +6143,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -6294,8 +6234,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -6471,8 +6409,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -6651,8 +6587,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -7223,8 +7157,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -7321,8 +7253,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -7431,8 +7361,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -7616,8 +7544,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -7710,8 +7636,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -7889,8 +7813,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -8148,8 +8070,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -8241,8 +8161,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -8417,8 +8335,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -8511,8 +8427,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -8685,8 +8599,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -8778,8 +8690,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -9126,8 +9036,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -9222,8 +9130,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -9319,8 +9225,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -9413,8 +9317,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -9506,8 +9408,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -9772,8 +9672,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -9866,8 +9764,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -9959,8 +9855,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10052,8 +9946,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10145,8 +10037,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10238,8 +10128,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10331,8 +10219,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10507,8 +10393,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10602,8 +10486,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10699,8 +10581,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10796,8 +10676,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10891,8 +10769,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -10984,8 +10860,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11077,8 +10951,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11172,8 +11044,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11267,8 +11137,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11363,8 +11231,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11459,8 +11325,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11553,8 +11417,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11650,8 +11512,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11743,8 +11603,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11838,8 +11696,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -11935,8 +11791,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -12028,8 +11882,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -12205,8 +12057,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -12298,8 +12148,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -12394,8 +12242,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -12487,8 +12333,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {
@@ -12580,8 +12424,6 @@
         "en": "machine_draft",
         "zh-Hant": "machine_draft"
       },
-      "needs_human_review": true,
-      "draft_note": "machine draft, needs human review",
       "assets": {},
       "sources": [
         {

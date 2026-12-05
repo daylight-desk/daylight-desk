@@ -31,7 +31,7 @@ JCG_TERRITORIAL_DUPES = {
     ("2026-11-27", "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf"),
 }
 
-MACHINE_DRAFT = {
+ORIGIN_MACHINE = {
     "ja": "machine_draft",
     "en": "machine_draft",
     "zh-Hant": "machine_draft",
@@ -208,10 +208,9 @@ def map_event(raw: dict) -> dict:
         "title": title,
         "summary": summary,
         "master_lang": MASTER_LANG,
-        "title_origin": dict(MACHINE_DRAFT),
-        "summary_origin": dict(MACHINE_DRAFT),
+        "title_origin": dict(ORIGIN_MACHINE),
+        "summary_origin": dict(ORIGIN_MACHINE),
         "needs_human_review": True,
-        "draft_note": "machine draft, needs human review",
         "assets": {},
         "sources": sources,
         "perspectives": perspectives,

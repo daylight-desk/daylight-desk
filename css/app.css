@@ -152,7 +152,7 @@ td .chip { white-space: nowrap; margin-top: 4px; }
 .quote { font-family: var(--sans); font-size: 15px; margin: 8px 0; }
 .missing { color: var(--ink-soft); font-style: italic; }
 
-.legal-draft {
+.legal-note {
   margin: 14px 0 0;
   padding: 10px 12px;
   border: 1px dashed var(--rule);
@@ -160,18 +160,11 @@ td .chip { white-space: nowrap; margin-top: 4px; }
   font-size: 12px;
   color: var(--ink-soft);
 }
-.legal-draft p { margin: 0; }
-.legal-draft p + p { margin-top: 6px; }
-.draft-mark {
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--accent-2);
-  margin-bottom: 6px;
-}
+.legal-note p { margin: 0; }
+.legal-note p + p { margin-top: 6px; }
 .footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--ink); font-size: 12px; color: var(--ink-soft); }
 .footer .copyright { font-size: 13px; color: var(--ink); margin: 0 0 6px; }
-.footer .legal-draft { margin-top: 12px; }
+.footer .legal-note { margin-top: 12px; }
 .empty { padding: 20px; border: 1px dashed var(--rule); color: var(--ink-soft); }
 .notice, .week-block { border-top: 1px solid var(--rule); padding: 12px 0; }
 .notice h3, .week-block h3 { margin: 0 0 6px; font-size: 16px; }

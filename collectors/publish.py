@@ -64,6 +64,8 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
         event.setdefault("master_lang", MASTER_LANG)
         event["observation_level"] = event_observation_level(event)
         event = attach_source_zones(rewrite_obj_timestamps(event))
+        event.pop("draft_note", None)
+        event.pop("needs_human_review", None)
         accepted.append(event)
 
     accepted.sort(key=lambda e: (e.get("occurred_at") or "", e.get("id") or ""), reverse=True)

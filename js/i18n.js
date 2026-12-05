@@ -9,7 +9,6 @@ const COPY = {
     copyright: "© Daylight Desk",
     reuse: "文章・データ：CC BY 4.0 ／ コード：MIT",
     licenseNote: "コードは MIT。記事・要約・派生データは CC BY 4.0 です。引用は出典（デイライト・デスク）を明記してください。",
-    legalDraftMark: "DRAFT（人による確認前）",
     legalDraft: "本サイトは投資・金融・暗号資産のサービスではありません。同名・類似名の企業との資本・提携・後援の関係はありません。無償の非営利であり、販売も申込みの受付もありません。法律事務所ではなく、法的意見は述べません。政府機関ではありません。訂正は daylight.editor@proton.me へ。",
     aboutLead: "圧力モニターの編集名義はデイライト・デスク（Daylight Desk）です。繁體中文ページでは英語名をそのまま使います。中国語名は未定です。",
     kicker: "v1 · 公式一次資料の記録",
@@ -62,7 +61,6 @@ const COPY = {
     events: "件",
     confidence: "確信度",
     records: "記録",
-    machineDraft: "機械草稿（要人による確認）",
     jcgDaily: "海保の日次：接続水域／領海",
     jcgContig: "接続水域 隻",
     jcgTerr: "領海 隻",
@@ -94,7 +92,6 @@ const COPY = {
     methodEmpty: "第1版の対象セルで検証できる事象がなければ空です。対象外の方向の行は作りません。",
     methodChinaRecord: "中→日の経済・世論で、検証済みの中国政府公表（措置や談話そのもの）は「中国側の公式立場」として記録し、この試作ではセル指数に含めます。日本・台湾・米国のカードは一次資料が無い限り空欄です。軍事の事実関係の採点には、引き続き日本・台湾・米国の一次資料が必要です。",
     methodJcgDaily: "中→日軍事の指数は、海保月次の合計表ではなく、接続水域・領海の日次系列を使います（接続水域の日は1、領海の日は+6）。月次表の事象は一覧に残しますが採点しません。",
-    methodDraft: "中→日シードの三言語要約は機械草稿であり、文単位の確認前です。メタデータに machine draft, needs human review と記します。",
     methodRecord: "日→中および台→中は第1版の対象外です。マトリクスに行もセルも出さず、措置・態勢の記録も表示しません。「データなし」のプレースホルダも置きません。",
     methodG7: "G7外相共同声明などの多国間文書は日→中の記録に属するため、第1版では掲載しません。",
     methodIslands: "地図レイヤ自体には島名を書きません。日本語の本文・凡例では「尖閣諸島」とします。凡例に他言語の呼称を一行添えます。初出のあと本文では「当該諸島」とします。引用は情報源の原文のままです。",
@@ -131,7 +128,6 @@ const COPY = {
     copyright: "© Daylight Desk",
     reuse: "文字與資料：CC BY 4.0／程式碼：MIT",
     licenseNote: "程式碼為 MIT。文章、摘要與派生資料為 CC BY 4.0。引用須註明出處（Daylight Desk）。",
-    legalDraftMark: "DRAFT（尚未經人工審閱）",
     legalDraft: "本站不是投資、金融或加密資產服務。與同名或近似名稱的公司沒有資本、合夥或贊助關係。免費且非營利，不販售、不受理申請。不是律師事務所，不提供法律意見。不是政府機關。更正請寄 daylight.editor@proton.me。",
     aboutLead: "壓力監測的編輯名義是 Daylight Desk。繁體中文頁面使用英文名稱；尚無中文名稱。",
     kicker: "v1 · 可核驗的官方一次資料",
@@ -184,7 +180,6 @@ const COPY = {
     events: "則",
     confidence: "確信度",
     records: "紀錄",
-    machineDraft: "機器草稿（需人工核對）",
     jcgDaily: "海保日次：連接水域／領海",
     jcgContig: "連接水域 艘次",
     jcgTerr: "領海 艘次",
@@ -216,7 +211,6 @@ const COPY = {
     methodEmpty: "第1版涵蓋的儲存格若無可核驗事件則為空。不為範圍外的方向建列。",
     methodChinaRecord: "中→日經濟與輿論中，已核驗的中國政府公布（措施或談話本身）標為「中國自身表述的立場」，在本試作計入該格指數。日、臺、美卡片在無一次來源時維持空白。軍事事實的計分仍需日、臺或美一次來源。",
     methodJcgDaily: "中→日軍事指數使用海保連接水域／領海日次序列，而非月合計表（連接水域日=1，領海日=+6）。月表事件仍列出但不計分。",
-    methodDraft: "中→日種子的三語摘要為機器草稿，尚未逐句核對。元資料標記 machine draft, needs human review。",
     methodRecord: "日→中與臺→中不在第1版。矩陣不列出該列或儲存格，也不顯示措施與態勢紀錄，不放「無資料」占位。",
     methodG7: "七大工業國外長聯合聲明等多邊文件屬日→中紀錄，第1版不刊登。",
     methodIslands: "地圖圖層本身不標島名。繁體中文的正文與圖例使用「釣魚臺列嶼」。圖例另列其他語言稱呼一行。首次之後正文用「該島群」。引文保留來源原文。",
@@ -253,7 +247,6 @@ const COPY = {
     copyright: "© Daylight Desk",
     reuse: "Text and data: CC BY 4.0 / Code: MIT",
     licenseNote: "Code is MIT. Articles, summaries and derived data are CC BY 4.0. Quotation is allowed with attribution to Daylight Desk.",
-    legalDraftMark: "DRAFT (pending human review)",
     legalDraft: "This site is not an investment, financial or crypto service. It has no capital, partnership or sponsorship ties with companies of the same or a similar name. It is free and non-profit; there are no sales or applications. It is not a law firm and gives no legal opinions. It is not a government body. Corrections: daylight.editor@proton.me.",
     aboutLead: "Pressure Monitor’s editorial byline is Daylight Desk. Traditional Chinese pages use the English name as-is; there is no Chinese-language name yet.",
     kicker: "v1 · Recorded official evidence",
@@ -306,7 +299,6 @@ const COPY = {
     events: "events",
     confidence: "confidence",
     records: "records",
-    machineDraft: "machine draft, needs human review",
     jcgDaily: "JCG daily contiguous zone / territorial sea",
     jcgContig: "contiguous-zone ships",
     jcgTerr: "territorial-sea ships",
@@ -338,7 +330,6 @@ const COPY = {
     methodEmpty: "If a v1 cell has no verifiable event, it is empty. The prototype does not invent rows for directions outside v1.",
     methodChinaRecord: "For China→Japan economic and opinion, a verified Chinese government publication of the measure or statement is stored as China's own stated position and, in this prototype, counts toward the cell index. Japan/Taiwan/US cards stay empty unless a matching primary exists. Military facts still require a Japan/Taiwan/US primary to be scored.",
     methodJcgDaily: "The China→Japan military index uses the JCG daily contiguous-zone and territorial-sea series instead of the monthly totals (contiguous-zone day = 1, territorial-sea day = +6). Monthly table events remain listed but are not scored.",
-    methodDraft: "China→Japan seed summaries in all three languages are machine drafts, not sentence-checked. Metadata records “machine draft, needs human review”.",
     methodRecord: "Japan→China and Taiwan→China are out of v1. The matrix has no rows or cells for them, no measures-and-posture views, and no empty placeholders that would imply coverage.",
     methodG7: "Multilateral texts such as a G7 foreign ministers’ joint statement belong to the Japan→China record and are not shown in v1.",
     methodIslands: "The map layer itself carries no island name. English body text uses “Diaoyutai / Senkaku Islands” at first mention and “the islands” thereafter. The legend lists the Japanese and Chinese names. Quotations keep the source’s original wording.",
@@ -403,9 +394,8 @@ function locText(obj) {
 function textOriginLabel(event, field) {
   const origin = (event && event[field + "_origin"]) || {};
   const master = (event && event.master_lang) || COPY_MASTER;
-  if (origin[LANG] === "machine_draft" || (event && event.needs_human_review)) return t("machineDraft");
   if (LANG === master) return t("masterMark");
-  if (origin[LANG] === "translation") return t("translationMark");
+  if (origin[LANG] === "translation" || origin[LANG] === "machine_draft") return t("translationMark");
   return "";
 }
 
@@ -449,8 +439,7 @@ function mountChrome(current) {
         <button type="button" data-lang="en">English</button>
       </div>
     </div>
-    <aside class="legal-draft" aria-label="disclaimer">
-      <p class="draft-mark" data-i18n="legalDraftMark"></p>
+    <aside class="legal-note" aria-label="disclaimer">
       <p data-i18n="legalDraft"></p>
     </aside>
     <nav class="nav">
@@ -491,8 +480,7 @@ function mountChrome(current) {
         <a href="feed.xml">feed.xml</a> ·
         <a href="weekly.xml">weekly.xml</a></p>
       <p data-i18n="govTerms"></p>
-      <aside class="legal-draft" aria-label="disclaimer">
-        <p class="draft-mark" data-i18n="legalDraftMark"></p>
+      <aside class="legal-note" aria-label="disclaimer">
         <p data-i18n="legalDraft"></p>
       </aside>`;
   }
