@@ -20,8 +20,8 @@ function renderMatrix() {
            <div class="v record-v">${t("recordCoverage")}</div>
            <div class="meta">${t("records")} ${n}${t("events")}</div>`
         : `<div class="k">${t("obsLevel")}</div>
-           <div class="v ${obsClass(level)}">${level || 1}</div>
-           <div class="meta">${t("index")} ${cell && cell.index != null ? cell.index : 0} · ${n}${t("events")}</div>
+           <div class="v ${obsClass(level)}">${formatScale(level || 1, OBS_LEVEL_MAX)}</div>
+           <div class="meta">${t("index")} ${formatScale(cell && cell.index != null ? cell.index : 0, INDEX_MAX)} · ${n}${t("events")}</div>
            <div class="fill" style="width:${Math.min(100, (cell && cell.index) || 0)}%"></div>`;
       return `<button type="button" class="cell${record ? " record" : ""}" data-dir="${dir}" data-dom="${dom}" aria-selected="${on}">${inner}</button>`;
     }).join("");
@@ -67,31 +67,88 @@ function renderDetail() {
   const list = eventsFor(DATA, selected.direction, selected.domain);
   const record = isRecordCell(cell);
   const level = cell && cell.observation_level;
+  const heading = `${t("dir_" + selected.direction)} · ${t("domain_" + selected.domain)}`;
   document.getElementById("sel-title").textContent = record
-    ? `${t("dir_" + selected.direction)} · ${t("domain_" + selected.domain)} · ${t("recordView")}`
-    : `${t("dir_" + selected.direction)} · ${t("domain_" + selected.domain)} · ${t("obsLevel")} ${level || 1}`;
+    ? `${heading} · ${t("recordView")}`
+    : heading;
+  const stats = document.getElementById("cell-stats");
+  if (stats) {
+    if (record) {
+      stats.innerHTML = "";
+      stats.hidden = true;
+    } else {
+      const idx = cell && cell.index != null ? cell.index : 0;
+      stats.hidden = false;
+      stats.innerHTML = `
+        <div class="metric">
+          <div class="metric-k">${t("obsLevel")}</div>
+          <div class="metric-row">
+            <span class="metric-v ${obsClass(level)}">${formatScale(level || 1, OBS_LEVEL_MAX)}</span>
+            ${metricHint("obs-hint", t("obsHelp"))}
+          </div>
+        </div>
+        <div class="metric">
+          <div class="metric-k">${t("index")}</div>
+          <div class="metric-row">
+            <span class="metric-v">${formatScale(idx, INDEX_MAX)}</span>
+            ${metricHint("index-hint", t("indexHelp"))}
+          </div>
+        </div>`;
+      bindHintButtons(stats);
+    }
+  }
   const coverage = document.getElementById("coverage");
   if (coverage) {
-    coverage.textContent = record ? t("recordCoverage") : `${t("index")} ${cell && cell.index != null ? cell.index : 0}`;
-    coverage.hidden = false;
+    coverage.textContent = record ? t("recordCoverage") : "";
+    coverage.hidden = !record;
   }
   const trendLabel = document.getElementById("trend-label");
   if (trendLabel) trendLabel.textContent = record ? t("trendRecord") : t("trend");
   const trend = document.getElementById("trend");
   const series = cell ? cell.trend : [];
-  if (record) {
-    const max = Math.max(1, ...series.map((p) => p.event_count || 0));
-    trend.innerHTML = series.map((p) => `<span title="${p.date}: ${p.event_count || 0}" style="height:${((p.event_count || 0) / max) * 100}%"></span>`).join("");
-  } else {
-    const max = Math.max(1, ...series.map((p) => p.index || 0));
-    trend.innerHTML = series.map((p) => `<span title="${p.date}: ${p.index}" style="height:${((p.index || 0) / max) * 100}%"></span>`).join("");
+  const valueOf = (p) => (record ? (p.event_count || 0) : (p.index || 0));
+  const scaleMax = record ? Math.max(1, ...series.map(valueOf)) : INDEX_MAX;
+  const trendMaxEl = document.getElementById("trend-max");
+  if (trendMaxEl) trendMaxEl.textContent = String(scaleMax);
+  const trendStart = document.getElementById("trend-start");
+  const trendEnd = document.getElementById("trend-end");
+  if (trendStart) trendStart.textContent = series.length ? series[0].date : "";
+  if (trendEnd) trendEnd.textContent = series.length ? series[series.length - 1].date : "";
+  const plot = document.getElementById("trend-plot");
+  if (plot) {
+    const first = series.length ? series[0].date : "";
+    const last = series.length ? series[series.length - 1].date : "";
+    const kind = record ? t("trendRecord") : t("trend");
+    plot.setAttribute("role", "img");
+    plot.setAttribute("aria-label", `${kind}. ${first} → ${last}. ${t("heatLegendDir")}. 0–${scaleMax}.`);
   }
+  trend.innerHTML = series.map((p) => {
+    const val = valueOf(p);
+    const h = (val / scaleMax) * 100;
+    return `<span title="${p.date}: ${val}" style="height:${h}%"></span>`;
+  }).join("");
   const heat = document.getElementById("heat");
   const daily = cell ? cell.daily : [];
+  const heatFirst = daily.length ? daily[0].date : "";
+  const heatLast = daily.length ? daily[daily.length - 1].date : "";
+  heat.setAttribute("role", "img");
+  heat.setAttribute("aria-label", `${t("heat")}. ${heatFirst} → ${heatLast}. ${t("heatLegendDir")}.`);
   heat.innerHTML = daily.map((p) => {
-    const v = p.magnitude <= 0 ? 0 : p.magnitude < 5 ? 1 : p.magnitude < 12 ? 2 : p.magnitude < 20 ? 3 : 4;
-    return `<i data-v="${v}" title="${p.date}: ${p.magnitude}"></i>`;
+    const v = heatBucket(p.magnitude);
+    const label = `${p.date}: ${p.magnitude}`;
+    return `<span data-v="${v}" title="${label}" aria-label="${label}"></span>`;
   }).join("");
+  const meta = document.getElementById("heat-meta");
+  if (meta) {
+    const swatches = [0, 1, 2, 3, 4].map((v) =>
+      `<span class="heat-swatch"><span data-v="${v}" aria-hidden="true"></span>${t("heatBucket" + v)}</span>`
+    ).join("");
+    meta.innerHTML = `
+      <div class="heat-legend" aria-label="${t("heat")}">
+        ${swatches}
+      </div>
+      <p class="heat-axis">${heatFirst} → ${heatLast} · ${t("heatLegendDir")}</p>`;
+  }
   renderJcgChart(selected.direction === "china_japan" && selected.domain === "military");
   const recent = document.getElementById("recent");
   if (!list.length) {
@@ -121,19 +178,35 @@ function renderJcgChart(on) {
   block.hidden = false;
   const maxC = Math.max(1, ...series.map((p) => p.contiguous_zone_ships || 0));
   const maxT = Math.max(1, ...series.map((p) => p.territorial_sea_ships || 0));
-  const contig = series.map((p) => {
-    const h = ((p.contiguous_zone_ships || 0) / maxC) * 100;
-    return `<span title="${p.date}: ${p.contiguous_zone_ships} · ${t("islandsTriple")}" style="height:${h}%"></span>`;
-  }).join("");
-  const terr = series.map((p) => {
-    const h = ((p.territorial_sea_ships || 0) / maxT) * 100;
-    return `<span title="${p.date}: ${p.territorial_sea_ships} · ${t("islandsTriple")}" style="height:${h}%"></span>`;
-  }).join("");
+  const first = series[0].date;
+  const last = series[series.length - 1].date;
+  const row = (key, max, extraClass) => {
+    const bars = series.map((p) => {
+      const val = p[key] || 0;
+      const h = (val / max) * 100;
+      return `<span title="${p.date}: ${val}" style="height:${h}%"></span>`;
+    }).join("");
+    return `
+      <div class="chart-frame">
+        <div class="chart-yscale" aria-hidden="true">
+          <span class="chart-max">${max}</span>
+          <span class="chart-base">0</span>
+        </div>
+        <div class="chart-plot jcg-plot ${extraClass || ""}" role="img" aria-label="${t(key === "contiguous_zone_ships" ? "jcgContig" : "jcgTerr")}. ${first} → ${last}. ${t("heatLegendDir")}. 0–${max}.">
+          <div class="jcg-row">${bars}</div>
+        </div>
+        <span></span>
+        <div class="chart-x">
+          <span>${first}</span>
+          <span>${last}</span>
+        </div>
+      </div>`;
+  };
   chart.innerHTML = `
     <div class="jcg-legend">${t("jcgContig")}</div>
-    <div class="jcg-row">${contig}</div>
+    ${row("contiguous_zone_ships", maxC, "")}
     <div class="jcg-legend">${t("jcgTerr")}</div>
-    <div class="jcg-row terr">${terr}</div>`;
+    ${row("territorial_sea_ships", maxT, "terr")}`;
 }
 
 function renderNoticesStrip() {

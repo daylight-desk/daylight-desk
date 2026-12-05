@@ -58,8 +58,41 @@ function obsFromGrade(g) {
   return 1;
 }
 
+const INDEX_MAX = 100;
+const OBS_LEVEL_MAX = 4;
+
+function heatBucket(magnitude) {
+  const m = Number(magnitude);
+  if (!Number.isFinite(m) || m <= 0) return 0;
+  if (m < 5) return 1;
+  if (m < 12) return 2;
+  if (m < 20) return 3;
+  return 4;
+}
+
+function formatScale(value, max) {
+  const sep = LANG === "en" ? "/" : "／";
+  const shown = value == null || value === "" ? "—" : String(value);
+  return `${shown}${sep}${max}`;
+}
+
 function obsLabel(level) {
   return `${t("obsLevel")} ${level}`;
+}
+
+function metricHint(id, text) {
+  return `<button type="button" class="hint-btn" aria-expanded="false" aria-controls="${id}" aria-label="${t("hintLabel")}">?</button><p id="${id}" class="hint" hidden>${text}</p>`;
+}
+
+function bindHintButtons(root) {
+  (root || document).querySelectorAll(".hint-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const hint = document.getElementById(btn.getAttribute("aria-controls"));
+      const open = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", open ? "false" : "true");
+      if (hint) hint.hidden = open;
+    });
+  });
 }
 
 function currentIndicators(events, asOf) {

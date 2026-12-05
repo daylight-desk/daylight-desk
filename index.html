@@ -21,11 +21,28 @@
     <div class="panel">
       <div class="box">
         <h3 id="sel-title" data-i18n="selected"></h3>
+        <div id="cell-stats" class="cell-stats"></div>
         <p id="coverage" class="brand-kicker"></p>
         <div class="k" id="trend-label" data-i18n="trend"></div>
-        <div id="trend" class="trend"></div>
-        <div class="k" data-i18n="heat"></div>
+        <div id="trend-block" class="chart-block">
+          <div class="chart-frame">
+            <div class="chart-yscale" aria-hidden="true">
+              <span id="trend-max" class="chart-max"></span>
+              <span class="chart-base">0</span>
+            </div>
+            <div id="trend-plot" class="chart-plot">
+              <div id="trend" class="trend"></div>
+            </div>
+            <span></span>
+            <div class="chart-x">
+              <span id="trend-start"></span>
+              <span id="trend-end"></span>
+            </div>
+          </div>
+        </div>
+        <div class="k" id="heat-label" data-i18n="heat"></div>
         <div id="heat" class="heat"></div>
+        <div id="heat-meta" class="heat-meta"></div>
         <div id="jcg-block" hidden>
           <div class="k" data-i18n="jcgDaily"></div>
           <div id="jcg-chart" class="jcg-chart"></div>
