@@ -22,8 +22,11 @@ async function boot() {
       return `<div class="card"><h3>${heading}</h3><p>${state}</p>${parsed}</div>`;
     }).join("");
     const published = data.v1_published_events != null ? data.v1_published_events : data.published_events || 0;
+    const lastUpdate = Date.parse(data.collector_success_at);
+    const stale = Date.now() - lastUpdate > 36 * 60 * 60 * 1000;
     document.getElementById("health").innerHTML = `
       <p>${t("updated")}: ${formatSiteStamp(data.collector_success_at)}</p>
+      ${stale ? `<p class="legal-note">${t("staleUpdate")}</p>` : ""}
       <p>${t("asOf")}: ${formatAsOf(data.as_of, data.as_of_timezone)}</p>
       <p>${fillMsg("healthPublished", published)}</p>
       <div class="perspectives">${notes || ""}</div>

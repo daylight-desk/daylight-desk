@@ -28,8 +28,6 @@ async function boot() {
     const chinaSrcs = (event.sources || []).filter((s) => s.role === "china_stated_position");
     const otherSrcs = (event.sources || []).filter((s) => s.role !== "primary" && s.role !== "china_stated_position");
     const p = event.perspectives || {};
-    const titleMark = textOriginLabel(event, "title");
-    const summaryMark = textOriginLabel(event, "summary");
     const recordBits = [];
     if (event.view === "record" || event.score_eligible === false) {
       recordBits.push(`<span class="chip">${t("recordView")}</span>`);
@@ -61,9 +59,7 @@ async function boot() {
     root.innerHTML = `
       <p class="brand-kicker">${t("dir_" + event.direction)} · ${t("domain_" + event.domain)} · ${formatSourceDate(event.occurred_at, event.occurred_at_zone)}</p>
       <h2>${locText(event.title)}</h2>
-      ${titleMark ? `<p class="meta origin-mark">${titleMark}</p>` : ""}
       <p>${locText(event.summary)}</p>
-      ${summaryMark ? `<p class="meta origin-mark">${summaryMark}</p>` : ""}
       <div class="event-chips">${recordBits.join(" ")}${conf}${event.indicator ? `<span class="chip">${indicatorLabel(event.indicator)}</span>` : ""}${levelChip}</div>
       <div class="perspectives">${sideHtml}</div>
       ${rest}

@@ -85,7 +85,7 @@ const COPY = {
     v1Scope: "第1版の対象は中→日と中→台のみです。日→中および台→中は第1版には含まれません。",
     tzSite: "Europe/Zurich",
     methodTz: "サイト上の時刻とビルド時刻はスイス時間（IANA Europe/Zurich。冬時間 CET は +01:00、夏時間 CEST は +02:00）です。情報源の事象日は情報源の暦日のまま残し、必要な場合は情報源の時帯を付します（日本は JST、台湾は UTC+8、米国は ET）。引用は情報源の原文のままです。",
-    methodLead: "本サイト第1版は、中→日と中→台について日本・台湾・米国が公表した内容を記録します。当否は判定しません。日→中と台→中は掲載しません。本文の主言語は日本語で、英訳と繁體は翻訳です。",
+    methodLead: "本サイト第1版は、中→日と中→台について日本・台湾・米国が公表した内容を記録します。当否は判定しません。日→中と台→中は掲載しません。",
     notFound: "このページはありません。",
     updated: "データ更新",
     asOf: "指数基準日",
@@ -107,9 +107,12 @@ const COPY = {
     islandsAlso: "",
     geoLegendNote: "",
     correctionsHeading: "訂正記録",
+    methodHistory: "算出方法と集計範囲の変更履歴",
+    methodInitial: "2026-12-05（Europe/Zurich）：初回公開。中国から台湾・日本への動きを対象に、直近30日間の記録から指数を算出する方式（rolling_30d_v1）を採用しました。初回のため、改定対象となる公表済みの指数はありません。",
+    correctionPolicy: "訂正方針",
+    correctionProcess: "誤りにお気づきの際は、該当ページと箇所を daylight.editor@proton.me までお知らせください。確認できた誤りは訂正します。公表済みの数値を訂正した場合は、訂正日と対象期間を示し、訂正前と訂正後の値を併記します。",
+    staleUpdate: "前回のデータ更新から36時間を超えています。",
     correctionsEntry: "2026-12-05（Europe/Zurich）：地名の表記を改めた。",
-    translationMark: "これは翻訳です",
-    masterMark: "日本語が原文",
     recordKind_multilateral_statement: "多国間声明（記録のみ）",
     usG7: "米国／G7の視点",
     methodFormula: "各セル（方向×領域）について、基準日 t から遡って29日以内に発生した公表記録を集計します。",
@@ -126,7 +129,9 @@ const COPY = {
     methodRecord: "日→中および台→中は第1版の対象外です。「誰が誰に・分野別の動き」に行もセルも出さず、措置・態勢の記録も表示しません。「データなし」のプレースホルダも置きません。",
     methodG7: "G7外相共同声明などの多国間文書は日→中の記録に属するため、第1版では掲載しません。",
     methodIslands: "地図レイヤ自体には島名を書きません。日本語の本文・凡例では「尖閣諸島」とします。他言語の呼称は付けません。初出のあと本文では「当該諸島」とします。引用は情報源の原文のままです。",
-    methodMaster: "日本語が本文の原文です。英語と繁體中文は翻訳で、各事象の title_origin / summary_origin に記録します。引用は翻訳しません。",
+    editionPolicy: "日本語版・繁體中文版・英語版は対等です。各版の記述に食い違いがあれば訂正します。引用は出典の言語のまま掲載します。",
+    automationPolicy: "記録の収集・分類と各言語版の作成には、生成 AI を含む自動化ツールを使っています。誤りが含まれることがあります。数値や引用は、リンク先の一次資料でお確かめください。誤りにお気づきの際は daylight.editor@proton.me までお知らせください。確認できた誤りは訂正します。",
+    automationFooter: "記録の整理や各言語版の作成に、生成 AI を含む自動化ツールを使っています。",
     methodObs: "セル全体の表示は観察レベル1–4です（30日指数 0→1、1–14→2、15–39→3、40以上→4）。避難・警報・警戒といった表現は使いません。",
     noticesLead: "変化の通知は本サイトと RSS のみです。SNS には投稿しません。",
     noticesEmpty: "現在、掲載する通知はありません。",
@@ -235,7 +240,7 @@ const COPY = {
     v1Scope: "第1版僅涵蓋中→日與中→臺。日→中與臺→中不在第1版。",
     tzSite: "Europe/Zurich",
     methodTz: "本站顯示時刻與建置時刻使用瑞士時間（IANA Europe/Zurich；CET 為 +01:00，CEST 為 +02:00）。來源事件日期維持來源曆日，並在需要時標註來源時區（日本 JST、臺灣 UTC+8、美國 ET）。引文保留來源原文。",
-    methodLead: "本站第1版記錄中→日與中→臺方面日本、臺灣與美國所公布的內容，不裁定誰對誰錯。日→中與臺→中不刊登。正文以日文為原文，英文與繁體為譯文。",
+    methodLead: "本站第1版記錄中→日與中→臺方面日本、臺灣與美國所公布的內容，不裁定誰對誰錯。日→中與臺→中不刊登。",
     notFound: "沒有這一頁。",
     updated: "資料更新",
     asOf: "指數基準日",
@@ -257,9 +262,12 @@ const COPY = {
     islandsAlso: "",
     geoLegendNote: "",
     correctionsHeading: "更正紀錄",
+    methodHistory: "計算方法與統計範圍變更紀錄",
+    methodInitial: "2026-12-05（Europe/Zurich）：首次發布。指數涵蓋中國對臺灣及日本的動向，依最近 30 天的紀錄計算（rolling_30d_v1）。這是首次發布，沒有先前公布的指數需要修訂。",
+    correctionPolicy: "更正原則",
+    correctionProcess: "如發現錯誤，請將網頁連結及錯誤所在寄至 daylight.editor@proton.me。經查證確有錯誤時，將予以更正。若更正已公布的數值，會註明更正日期及受影響的期間，並列出原值與更正後的數值。",
+    staleUpdate: "距離上次資料更新已超過 36 小時。",
     correctionsEntry: "2026-12-05（Europe/Zurich）：已修訂地名用語。",
-    translationMark: "這是譯文",
-    masterMark: "日文為原文",
     recordKind_multilateral_statement: "多邊聲明（僅紀錄）",
     usG7: "美國／七大工業國視角",
     methodFormula: "每個方向×領域儲存格，在基準日 t，加總發生日落在 t 當日起算往前29日以內的已公布紀錄。",
@@ -276,7 +284,9 @@ const COPY = {
     methodRecord: "日→中與臺→中不在第1版。「誰對誰・分領域動態」不列出該列或儲存格，也不顯示措施與態勢紀錄，不放「無資料」占位。",
     methodG7: "七大工業國外長聯合聲明等多邊文件屬日→中紀錄，第1版不刊登。",
     methodIslands: "地圖圖層本身不標島名。繁體中文的正文與圖例使用「釣魚臺列嶼」。不另列其他語言稱呼。首次之後正文用「該島群」。引文保留來源原文。",
-    methodMaster: "日文為正文原文。英文與繁體中文為譯文，記在各事件的 title_origin / summary_origin。引文不翻譯。",
+    editionPolicy: "日文、繁體中文與英文三個版本地位相同。各版本的記述如有出入，本站將予以更正。引文保留來源使用的語言。",
+    automationPolicy: "本站使用包括生成式 AI 在內的自動化工具蒐集紀錄、分類並編寫各語言版本，內容可能有誤。請循連結查閱第一手資料，核對數值與引文。如發現錯誤，請來信 daylight.editor@proton.me，經查證確有錯誤時，將予以更正。",
+    automationFooter: "本站使用包括生成式 AI 在內的自動化工具整理紀錄並編寫各語言版本。",
     methodObs: "儲存格整體顯示觀察等級1–4（30日指數 0→1、1–14→2、15–39→3、40以上→4）。不使用疏散、警報、警戒等用語。",
     noticesLead: "變動通知只在本站與 RSS。不在社群媒體發文。",
     noticesEmpty: "目前沒有站內通知。",
@@ -385,7 +395,7 @@ const COPY = {
     v1Scope: "Version 1 covers China→Japan and China→Taiwan only. Japan→China and Taiwan→China are not in version 1.",
     tzSite: "Europe/Zurich",
     methodTz: "Site-facing and build times use Swiss time (IANA Europe/Zurich; CET is +01:00, CEST is +02:00). Event dates from sources keep the source’s calendar date and are labelled with that source’s zone where relevant (Japan JST, Taiwan UTC+8, United States ET). Quotations keep the source’s original wording.",
-    methodLead: "Version 1 records what Japan, Taiwan and the United States published on China→Japan and China→Taiwan. It does not decide who is right. Japan→China and Taiwan→China are not shown. Japanese is the master text; English and Traditional Chinese are translations.",
+    methodLead: "Version 1 records what Japan, Taiwan and the United States published on China→Japan and China→Taiwan. It does not decide who is right. Japan→China and Taiwan→China are not shown.",
     notFound: "This page is not in the v1 site.",
     updated: "Data updated",
     asOf: "Index as of",
@@ -407,9 +417,12 @@ const COPY = {
     islandsAlso: "Also called 尖閣諸島 (Japanese) and 釣魚臺列嶼 (Chinese).",
     geoLegendNote: "Other-language names are listed for comparison and imply no ranking.",
     correctionsHeading: "Corrections log",
+    methodHistory: "Method and coverage history",
+    methodInitial: "2026-12-05 (Europe/Zurich): First public release. The index uses the preceding 30 days of records on developments from China toward Taiwan and Japan (rolling_30d_v1). There were no previously published index values to revise.",
+    correctionPolicy: "Corrections policy",
+    correctionProcess: "To report an error, email daylight.editor@proton.me with the page link and the passage or figure in question. We correct errors after verification. When a published figure is corrected, we give the correction date and the affected period and show both the original and corrected values.",
+    staleUpdate: "More than 36 hours have passed since the last data update.",
     correctionsEntry: "2026-12-05 (Europe/Zurich): Place-name wording was revised.",
-    translationMark: "This is a translation",
-    masterMark: "Japanese is the original",
     recordKind_multilateral_statement: "Multilateral statement (record only)",
     usG7: "US / G7 perspective",
     methodFormula: "For each direction × domain cell, on date t, add the published records whose occurrence date falls in the 30 days up to t.",
@@ -426,7 +439,9 @@ const COPY = {
     methodRecord: "Japan→China and Taiwan→China are out of v1. The matrix has no rows or cells for them, no measures-and-posture views, and no empty placeholders that would imply coverage.",
     methodG7: "Multilateral texts such as a G7 foreign ministers’ joint statement belong to the Japan→China record and are not shown in v1.",
     methodIslands: "The map layer itself carries no island name. English body text uses “Diaoyutai / Senkaku Islands” at first mention and “the islands” thereafter. The legend lists the Japanese and Chinese names. Quotations keep the source’s original wording.",
-    methodMaster: "Japanese is the master text. English and Traditional Chinese are translations, marked on each event as title_origin / summary_origin. Quotes are not translated.",
+    editionPolicy: "The Japanese, Traditional Chinese and English editions have equal standing. We correct discrepancies between editions and quote sources in their original language.",
+    automationPolicy: "We use automated tools, including generative AI, to collect and classify records and prepare each language edition. Errors can occur. Follow the source links to check figures and quotations. Please report errors to daylight.editor@proton.me. We correct errors once verified.",
+    automationFooter: "We use automated tools, including generative AI, to organize records and prepare each language edition.",
     methodObs: "The cell display is observation level 1–4 (30-day index 0→1, 1–14→2, 15–39→3, 40+→4). Evacuation- or warning-style wording is not used.",
     noticesLead: "Notices of change are on this site and via RSS only. We do not post on social media.",
     noticesEmpty: "There are no on-site alerts at this time.",
@@ -487,14 +502,6 @@ function locText(obj) {
   if (!obj) return "";
   if (typeof obj === "string") return obj;
   return obj[LANG] || obj.ja || obj.en || obj["zh-Hant"] || "";
-}
-
-function textOriginLabel(event, field) {
-  const origin = (event && event[field + "_origin"]) || {};
-  const master = (event && event.master_lang) || COPY_MASTER;
-  if (LANG === master) return t("masterMark");
-  if (origin[LANG] === "translation" || origin[LANG] === "machine_draft") return t("translationMark");
-  return "";
 }
 
 function setLang(lang) {
@@ -588,6 +595,7 @@ function mountChrome(current) {
     footer.removeAttribute("data-i18n");
     footer.innerHTML = `
       <p class="copyright" data-i18n="copyright"></p>
+      <p data-i18n="automationFooter"></p>
       <p data-i18n="reuse"></p>
       <p class="downloads"><span data-i18n="downloads"></span>:
         <a href="data/events.json">events.json</a> ·
