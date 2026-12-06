@@ -2,6 +2,17 @@ const COPY_MASTER = "ja";
 
 const COPY = {
   ja: {
+    navHistory: "歴史ページの収録範囲",
+    historyIntro: "日付ごとの収録状況を示します。未収録は、活動がなかったことを示すものではありません。",
+    historyDateUncertain: "日付不確定",
+    historyLegendNote: "「日付不確定」は、記録はあるものの、どの日に該当するかを特定できないことを示します。「対象期間前」は、その日が収録対象期間の開始日より前であることを示します。",
+    historyCovered: "収録あり",
+    historyMissing: "未収録",
+    historyBefore: "対象期間前",
+    historyFrom: "開始日",
+    historyTo: "終了日",
+    historyInvalid: "収録期間内で、開始日から終了日の順に指定してください。",
+    historyLoadError: "収録範囲を読み込めませんでした。",
     brand: "圧力モニター",
     desk: "デイライト・デスク",
     byline: "編集：デイライト・デスク",
@@ -172,6 +183,17 @@ const COPY = {
     httpEvidence: "取得の結果",
   },
   "zh-Hant": {
+    navHistory: "歷史頁面涵蓋範圍",
+    historyIntro: "顯示每日涵蓋狀態。未收錄不代表當天沒有活動。",
+    historyDateUncertain: "日期不確定",
+    historyLegendNote: "「日期不確定」表示有紀錄，但無法確定紀錄屬於哪一天。「涵蓋期前」表示該日早於這組紀錄的涵蓋起日。",
+    historyCovered: "已收錄",
+    historyMissing: "未收錄",
+    historyBefore: "涵蓋期前",
+    historyFrom: "開始日期",
+    historyTo: "結束日期",
+    historyInvalid: "請在涵蓋期間內依先後順序選擇起訖日期。",
+    historyLoadError: "無法載入涵蓋範圍。",
     brand: "壓力監測",
     desk: "Daylight Desk",
     byline: "編輯：Daylight Desk",
@@ -342,6 +364,17 @@ const COPY = {
     httpEvidence: "取得結果",
   },
   en: {
+    navHistory: "Historical page coverage",
+    historyIntro: "Coverage is shown by date. A gap in coverage does not imply that no activity occurred.",
+    historyDateUncertain: "Date uncertain",
+    historyLegendNote: "“Date uncertain” means a record exists, but its date cannot be determined. “Before coverage began” means the day falls before the start of coverage for that series.",
+    historyCovered: "Covered",
+    historyMissing: "Not covered",
+    historyBefore: "Before coverage began",
+    historyFrom: "From",
+    historyTo: "To",
+    historyInvalid: "Choose dates within the archive period, with the start no later than the end.",
+    historyLoadError: "Coverage could not be loaded.",
     brand: "Pressure Monitor",
     desk: "Daylight Desk",
     byline: "Edited by Daylight Desk",
@@ -518,6 +551,7 @@ const STORAGE_KEY = "pm-lang";
 const PAGE_KEYS = {
   index: "navMatrix",
   events: "navEvents",
+  history: "navHistory",
   notices: "navNotices",
   weekly: "navWeekly",
   method: "navMethod",
@@ -598,6 +632,7 @@ function mountChrome(current) {
     <nav class="nav">
       <a href="index.html" data-nav="index" data-i18n="navMatrix"></a>
       <a href="events.html" data-nav="events" data-i18n="navEvents"></a>
+      <a href="history.html" data-nav="history" data-i18n="navHistory"></a>
       <a href="alerts.html" data-nav="notices" data-i18n="navNotices"></a>
       <a href="weekly.html" data-nav="weekly" data-i18n="navWeekly"></a>
       <a href="methodology.html" data-nav="method" data-i18n="navMethod"></a>

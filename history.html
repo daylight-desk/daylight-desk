@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daylight Desk</title>
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/history.css">
+</head>
+<body data-page="history"><div class="wrap">
+  <header id="chrome"></header>
+  <main>
+    <h2 data-i18n="navHistory"></h2>
+    <p data-i18n="historyIntro"></p>
+    <div class="history-filters">
+      <label><span data-i18n="historyFrom"></span><input id="history-from" type="date" min="2026-03-09" max="2026-12-06" value="2026-03-09"></label>
+      <label><span data-i18n="historyTo"></span><input id="history-to" type="date" min="2026-03-09" max="2026-12-06" value="2026-12-06"></label>
+      <button id="history-reset" type="button" data-i18n="reset"></button>
+    </div>
+    <p id="history-error" role="status"></p>
+    <div class="history-key"><span class="covered" data-i18n="historyCovered"></span><span class="not_collected" data-i18n="historyMissing"></span><span class="before_archive" data-i18n="historyBefore"></span><span class="date_uncertain" data-i18n="historyDateUncertain"></span></div>
+    <p data-i18n="historyLegendNote"></p>
+    <div id="history-series" aria-live="polite"></div>
+  </main>
+  <footer class="footer"></footer>
+</div>
+<script src="js/i18n.js"></script><script src="js/common.js"></script><script src="js/history.js"></script>
+</body></html>
