@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collectors.httputil import dump_json
 from collectors.publish import DATA
-from collectors.schema import ISLANDS_EN, ISLANDS_JA, ISLANDS_NEUTRAL, ISLANDS_ZH, MASTER_LANG, TEXT_ORIGIN, event_id
+from collectors.schema import ISLANDS_EN, ISLANDS_JA, ISLANDS_NEUTRAL, ISLANDS_ZH, event_id, without_language_metadata
 from collectors.timeutil import SEED_STAMP, attach_source_zones
 
 NONE = {"status": "none"}
@@ -48,18 +48,14 @@ def persp_found(*, publisher, url, published_at, quote, country=None, china=Fals
 
 
 def event(**kwargs):
+    kwargs = without_language_metadata(kwargs)
     kwargs.setdefault("added_at", SEED_STAMP)
     kwargs.setdefault("updated_at", SEED_STAMP)
     kwargs.setdefault("secondary_sources", [])
     kwargs.setdefault("date_basis", "official_publication")
-    kwargs.setdefault("master_lang", MASTER_LANG)
     kwargs.setdefault("score_eligible", kwargs.get("direction") not in ("japan_china", "taiwan_china"))
     if kwargs.get("direction") in ("japan_china", "taiwan_china"):
         kwargs.setdefault("view", "record")
-    if kwargs.get("title") and "title_origin" not in kwargs:
-        kwargs["title_origin"] = dict(TEXT_ORIGIN)
-    if kwargs.get("summary") and "summary_origin" not in kwargs:
-        kwargs["summary_origin"] = dict(TEXT_ORIGIN)
     persp = kwargs.setdefault("perspectives", {})
     for key in ("japan", "taiwan", "united_states"):
         persp.setdefault(key, dict(NONE))

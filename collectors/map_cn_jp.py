@@ -2,7 +2,7 @@
 
 Inbox rows are not already in our schema (summary_ja / source_url / date).
 Quotations from those rows are machine drafts of the source, not sentence-checked
-verbatim extracts. They are labelled machine_draft.
+verbatim extracts.
 """
 
 from __future__ import annotations
@@ -14,8 +14,6 @@ from collectors.schema import (
     ISLANDS_JA,
     ISLANDS_NEUTRAL,
     ISLANDS_ZH,
-    MASTER_LANG,
-    TEXT_ORIGIN,
     is_china_position_url,
     is_primary_url,
 )
@@ -29,12 +27,6 @@ JCG_TERRITORIAL_DUPES = {
     ("2026-11-09", "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf"),
     ("2026-11-26", "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf"),
     ("2026-11-27", "https://www.kaiho.mlit.go.jp/mission/senkaku/data_R8_11.pdf"),
-}
-
-ORIGIN_MACHINE = {
-    "ja": "machine_draft",
-    "en": "machine_draft",
-    "zh-Hant": "machine_draft",
 }
 
 NONE = {"status": "none"}
@@ -207,9 +199,6 @@ def map_event(raw: dict) -> dict:
         "domain": domain,
         "title": title,
         "summary": summary,
-        "master_lang": MASTER_LANG,
-        "title_origin": dict(ORIGIN_MACHINE),
-        "summary_origin": dict(ORIGIN_MACHINE),
         "needs_human_review": True,
         "assets": {},
         "sources": sources,

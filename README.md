@@ -1,6 +1,6 @@
 # Pressure Monitor
 
-A static, trilingual ledger (日本語 is the master text; 繁體中文 and English are translations) of **recorded official evidence** of military, economic and opinion/information pressure.
+A static ledger in three equal language versions (日本語, 繁體中文 and English) of **recorded official evidence** of military, economic and opinion/information pressure. None is designated as the master text or a translation.
 
 **v1 (MVP)** covers two directions only:
 
@@ -158,7 +158,7 @@ China → Taiwan military also shows eleven indicators (observation level 1–4)
 
 Notices of change are **on this site and via RSS only**. There is no social posting. A weekly summary page is published as `weekly.html` / `weekly.xml`. Readers can turn the RSS feed into email themselves; this site does not send email.
 
-Each event has `master_lang: "ja"` and `title_origin` / `summary_origin` marking English and Traditional Chinese as translations.
+Titles and summaries have three equal language versions. Events, queue records and seed records contain no master-language or translation-origin metadata.
 
 ## Tests
 

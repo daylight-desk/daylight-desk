@@ -12,7 +12,7 @@ from collectors.authority import score_sources
 from collectors.digest import build_notices, build_weekly, week_end_rfc
 from collectors.httputil import dump_json
 from collectors.queue import APPROVED, _load
-from collectors.schema import COPYRIGHT_LINE, CORRECTIONS_CONTACT, EDITORIAL, MASTER_LANG, V1_DIRECTIONS
+from collectors.schema import COPYRIGHT_LINE, CORRECTIONS_CONTACT, EDITORIAL, V1_DIRECTIONS, without_language_metadata
 from collectors.score import FORMULA_VERSION, build_scores, event_observation_level
 from collectors.timeutil import (
     SITE_TZ_NAME,
@@ -62,19 +62,17 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
         event = dict(event)
         event["confidence_score"] = score
         event["confidence"] = label
-        event.setdefault("master_lang", MASTER_LANG)
         event["observation_level"] = event_observation_level(event)
         event = attach_source_zones(rewrite_obj_timestamps(event))
         event.pop("draft_note", None)
         event.pop("needs_human_review", None)
         event = polish_titles(event)
-        accepted.append(event)
+        accepted.append(without_language_metadata(event))
 
     accepted.sort(key=lambda e: (e.get("occurred_at") or "", e.get("id") or ""), reverse=True)
     dates = [e.get("occurred_at") for e in accepted if e.get("occurred_at")]
     payload = {
         "schema_version": 1,
-        "master_lang": MASTER_LANG,
         "publisher": dict(EDITORIAL),
         "copyright": COPYRIGHT_LINE,
         "confidence_policy": "source_priority_v1",

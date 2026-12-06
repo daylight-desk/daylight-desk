@@ -16,7 +16,7 @@ from pathlib import Path
 
 from collectors.map_cn_jp import looks_like_inbox, map_event
 from collectors.queue import append_candidates
-from collectors.schema import DIRECTIONS, DOMAINS, MASTER_LANG, TEXT_ORIGIN
+from collectors.schema import DIRECTIONS, DOMAINS, without_language_metadata
 
 
 class ImportError(ValueError):
@@ -68,15 +68,12 @@ def normalize_imported(item: dict, *, source_name: str) -> dict | None:
         return None
     if not url and not item.get("id"):
         return None
-    out = dict(item)
+    out = without_language_metadata(item)
     out["url"] = url
-    out.setdefault("master_lang", MASTER_LANG)
     if out.get("title"):
         out["title"] = _as_localized(out["title"])
-        out.setdefault("title_origin", dict(TEXT_ORIGIN))
     if out.get("summary"):
         out["summary"] = _as_localized(out["summary"])
-        out.setdefault("summary_origin", dict(TEXT_ORIGIN))
     out.setdefault("score_eligible", direction not in ("japan_china", "taiwan_china"))
     out["needs_review"] = True
     out["import_source"] = source_name

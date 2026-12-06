@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from collectors.schema import MASTER_LANG, TEXT_ORIGIN, event_id, is_china_position_url, is_primary_url
+from collectors.schema import event_id, is_china_position_url, is_primary_url
 from collectors.textutil import clip
 from collectors.timeutil import SEED_STAMP, zone_for_country
 from collectors.titles import STANCE, polish_titles
@@ -149,10 +149,7 @@ def shape_event(cand: dict) -> dict | None:
         "updated_at": SEED_STAMP,
         "secondary_sources": [],
         "date_basis": "official_publication",
-        "master_lang": MASTER_LANG,
         "score_eligible": cand.get("direction") not in ("japan_china", "taiwan_china"),
-        "title_origin": dict(TEXT_ORIGIN),
-        "summary_origin": dict(TEXT_ORIGIN),
         "allow_china_position_record": bool(china),
         "prc_statement": bool(china),
         "collector": cand.get("collector") or cand.get("source_id") or "",

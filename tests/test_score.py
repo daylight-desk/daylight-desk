@@ -133,7 +133,7 @@ class CnJpMapTests(unittest.TestCase):
         self.assertEqual(ev["sources"][0]["role"], "china_stated_position")
         self.assertEqual(ev["perspectives"]["japan"]["status"], "none")
         self.assertEqual(ev["perspectives"]["china_stated_position"]["status"], "found")
-        self.assertEqual(ev["title_origin"]["ja"], "machine_draft")
+        self.assertTrue({"master_lang", "title_origin", "summary_origin"}.isdisjoint(ev))
         self.assertTrue(ev["needs_human_review"])
         self.assertEqual(ev["additional_source_urls"], ["https://www.mofcom.gov.cn/y"])
         self.assertEqual(ev["dimension"], "D3")

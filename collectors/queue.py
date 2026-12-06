@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from collectors.httputil import dump_json
-from collectors.schema import event_id
+from collectors.schema import event_id, without_language_metadata
 from collectors.timeutil import now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +23,9 @@ def _load(path: Path) -> dict:
 
 
 def _save(path: Path, obj: dict) -> None:
+    obj = without_language_metadata(obj)
+    if isinstance(obj.get("items"), list):
+        obj["items"] = [without_language_metadata(item) for item in obj["items"]]
     dump_json(path, obj)
 
 

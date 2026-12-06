@@ -1,6 +1,5 @@
 {
   "schema_version": 1,
-  "master_lang": "ja",
   "publisher": {
     "en": "Daylight Desk",
     "ja": "デイライト・デスク",
@@ -15,7 +14,7 @@
     "china_japan"
   ],
   "timezone": "Europe/Zurich",
-  "updated_at": "2026-12-06T02:24:01+01:00",
+  "updated_at": "2026-12-06T08:17:44+01:00",
   "as_of": "2026-12-05",
   "as_of_timezone": "Europe/Zurich",
   "total": 147,
@@ -82,18 +81,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_maff",
@@ -165,18 +153,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_customs",
@@ -248,18 +225,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -331,18 +297,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_mfa",
@@ -416,18 +371,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "JST",
       "published_at_zone": "JST",
       "confidence_score": 90,
@@ -491,18 +435,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_jso",
@@ -534,17 +467,6 @@
         "ja": "中国外交部報道官は12/3の会見で、日本の「最近の侵害活動・挑発」をめぐり中国が申し入れを行ったと述べた。",
         "en": "The PRC MFA spokesperson stated at the 12/3 press conference that China had",
         "zh-Hant": "中國外交部發言人在12/3記者會上表示，中方已就日本「近期的侵權活動與挑釁」提出交涉。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -672,18 +594,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mnd",
@@ -760,18 +671,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mnd",
@@ -845,18 +745,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "JST",
       "published_at_zone": "JST",
       "confidence_score": 90,
@@ -920,18 +809,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_mfa",
@@ -1003,18 +881,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_jso",
@@ -1087,18 +954,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_tao",
@@ -1129,17 +985,6 @@
         "ja": "中国国防部は12月2日、東部戦区の航空部隊が「近日」東シナ海の関連空域で戦備巡航を実施したと発表した。",
         "en": "The PRC Ministry of National Defense announced on 2 December that Eastern",
         "zh-Hant": "中國國防部12月2日發布，東部戰區航空兵部隊「近日」在東海相關空域實施戰備巡航。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -1272,18 +1117,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -1349,18 +1183,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "JST",
       "published_at_zone": "JST",
       "confidence_score": 90,
@@ -1429,18 +1252,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mnd",
@@ -1517,18 +1329,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mnd",
@@ -1600,18 +1401,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_mfa",
@@ -1688,18 +1478,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -1722,17 +1501,6 @@
         "ja": "中国外交部報道官は12月1日の定例会見で、長崎原爆資料館の南京表記をめぐる質問に、歴史の「歪曲や曖昧化」を許さないと述べた。",
         "en": "The PRC MFA spokesperson stated at the 1 December regular press conference,",
         "zh-Hant": "中國外交部發言人在12月1日例行記者會上，就長崎原爆資料館南京相關表述的提問表示，不容許對歷史「歪曲或模糊化」。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -1857,18 +1625,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "JST",
       "published_at_zone": "JST",
       "confidence_score": 90,
@@ -1938,18 +1695,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "JST",
       "published_at_zone": "JST",
       "confidence_score": 90,
@@ -1972,17 +1718,6 @@
         "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-30）",
         "en": "Japan's Joint Staff reported that on 30 November one Y-9 intelligence-gathering",
         "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-30）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -2064,17 +1799,6 @@
         "ja": "中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。",
         "en": "PRC Ministry of Commerce and General Administration of Customs Announcement No.",
         "zh-Hant": "中國商務部、海關總署以第63號公告，自12月29日起對特定規格的足式機器人、關節及相關軟體、技術實施出口管制。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -2158,17 +1882,6 @@
         "ja": "中国商務部は公告2026年第62号で、日本を含む4か国産PPSへの反ダンピング措置を2026年12月1日から5年間継続すると決定した。",
         "en": "PRC Ministry of Commerce Announcement No.",
         "zh-Hant": "中國商務部以2026年第62號公告決定，對包括日本在內4國產PPS的反傾銷措施自2026年12月1日起繼續實施5年。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -2300,18 +2013,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_jcg",
@@ -2385,18 +2087,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -2468,18 +2159,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -2551,18 +2231,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_mfa",
@@ -2639,18 +2308,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -2673,17 +2331,6 @@
         "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-28）",
         "en": "A Japan Joint Staff release records a separate flight on 28 November.",
         "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-28）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -2807,18 +2454,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_jso",
@@ -2896,18 +2532,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_jcg",
@@ -2986,18 +2611,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -3020,17 +2634,6 @@
         "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-27）",
         "en": "Japan's Joint Staff announced that presumed PRC unmanned aircraft",
         "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-27）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -3152,18 +2755,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_jso",
@@ -3195,17 +2787,6 @@
         "ja": "中国外交部は11/26、日本船舶が当該諸島の領海に侵入したと主張し、厳正な申し入れを行ったと述べた。",
         "en": "The PRC MFA stated on 11/26 that a Japanese vessel had entered the territorial sea of the islands and that it had lodged solemn representations.",
         "zh-Hant": "中國外交部11/26表示，日本船舶侵入該島群領海，中方已提出嚴正交涉。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -3287,17 +2868,6 @@
         "en": "On November 26, the PRC MFA spokesperson stated that Japanese vessels had entered Chinese territorial waters near the islands and that China had lodged solemn representations.",
         "zh-Hant": "中國外交部發言人11月26日表示，日方船隻在該島群周邊侵入中國領海，中方已提出「嚴正交涉」。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -3378,17 +2948,6 @@
         "en": "At its November 26 regular press conference,",
         "zh-Hant": "中國國防部發言人在11月26日例行記者會上批評日本的防衛研究及對菲律賓支援，並稱日本升高南海緊張。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -3468,17 +3027,6 @@
         "ja": "Joint Staff, Ministry of Defense of Japan（2026-11-26）",
         "en": "Japan's Joint Staff reported that around 09:00 on 11/26,",
         "zh-Hant": "Joint Staff, Ministry of Defense of Japan（2026-11-26）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -3565,17 +3113,6 @@
         "ja": "中国海警局報道官は、日本漁船が木曜日に当該諸島の領海へ入り、中国海警船が警告・退去措置を取ったと述べた。",
         "en": "A China Coast Guard spokesperson stated that a Japanese fishing boat entered the territorial sea of the islands on Thursday and that its vessels warned it and drove it away.",
         "zh-Hant": "中國海警局發言人表示，日本漁船於週四進入該島群領海，中國海警船採取警告、驅離措施。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -3703,18 +3240,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_mfa",
@@ -3786,18 +3312,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_jso",
@@ -3829,17 +3344,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-25）",
         "en": "According to the Japan Joint Staff,",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-25）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -3921,17 +3425,6 @@
         "en": "According to the Japan Joint Staff,",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-25）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -4011,17 +3504,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-24）",
         "en": "According to the Japan Joint Staff,",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-24）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -4160,18 +3642,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -4194,17 +3665,6 @@
         "ja": "中国外交部は11月20日の定例会見で、台湾問題に関して日本に対する要求を述べた。",
         "en": "At its November 20 regular press conference,",
         "zh-Hant": "中國外交部於11月20日例行記者會上，就臺灣問題向日本提出要求。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -4330,18 +3790,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mofa",
@@ -4413,18 +3862,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_mfa",
@@ -4455,17 +3893,6 @@
         "ja": "中国外交部報道官は11月19日の会見で、APECでの日本の首相との首脳会談について問われ、中国・日本関係に対する立場は明確と述べた。",
         "en": "PRC MFA spokesperson stated at the 19 November press conference,",
         "zh-Hant": "中國外交部發言人在11月19日記者會上被問及APEC期間是否與日本首相舉行領袖會談時表示，中方對中日關係的立場是明確的。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -4546,17 +3973,6 @@
         "ja": "11月19日、中国軍のTB-001 1機が東シナ海上を男女群島南西沖まで飛行後、沖縄本島沖を通過し、航空自衛隊南西航空方面隊の戦闘機が緊急発進した。",
         "en": "On 19 November,",
         "zh-Hant": "11月19日，中國軍方1架TB-001無人機在東海上空飛至男女群島西南外海後，通過沖繩本島外海，日本航空自衛隊西南航空方面隊戰鬥機緊急升空應對。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -4679,18 +4095,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -4721,17 +4126,6 @@
         "ja": "中国商務部公告49–51号（10月19日公表）による無人機関連品目、シールド掘進機等の品目、浚渫船関連品目の輸出管理が11月18日から実施された。",
         "en": "Export controls under PRC Ministry of Commerce Announcements 49–51,",
         "zh-Hant": "中國商務部公告49–51號（10月19日公布）對無人機相關物項、盾構機等物項及挖泥船相關物項的出口管制，自11月18日起實施。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -4858,18 +4252,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_tao",
@@ -4900,17 +4283,6 @@
         "ja": "中国外交部報道官は11月16日の定例会見で、化学兵器禁止条約および両国間覚書上の責任・義務を果たし、遺棄化学兵器を除去するよう日本に求めると述べた。",
         "en": "PRC MFA spokesperson stated at the 16 November regular press conference that",
         "zh-Hant": "中國外交部發言人在11月16日例行記者會上表示，要求日本履行《禁止化學武器公約》及兩國備忘錄規定的責任與義務，清除遺棄化學武器。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -4995,17 +4367,6 @@
         "en": "On 16 November,",
         "zh-Hant": "11月16日，中國軍方1架Y-9情報蒐集機在東海上空自男女群島南方外海至奄美大島西北外海間往返飛行，日本航空自衛隊戰鬥機緊急升空應對。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -5085,17 +4446,6 @@
         "ja": "11月16日、海上自衛隊は久米島西約60kmで北進する中国海軍のルーヤンⅢ級ミサイル駆逐艦（艦番号121）とフチ級補給艦（艦番号890）の計2隻を確認した。",
         "en": "On 16 November,",
         "zh-Hant": "11月16日，日本海上自衛隊在久米島以西約60km確認中國海軍旅洋Ⅲ級飛彈驅逐艦（舷號121）與福池級補給艦（舷號890）共2艘北上航行。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -5222,18 +4572,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -5297,18 +4636,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -5339,17 +4667,6 @@
         "ja": "中国国防部報道官は11月13日、日本の「再軍事化」等を批判し、国際社会に対抗措置を呼びかけると述べた。",
         "en": "PRC Ministry of National Defense spokesperson stated on 13 November that Japan",
         "zh-Hant": "中國國防部發言人於11月13日表示，批評日本的「再軍事化」等動向，並呼籲國際社會採取反制措施。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -5480,18 +4797,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -5560,18 +4866,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -5594,17 +4889,6 @@
         "ja": "中国外交部報道官は11/12、東京裁判判決78周年に関する質問に対し、日本の防衛政策を「再軍事化」と評し、国際社会に共同で反対するよう呼びかけた。",
         "en": "PRC MFA spokesperson stated on 12 November,",
         "zh-Hant": "中國外交部發言人於11/12就東京審判判決78週年的提問表示，日本的防衛政策屬於「再軍事化」，並呼籲國際社會共同反對。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -5692,17 +4976,6 @@
         "en": "Japan's Joint Staff announced on 17 November that one presumed PRC",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -5782,17 +5055,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
         "en": "Japan's Joint Staff reported that around 16:00 on 12 November a PRC Navy Luyang",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -5875,17 +5137,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-12）",
         "en": "Japan's Joint Staff reported that on 12 November a presumed Chinese UAV passed",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-12）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -6006,18 +5257,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -6040,17 +5280,6 @@
         "ja": "中国外交部報道官は11/11の定例会見で、APEC開催国として責務を果たす意向と、中日関係について中国側は何度も立場を明らかにしていると述べた。",
         "en": "PRC MFA spokesperson stated at the 11 November regular press conference that",
         "zh-Hant": "中國外交部發言人於11/11例行記者會表示，將履行APEC主辦國的責任，並稱中方已多次就中日關係表明立場。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -6132,17 +5361,6 @@
         "en": "PRC Embassy in Japan spokesperson stated on 11 November,",
         "zh-Hant": "中國駐日本大使館發言人於11/11就11/10第2次開庭的提問表示，要求日方依法嚴懲、徹底調查糾正並作出負責任的說明。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -6222,17 +5440,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-11）",
         "en": "Japan's Joint Staff reported that on 11 November one PRC military BZK-005",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-11）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -6355,18 +5562,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_tao",
@@ -6397,17 +5593,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-10）",
         "en": "Japan's Joint Staff reported that on the afternoon of 10 November one PRC",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-10）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -6542,17 +5727,6 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "ET",
       "published_at_zone": "ET",
       "confidence_score": 90,
@@ -6575,17 +5749,6 @@
         "ja": "中国商務部・海関総署は11/9の公告第58号で、2025年の輸出管理公告55–58号・61–62号の停止を11/11–2027/1/10まで継続するとした。",
         "en": "PRC Ministry of Commerce and customs Announcement No.",
         "zh-Hant": "中國商務部與海關總署於11/9發布公告第58號，將2025年出口管制公告55–58號、61–62號的暫停實施延續至11/11–2027/1/10。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -6710,18 +5873,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -6785,18 +5937,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -6868,18 +6009,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mofa",
@@ -6950,19 +6080,8 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": false,
       "view": "record",
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -7026,18 +6145,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_tao",
@@ -7111,18 +6219,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -7145,17 +6242,6 @@
         "ja": "中国外交部報道官は11/6の会見で、日中関係の困難は日本側の責任とし、台湾関連発言の是正と歴史問題への正しい態度を求めると述べた。",
         "en": "PRC MFA spokesperson stated at the 6 November press conference that Japan is",
         "zh-Hant": "中國外交部發言人於11/6記者會表示，中日關係的困難責任在日方，並要求日方糾正涉台言論、以正確態度對待歷史問題。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -7241,17 +6327,6 @@
         "ja": "中国商務部は11月6日付の公告2026年第56号で、EUおよび日本原産の輸入ENBに対する反ダンピング調査の開始を公告した。",
         "en": "In Announcement No. 56 of 2026 dated November 6,",
         "zh-Hant": "中國商務部於11月6日以公告2026年第56號，公告對原產於歐盟及日本的進口ENB展開反傾銷調查。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -7349,17 +6424,6 @@
         "ja": "中国の全国人民代表大会常務委員会は2026年11月6日に「反跨境腐敗法」を可決した（中国人大網掲載の法律本文）。",
         "en": "The PRC NPC Standing Committee passed the Anti-Cross-Border Corruption Law on 6",
         "zh-Hant": "中國全國人大常委會於2026年11月6日通過《反跨境腐敗法》（中國人大網刊載法律全文）。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -7490,18 +6554,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -7532,17 +6585,6 @@
         "ja": "中国外交部報道官は11月5日の会見で、日本の安保三文書改定や防衛力整備を「再軍事化」と批判し、国際社会に「共同で押し返す」よう呼びかけた。",
         "en": "At the November 5 press conference,",
         "zh-Hant": "中國外交部發言人於11月5日記者會上批評日本修訂安保三文件及整備防衛力為「再軍事化」，並呼籲國際社會「共同反制」。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -7624,17 +6666,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-05）",
         "en": "A document published by Japan's Joint Staff on 9 November reports a TB-001",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-05）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -7759,18 +6790,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -7801,17 +6821,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-04）",
         "en": "Japan's Joint Staff reported that at about 21:00 JST on November 4 one PLA Navy",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-04）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -7933,18 +6942,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -8016,18 +7014,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_tao",
@@ -8058,17 +7045,6 @@
         "ja": "防衛省は、11月2日に中国軍のWZ-7無人機2機が東シナ海から沖縄本島と宮古島の間を通過して太平洋に入り、航空自衛隊の戦闘機が緊急発進したと公表した。",
         "en": "Japan's Ministry of Defense reported that on November 2 two PLA WZ-7 unmanned",
         "zh-Hant": "日本防衛省公布，11月2日中國軍WZ-7無人機2架自東海通過沖繩本島與宮古島之間進入太平洋，航空自衛隊戰鬥機緊急升空應對。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -8149,17 +7125,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-02）",
         "en": "Japan's Joint Staff reported that around 1 a.m.",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-02）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -8281,18 +7246,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -8323,17 +7277,6 @@
         "ja": "中国国防部は11月1日付の動画で、日本のテレビドラマVIVANT第2季が歴史を歪曲し日本の侵略史を洗白しようとしていると批判した。",
         "en": "In a video dated November 1,",
         "zh-Hant": "中國國防部於11月1日發布的影片中，批評日本電視劇VIVANT第2季歪曲歷史、企圖洗白日本侵略史。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -8415,17 +7358,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-11-01）",
         "en": "Japan's Joint Staff reported that around noon JST on November 1,",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-11-01）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -8553,18 +7485,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "JST",
       "published_at_zone": "JST",
       "confidence_score": 90,
@@ -8587,17 +7508,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-10-31）",
         "en": "Japan's Joint Staff reported that Jiangkai II-class frigate 532 sailed",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-31）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -8678,17 +7588,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-10-31）",
         "en": "Japan's Joint Staff reported that on the afternoon of October 31 one presumed",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-31）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -8813,18 +7712,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -8907,18 +7795,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "UTC+8",
       "published_at_zone": "UTC+8",
       "confidence_score": 90,
@@ -8982,18 +7859,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_cga",
@@ -9024,17 +7890,6 @@
         "ja": "中国外交部報道官は10月29日の会見で、日米の安全保障協力は地域の平和を損なってはならないと述べ、日本の文化製品を通じて中国を中傷する勢力があると述べた。",
         "en": "At the October 29 press conference,",
         "zh-Hant": "中國外交部發言人在10月29日記者會上表示，日美安全合作不應損害地區和平，並稱有勢力透過日本文化產品抹黑中國。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -9118,17 +7973,6 @@
         "ja": "中国国防部報道官は10月29日、日本の軍事活動を「地域安全保障への現実の脅威」と表現し、台湾をめぐる「軍事的挑発」には「耐え難い代償」を払うことになると述べた。",
         "en": "On October 29,",
         "zh-Hant": "中國國防部發言人10月29日表示，日本的軍事活動是「對地區安全的現實威脅」，並稱在台灣問題上進行「軍事挑釁」將付出「難以承受的代價」。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -9214,17 +8058,6 @@
         "en": "Japan's Joint Staff reported that around 14:00 on October 29 one Dongdiao-class",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-29）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -9306,17 +8139,6 @@
         "en": "Japan's Joint Staff reported that on October 29 one TB-001",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-29）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -9396,17 +8218,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-10-28）",
         "en": "Japan's Joint Staff reported that on October 28 one BZK-005 reconnaissance",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-28）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -9528,18 +8339,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_tao",
@@ -9616,18 +8416,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_jcg",
@@ -9660,17 +8449,6 @@
         "ja": "中国外交部報道官は10月27日の定例会見で、日本の「右翼勢力」が東京裁判判決に抗い侵略を否定・美化していると述べ、国際社会に共同で反対するよう呼びかけた。",
         "en": "At the October 27 regular press conference,",
         "zh-Hant": "中國外交部發言人在10月27日例行記者會上表示，日本「右翼勢力」抗拒東京審判判決並否認、美化侵略，呼籲國際社會共同反對。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -9753,17 +8531,6 @@
         "en": "According to the Japan Joint Staff,",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -9843,17 +8610,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
         "en": "Japan's Joint Staff reported that around 10:00 on October 27,",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -9935,17 +8691,6 @@
         "en": "Japan's Joint Staff reported that on October 27 Luyang III-class destroyer 117",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -10025,17 +8770,6 @@
         "ja": "Japan Joint Staff, Ministry of Defense（2026-10-27）",
         "en": "Japan's Joint Staff reported that on October 27 Renhai-class destroyer 102 and",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -10117,17 +8851,6 @@
         "en": "Japan's Joint Staff reported that on October 27 one PLA Y-9",
         "zh-Hant": "Japan Joint Staff, Ministry of Defense（2026-10-27）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -10207,17 +8930,6 @@
         "ja": "中国外交部報道官は10月26日の定例会見で、日本の元首相への弔意を示し、日中四つの政治文書に言及して現政権に自己反省を求めたと述べた。",
         "en": "At the October 26 regular press conference,",
         "zh-Hant": "中國外交部發言人在10月26日例行記者會上對日本前首相逝世表示哀悼，並提及中日四個政治文件，要求現政府自我反省。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -10339,18 +9051,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_tao",
@@ -10381,17 +9082,6 @@
         "ja": "中国外交部報道官は10月21日の会見で「中国は法令に従い日本に輸出管理を実施している」と述べ、",
         "en": "PRC MFA spokesperson stated at the October 21 press conference that China",
         "zh-Hant": "中國外交部發言人於10月21日記者會表示「中國依法依規對日本實施出口管制」，並說明其目的在於阻止日本再軍事化及擁有核武器的企圖。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -10474,17 +9164,6 @@
         "ja": "Japan Ministry of Defense Joint Staff（2026-10-21）",
         "en": "Japan's Joint Staff announced on October 21 that one Y-9 intelligence aircraft",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-21）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -10570,17 +9249,6 @@
         "en": "Japan's Joint Staff announced on October 20 that one Y-9 patrol aircraft passed",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-20）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -10665,17 +9333,6 @@
         "en": "PRC MFA spokesperson stated at the October 19 regular press conference that",
         "zh-Hant": "中國外交部發言人於10月19日例行記者會表示，對日方涉靖國神社的舉動「堅決反對、強烈譴責」，並稱已向日方提出「嚴正交涉和強烈抗議」。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -10758,17 +9415,6 @@
         "en": "Japan's Joint Staff announced that a Jiangkai II-class frigate (hull number 532)",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-19）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -10849,17 +9495,6 @@
         "en": "Japan's Joint Staff announced on October 19 that one BZK-005 drone and one Y-9",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-19）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -10939,17 +9574,6 @@
         "ja": "中国商務部・海関総署は10月19日付の公告第52号を同日施行し、両用品目の疑いがある輸出貨物への税関照会と7営業日以内の資料提出、照会中の通関保留を定めた。",
         "en": "PRC Ministry of Commerce and customs authority issued Notice No.52 on October",
         "zh-Hant": "中國商務部、海關總署於10月19日發布並同日施行公告第52號，規定海關可對疑似兩用物項的出口貨物提出質疑、出口者須於7個工作日內提交資料，質疑期間貨物不予放行。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -11033,17 +9657,6 @@
         "en": "PRC Ministry of Commerce and other bodies published Notice No.51 dated October",
         "zh-Hant": "中國商務部等於10月19日以公告第51號公布調整挖泥船用泵、耙頭、絞刀頭等的出口管制。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -11125,17 +9738,6 @@
         "ja": "中国商務部等は10月19日、公告第50号でトンネル掘進機・部品、歩行式掘削機、高地用吹付機等を輸出管理の対象に含め、11月18日施行とした。",
         "en": "PRC Ministry of Commerce and other bodies issued Notice No.50 on October 19,",
         "zh-Hant": "中國商務部等於10月19日以公告第50號將隧道掘進機及零組件、步履式挖掘機、高原用噴射機等納入出口管制對象，定於11月18日施行。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -11220,17 +9822,6 @@
         "en": "PRC Ministry of Commerce and other bodies issued Notice No.49 on October 19,",
         "zh-Hant": "中國商務部等於10月19日以公告第49號調整特定無人機、零組件、軟體及相關技術等的出口管制，定於11月18日施行。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -11314,17 +9905,6 @@
         "en": "PRC Embassy in Japan spokesperson on 10/17 strongly condemned the prime",
         "zh-Hant": "中國駐日大使館發言人於10/17強烈譴責首相向靖國神社供奉祭品及閣員、議員參拜，要求與軍國主義切割並反省侵略歷史。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -11405,17 +9985,6 @@
         "ja": "Japan Ministry of Defense Joint Staff（2026-10-17）",
         "en": "Japan's Joint Staff announced that two Dongdiao-class intelligence-gathering",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-17）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -11501,17 +10070,6 @@
         "en": "PRC MFA spokesperson stated at the 16 October regular press conference that",
         "zh-Hant": "中國外交部發言人在10月16日例行記者會上主張日方有「擁有核武器的野心」,並要求日方遵守戰後國際秩序與防擴散義務。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -11591,17 +10149,6 @@
         "ja": "Japan Ministry of Defense Joint Staff（2026-10-16）",
         "en": "Japan's Joint Staff announced that three PLA Navy ships",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-16）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -11684,17 +10231,6 @@
         "ja": "中国商務部は10/16付でNo.48を公表し、人工知能・バイオ医薬・太陽光の40技術を対象とする技術輸出管理改定案と暫定登録を示し、",
         "en": "PRC Ministry of Commerce published Notice No.48 dated 10/16,",
         "zh-Hant": "中國商務部於10/16發布No.48，提出以人工智慧、生物醫藥、太陽能等40項技術為對象的技術出口管理修訂案及暫行登記，並說明不針對特定國家。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -11780,17 +10316,6 @@
         "en": "PRC MFA spokesperson stated at the 15 October regular press conference,",
         "zh-Hant": "中國外交部發言人在10月15日例行記者會上提及靖國神社合祀決定的相關紀錄,表示「良知何在」,並要求日方與軍國主義的過去決裂。"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -11870,17 +10395,6 @@
         "ja": "Japan Ministry of Defense Joint Staff（2026-10-15）",
         "en": "Japan's Joint Staff reported that on the afternoon of 15 October one Y-9",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-15）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -12003,18 +10517,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": true,
       "prc_statement": true,
       "collector": "china_tao",
@@ -12045,17 +10548,6 @@
         "ja": "中国外交部報道官は10月14日の定例会見で、日本側の立場伝達に関する質問に「反ファシズム戦争の勝利の成果は尊重され、維持されるべき」と述べた。",
         "en": "PRC MFA spokesperson stated at the 14 October regular press conference,",
         "zh-Hant": "中國外交部發言人在10月14日例行記者會上,就日方表明立場的提問表示「反法西斯戰爭的勝利成果應受到尊重和維護」。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -12136,17 +10628,6 @@
         "ja": "Japan Ministry of Defense Joint Staff（2026-10-14）",
         "en": "Japan's Joint Staff reported a vessel group including the Liaoning about 250km",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-14）"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -12231,17 +10712,6 @@
         "en": "Japan's Joint Staff reported that on 14 October one presumed Chinese unmanned",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-14）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -12322,17 +10792,6 @@
         "en": "Japan's Joint Staff published a release labelled as 10/13 air activity",
         "zh-Hant": "Japan Ministry of Defense Joint Staff（2026-10-13）"
       },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
       "assets": {},
       "sources": [
         {
@@ -12412,17 +10871,6 @@
         "ja": "中国商務部は10月13日付で民用航空分野の両用品目輸出証明書管理案の意見募集を掲載した。締切は2026-11-13。",
         "en": "PRC Ministry of Commerce posted on 13 October a draft for managing export",
         "zh-Hant": "中國商務部於10月13日公布民用航空領域兩用物項出口證明書管理草案並徵求意見,截止日為2026-11-13。"
-      },
-      "master_lang": "ja",
-      "title_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
-      },
-      "summary_origin": {
-        "ja": "machine_draft",
-        "en": "machine_draft",
-        "zh-Hant": "machine_draft"
       },
       "assets": {},
       "sources": [
@@ -12553,18 +11001,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "occurred_at_zone": "JST",
       "published_at_zone": "JST",
       "confidence_score": 90,
@@ -12628,18 +11065,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mofa",
@@ -12711,18 +11137,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mofa",
@@ -12794,18 +11209,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mofa",
@@ -12877,18 +11281,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "taiwan_mof",
@@ -12960,18 +11353,7 @@
       "updated_at": "2026-12-05T00:00:00+01:00",
       "secondary_sources": [],
       "date_basis": "official_publication",
-      "master_lang": "ja",
       "score_eligible": true,
-      "title_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
-      "summary_origin": {
-        "ja": "master",
-        "en": "translation",
-        "zh-Hant": "translation"
-      },
       "allow_china_position_record": false,
       "prc_statement": false,
       "collector": "japan_maff",

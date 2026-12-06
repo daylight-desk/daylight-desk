@@ -13,8 +13,12 @@ DOMAINS = ("military", "economic", "opinion")
 SOURCE_COUNTRIES = ("japan", "taiwan", "united_states")
 # Internal magnitude buckets only. UI shows observation levels 1–4, never alert/evacuation wording.
 GRADES = ("normal", "elevated", "alert")
-MASTER_LANG = "ja"
-TEXT_ORIGIN = {"ja": "master", "en": "translation", "zh-Hant": "translation"}
+LANGUAGE_METADATA_FIELDS = frozenset({"master_lang", "title_origin", "summary_origin"})
+
+
+def without_language_metadata(record: dict) -> dict:
+    """Keep all event fields except the retired language-provenance metadata."""
+    return {key: value for key, value in record.items() if key not in LANGUAGE_METADATA_FIELDS}
 
 # Editorial byline. No Chinese-language name yet — zh-Hant uses the English form.
 EDITORIAL = {
