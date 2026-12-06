@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "publication_timezone": "Europe/Zurich",
+  "releases": [
+    {
+      "published_on": "2026-12-06",
+      "commit": "5cf1adfe98391363254d467d3063e57451a69b51",
+      "data_as_of": "2026-12-05",
+      "changes": [
+        "releaseChangeCorrections",
+        "releaseChangeEditions",
+        "releaseChangeMetadata",
+        "releaseChangeStaleNotice",
+        "releaseChangeMethodHistory"
+      ]
+    }
+  ]
+}

@@ -15,6 +15,44 @@ Editorial byline: **Daylight Desk** (日本語：デイライト・デスク). T
 
 **Licenses:** code is [MIT](LICENSE) (copyright holder Daylight Desk, 2026). Articles, summaries and derived data are [CC BY 4.0](LICENSE-CONTENT). Do not add analytics.
 
+## Publication records and fixed downloads
+
+The About page renders `releases.json`, the single list of verified publications.
+Reader-facing labels and change descriptions live in all three packs in
+`js/i18n.js`; each record refers to those description keys. This is publication
+history, not a commit log. The first entry records the verified publication of
+`5cf1adfe98391363254d467d3063e57451a69b51` on 2026-12-06 (Europe/Zurich),
+with data referenced to 2026-12-05. It makes no claim about the publication dates
+of other commits. The existing method and corrections histories remain separate.
+
+For each future actual publication, retain the preceding records and append one
+record after the deployed full commit and publication date have been verified.
+Include `published_on` (Europe/Zurich calendar date), the full 40-character `commit`,
+`data_as_of` from that version's generated scores, and `changes` keys describing
+substantive differences from the preceding recorded publication in all three
+language packs. Keep records in publication order, oldest first. These
+descriptions are part of each historical record: retain keys used by older entries
+and add new keys for later changes rather than rewriting those descriptions. The
+displayed identifier is the publication date plus the first seven commit characters; the
+full SHA resolves any ambiguity and pins both the commit link and ZIP download.
+Two actual publications on the same day have separate commit identifiers. Do not
+create a version for an unchanged tree, infer deployment from a commit alone, or
+replace earlier records with a rolling description of the latest version.
+
+A publication is recorded in a subsequent reviewed site update. Its record refers
+to the already published commit, never to the commit containing its own record.
+This avoids self-referential hashes. There may therefore be a gap between a site
+publication and its entry in the ledger; neither the last entry nor an archived
+copy of this ledger is labelled as the current or latest site. Every snapshot
+preserves its own files and the history available at that time. Review and publish
+ledger updates through the existing approved process; these instructions add no
+automation, tags, release objects or changes to publication permissions.
+
+The ZIP is the repository tree at the full fixed SHA, including code and collected
+data. It does not include later corrections or the repository's full Git history.
+Serve its extracted root with a normal static HTTP server to view it; opening an
+HTML file directly is insufficient for JSON loading.
+
 ## Architecture
 
 No backend. A collector writes JSON; the browser reads JSON.

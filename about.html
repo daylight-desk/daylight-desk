@@ -23,6 +23,13 @@
       </aside>
       <h3 data-i18n="methodHistory"></h3>
       <p data-i18n="methodInitial"></p>
+      <section aria-labelledby="release-heading">
+        <h3 id="release-heading" data-i18n="releaseHistory"></h3>
+        <p data-i18n="releaseLead"></p>
+        <p data-i18n="releaseSnapshotNote"></p>
+        <div id="release-records" aria-live="polite"><p data-i18n="releaseLoading"></p></div>
+        <p><a href="releases.json" data-i18n="releaseLedger"></a></p>
+      </section>
       <h3 data-i18n="correctionPolicy"></h3>
       <p data-i18n="correctionProcess"></p>
       <h3 data-i18n="correctionsHeading"></h3>
@@ -33,5 +40,6 @@
   <script src="js/i18n.js"></script>
   <script src="js/common.js"></script>
   <script>mountChrome("about");</script>
+  <script src="js/about.js"></script>
 </body>
 </html>
