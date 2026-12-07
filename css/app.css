@@ -383,3 +383,5 @@ td .chip { white-space: nowrap; margin-top: 4px; }
 @media (max-width: 600px) {
   .update-times > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }
+
+.update-times > div[hidden] { display: none; }

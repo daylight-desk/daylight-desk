@@ -241,10 +241,11 @@ function renderUpdateTimes() {
   };
   putTime("data-updated-at", UpdateTimes.instant(DATA.updated_at), t("dataUnknown"));
   const now = Date.now();
-  const next = UpdateTimes.nextPlanned(DATA, now);
+  const next = stateKey === "dataReady" ? UpdateTimes.nextPlanned(DATA, now) : null;
+  document.getElementById("next-planned-row").hidden = next === null;
   putTime("next-planned-update", next, t("nextUnscheduled"));
   if (next !== null) {
-    // Expiry only changes this label; it never collects or reloads data.
+    // Expiry only updates this row; it never collects or reloads data.
     planExpiryTimer = setTimeout(renderUpdateTimes, Math.min(next - now + 1, 2147483000));
   }
 }
@@ -266,6 +267,7 @@ function renderStatus() {
   status.classList.toggle("load-error", stateKey === "dataFailed" || stateKey === "dataRetained");
   document.getElementById("reload-data").disabled = loading;
   document.getElementById("dashboard").setAttribute("aria-busy", String(loading));
+  if (DATA) renderUpdateTimes();
 }
 
 async function reloadData() {

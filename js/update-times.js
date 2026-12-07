@@ -17,13 +17,22 @@ const UpdateTimes = (() => {
     const ms = instant(data.next_planned_update_at);
     return ms !== null && ms > now ? ms : null;
   }
-  function format(ms, lang) {
-    const locale = lang === "ja" ? "ja-JP" : lang === "zh-Hant" ? "zh-Hant" : "en-GB";
-    return new Intl.DateTimeFormat(locale, {
-      timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit",
-      hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",
-      timeZoneName: "shortOffset",
-    }).format(ms) + ` (${zone})`;
+  function format(ms) {
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: zone, calendar: "gregory", numberingSystem: "latn",
+      year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit",
+      minute: "2-digit", second: "2-digit", hourCycle: "h23",
+    }).formatToParts(ms);
+    const p = Object.fromEntries(parts.filter(part => part.type !== "literal").map(part => [part.type, part.value]));
+    const wall = Date.UTC(Number(p.year), Number(p.month) - 1, Number(p.day), Number(p.hour), Number(p.minute), Number(p.second));
+    const offset = Math.round((wall - Math.floor(ms / 1000) * 1000) / 1000);
+    const abs = Math.abs(offset);
+    const hours = Math.floor(abs / 3600);
+    const minutes = Math.floor(abs % 3600 / 60);
+    const seconds = abs % 60;
+    const tail = minutes || seconds ? `:${String(minutes).padStart(2, "0")}${seconds ? `:${String(seconds).padStart(2, "0")}` : ""}` : "";
+    const offsetText = `UTC${offset >= 0 ? "+" : "-"}${hours}${tail}`;
+    return `${p.year.padStart(4, "0")}-${p.month}-${p.day} ${p.hour}:${p.minute}:${p.second} (${offsetText}, ${zone})`;
   }
   return Object.freeze({ instant, nextPlanned, format });
 })();

@@ -387,7 +387,7 @@ const COPY = {
   },
   en: {
     nextPlannedUpdate: "Next planned update",
-    nextUnscheduled: "Not scheduled",
+    nextUnscheduled: "Not yet scheduled",
     dataStatusLabel: "Data status",
     reloadData: "Reload published data",
     reloadNote: "Reload retrieves published data. It does not start a new collection.",
