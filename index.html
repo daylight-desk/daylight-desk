@@ -11,15 +11,19 @@
 <body>
   <div class="wrap">
     <header id="chrome"></header>
-    <p id="asof" class="brand-kicker"></p>
-    <div id="notices-strip" class="box" hidden></div>
-    <h2 data-i18n="indicators"></h2>
-    <div id="indicators" class="indicators"></div>
+    <main>
+    <section class="data-status" aria-label="Data status" data-i18n-label="dataStatusLabel">
+      <div><p id="asof"></p><p id="data-state" role="status" aria-live="polite"></p></div>
+      <button id="reload-data" type="button" data-i18n="reloadData"></button>
+      <p class="reload-note" data-i18n="reloadNote"></p>
+    </section>
+    <div class="dashboard" id="dashboard" hidden>
+    <section class="overview">
     <h2 data-i18n="matrixHeading"></h2>
     <p id="matrix-how" class="matrix-how" data-i18n="matrixHow"></p>
     <div id="matrix" class="matrix"></div>
-    <div class="panel">
-      <div class="box">
+    </section>
+      <section class="box detail">
         <h3 id="sel-title" data-i18n="selected"></h3>
         <div id="cell-stats" class="cell-stats"></div>
         <p id="coverage" class="brand-kicker"></p>
@@ -47,12 +51,18 @@
           <div class="k" data-i18n="jcgDaily"></div>
           <div id="jcg-chart" class="jcg-chart"></div>
         </div>
-      </div>
-      <div class="box">
-        <h3 data-i18n="latest"></h3>
-        <div id="recent"></div>
-      </div>
+      </section>
     </div>
+    <div id="notices-strip" class="box notices-section" hidden></div>
+    <section id="latest-section" class="box latest-section" hidden>
+        <h2 data-i18n="latest"></h2>
+        <div id="recent"></div>
+    </section>
+    <section id="indicator-section" hidden>
+      <h2 data-i18n="indicators"></h2>
+      <div id="indicators" class="indicators"></div>
+    </section>
+    </main>
     <footer class="footer"></footer>
   </div>
   <script src="js/i18n.js"></script>

@@ -23,7 +23,7 @@ function renderMatrix() {
            <div class="v ${obsClass(level)}">${formatScale(level || 1, OBS_LEVEL_MAX)}</div>
            <div class="meta">${t("index")} ${formatScale(cell && cell.index != null ? cell.index : 0, INDEX_MAX)} · ${n}${t("events")}</div>
            <div class="fill" style="width:${Math.min(100, (cell && cell.index) || 0)}%"></div>`;
-      return `<button type="button" class="cell${record ? " record" : ""}" data-dir="${dir}" data-dom="${dom}" aria-selected="${on}">${inner}</button>`;
+      return `<button type="button" class="cell${record ? " record" : ""}" data-dir="${dir}" data-dom="${dom}" aria-pressed="${on}">${inner}</button>`;
     }).join("");
     return side + cells;
   }).join("");
@@ -32,6 +32,7 @@ function renderMatrix() {
     btn.addEventListener("click", () => {
       selected = { direction: btn.dataset.dir, domain: btn.dataset.dom };
       renderAll();
+      root.querySelector(`[data-dir="${selected.direction}"][data-dom="${selected.domain}"]`).focus();
     });
   });
   let note = document.getElementById("matrix-legend");
@@ -223,30 +224,78 @@ function renderNoticesStrip() {
 }
 
 function renderAll() {
-  document.getElementById("asof").textContent = `${t("asOf")} ${formatAsOf(SCORES.as_of, SCORES.as_of_timezone || DATA.as_of_timezone)} · ${t("updated")} ${formatSiteStamp(DATA.updated_at)}`;
+  const stamp = document.getElementById("asof");
+  stamp.replaceChildren();
+  const updated = document.createElement("span");
+  updated.append(`${t("updated")} `);
+  if (DATA.updated_at) {
+    const time = document.createElement("time");
+    time.dateTime = DATA.updated_at;
+    time.textContent = formatSiteStamp(DATA.updated_at);
+    updated.append(time);
+  } else updated.append(t("dataUnknown"));
+  const baseline = document.createElement("span");
+  baseline.textContent = `${t("asOf")} ${formatAsOf(SCORES.as_of, SCORES.as_of_timezone || DATA.as_of_timezone)}`;
+  stamp.append(updated, baseline);
   renderNoticesStrip();
   renderMatrix();
   renderIndicators();
   renderDetail();
 }
 
-async function boot() {
-  mountChrome("index");
-  DATA = await loadJSON("data/events.json");
-  SCORES = await loadJSON("data/scores.json");
+let loading = false, stateKey = "dataLoading", noticesFailed = false;
+
+function renderStatus() {
+  const status = document.getElementById("data-state");
+  status.textContent = t(stateKey) + (noticesFailed ? ` ${t("noticesFailed")}` : "");
+  status.classList.toggle("load-error", stateKey === "dataFailed" || stateKey === "dataRetained");
+  document.getElementById("reload-data").disabled = loading;
+  document.getElementById("dashboard").setAttribute("aria-busy", String(loading));
+}
+
+async function reloadData() {
+  if (loading) return;
+  loading = true;
+  stateKey = "dataLoading";
+  renderStatus();
   try {
-    NOTICES = await loadJSON("data/alerts.json");
+    const [data, scores, notices] = await Promise.all([
+      loadJSON("data/events.json"),
+      loadJSON("data/scores.json"),
+      loadJSON("data/alerts.json").catch(() => null),
+    ]);
+    if (!Array.isArray(data.events) || !Array.isArray(scores.cells) || !scores.as_of) {
+      throw new Error("Invalid published data");
+    }
+    DATA = data;
+    SCORES = scores;
+    noticesFailed = !notices || !Array.isArray(notices.items);
+    NOTICES = noticesFailed ? null : notices;
+    stateKey = "dataReady";
+    renderAll();
+    ["dashboard", "latest-section", "indicator-section"].forEach(id => {
+      document.getElementById(id).hidden = false;
+    });
   } catch (err) {
-    NOTICES = { items: [] };
+    stateKey = DATA ? "dataRetained" : "dataFailed";
+  } finally {
+    loading = false;
+    renderStatus();
   }
+}
+
+function boot() {
+  mountChrome("index");
   const q = new URLSearchParams(location.search);
   if (isPublicDirection(q.get("dir")) && DOMS.includes(q.get("dom"))) {
     selected = { direction: q.get("dir"), domain: q.get("dom") };
   }
-  renderAll();
-  document.addEventListener("pm-lang", renderAll);
+  document.addEventListener("pm-lang", () => {
+    if (DATA && SCORES) renderAll();
+    renderStatus();
+  });
+  document.getElementById("reload-data").addEventListener("click", reloadData);
+  reloadData();
 }
 
-boot().catch((err) => {
-  document.getElementById("matrix").textContent = String(err);
-});
+boot();

@@ -17,9 +17,31 @@ const INDICATORS = [
 ];
 
 async function loadJSON(path) {
-  const res = await fetch(path, { cache: "no-store" });
-  if (!res.ok) throw new Error(path + " " + res.status);
-  return res.json();
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    const res = await fetch(path, { cache: "no-store", signal: controller.signal });
+    if (!res.ok) throw new Error(path + " " + res.status);
+    const reader = res.body.getReader();
+    const chunks = [];
+    let size = 0;
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.byteLength;
+      if (size > 5 * 1024 * 1024) {
+        await reader.cancel();
+        throw new Error("Published data exceeds size limit");
+      }
+      chunks.push(value);
+    }
+    const bytes = new Uint8Array(size);
+    let offset = 0;
+    chunks.forEach(chunk => { bytes.set(chunk, offset); offset += chunk.byteLength; });
+    return JSON.parse(new TextDecoder().decode(bytes));
+  } finally {
+    clearTimeout(timeout);
+  }
 }
 
 function cellOf(scores, dir, dom) {

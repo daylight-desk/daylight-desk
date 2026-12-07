@@ -2,6 +2,15 @@ const COPY_MASTER = "ja";
 
 const COPY = {
   ja: {
+    dataStatusLabel: "データの状態",
+    reloadData: "公開データを再読み込み",
+    reloadNote: "再読み込みは公開済みデータの取得です。新しい資料の収集は行いません。",
+    dataLoading: "公開データを読み込んでいます…",
+    dataReady: "公開データを読み込みました。",
+    dataFailed: "公開データを読み込めませんでした。接続を確認して再読み込みしてください。",
+    dataRetained: "再読み込みに失敗しました。前回読み込んだデータを表示しています。",
+    noticesFailed: "サイト内通知を読み込めませんでした。",
+    dataUnknown: "更新時刻はデータに記載されていません。",
     navHistory: "歴史ページの収録範囲",
     historyIntro: "日付ごとの収録状況を示します。未収録は、活動がなかったことを示すものではありません。",
     historyDateUncertain: "日付不確定",
@@ -27,7 +36,7 @@ const COPY = {
     disclaimer: "観察レベルと指数は公式に記録された証拠の量を測るものであり、意図や真偽を測るものではありません。中国政府の説明は「中国側の公式立場」として併記するだけで、単独の根拠にはしません。",
     navMatrix: "誰が誰に・分野別の動き",
     matrixHeading: "誰が誰に・分野別の動き",
-    matrixHow: "行は「誰が誰に」向けた動き、列は軍事・経済・世論などの分野を示し、セルの色が濃いほど観察レベルが高く、クリックすると下に詳しく出ます。",
+    matrixHow: "行は「誰が誰に」向けた動き、列は軍事・経済・世論などの分野を示し、セルの色が濃いほど観察レベルが高く、セルを選ぶと詳しい記録と推移を表示します。",
     navEvents: "事象",
     navNotices: "サイト内通知",
     navWeekly: "週次要約",
@@ -183,6 +192,15 @@ const COPY = {
     httpEvidence: "取得の結果",
   },
   "zh-Hant": {
+    dataStatusLabel: "資料狀態",
+    reloadData: "重新載入公開資料",
+    reloadNote: "重新載入僅取得已公開的資料，不會啟動新的資料蒐集。",
+    dataLoading: "正在載入公開資料…",
+    dataReady: "已載入公開資料。",
+    dataFailed: "無法載入公開資料。請檢查連線後重新載入。",
+    dataRetained: "重新載入失敗，目前顯示上次載入的資料。",
+    noticesFailed: "無法載入站內通知。",
+    dataUnknown: "資料未提供更新時間。",
     navHistory: "歷史頁面涵蓋範圍",
     historyIntro: "顯示每日涵蓋狀態。未收錄不代表當天沒有活動。",
     historyDateUncertain: "日期不確定",
@@ -208,7 +226,7 @@ const COPY = {
     disclaimer: "觀察等級與指數衡量的是已記錄的官方證據，而非意圖或真偽。中國政府說明僅標示為「中國自身表述的立場」，不得作為唯一證據。",
     navMatrix: "誰對誰・分領域動態",
     matrixHeading: "誰對誰・分領域動態",
-    matrixHow: "橫列表示「誰對誰」，直欄是軍事、經濟、輿論等領域，儲存格顏色愈深代表觀察等級愈高，點選後可在下方查看詳情。",
+    matrixHow: "橫列表示「誰對誰」，直欄是軍事、經濟、輿論等領域，儲存格顏色愈深代表觀察等級愈高，點選儲存格可查看詳細記錄與趨勢。",
     navEvents: "事件",
     navNotices: "站內通知",
     navWeekly: "每週摘要",
@@ -364,6 +382,15 @@ const COPY = {
     httpEvidence: "取得結果",
   },
   en: {
+    dataStatusLabel: "Data status",
+    reloadData: "Reload published data",
+    reloadNote: "Reload retrieves published data. It does not start a new collection.",
+    dataLoading: "Loading published data…",
+    dataReady: "Published data loaded.",
+    dataFailed: "Published data could not be loaded. Check your connection and reload.",
+    dataRetained: "Reload failed. Showing the last successfully loaded data.",
+    noticesFailed: "Site notices could not be loaded.",
+    dataUnknown: "No update timestamp is provided in the data.",
     navHistory: "Historical page coverage",
     historyIntro: "Coverage is shown by date. A gap in coverage does not imply that no activity occurred.",
     historyDateUncertain: "Date uncertain",
@@ -389,7 +416,7 @@ const COPY = {
     disclaimer: "Observation level and index measure recorded official evidence, not intent or truth. Chinese government statements appear only as a labelled counterpart and are never the sole evidence.",
     navMatrix: "Who is pressing whom, by area",
     matrixHeading: "Who is pressing whom, by area",
-    matrixHow: "Rows show who is pressing whom, columns are areas such as military, economic and opinion, and a darker cell means a higher observation level; click a cell for details below.",
+    matrixHow: "Rows show who is pressing whom, columns are areas such as military, economic and opinion, and a darker cell means a higher observation level; select a cell to view its records and trend.",
     navEvents: "Events",
     navNotices: "On-site alerts",
     navWeekly: "Weekly summary",
@@ -596,6 +623,9 @@ function setLang(lang) {
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
     el.setAttribute("placeholder", t(el.getAttribute("data-i18n-placeholder")));
   });
+  document.querySelectorAll("[data-i18n-label]").forEach(el => {
+    el.setAttribute("aria-label", t(el.dataset.i18nLabel));
+  });
   document.querySelectorAll(".lang button").forEach((btn) => {
     btn.setAttribute("aria-pressed", btn.dataset.lang === LANG ? "true" : "false");
   });
@@ -620,10 +650,12 @@ function mountChrome(current) {
         <p class="byline" data-i18n="byline"></p>
         <p class="brand-sub" data-i18n="sub"></p>
       </div>
-      <div class="lang" role="group" aria-label="language">
-        <button type="button" data-lang="ja">日本語</button>
-        <button type="button" data-lang="zh-Hant">繁體</button>
-        <button type="button" data-lang="en">English</button>
+      <div class="lang" role="group" aria-label="Language / 語言 / 言語">
+        <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+        <span aria-hidden="true">｜</span>
+        <button type="button" data-lang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">CN</button>
+        <span aria-hidden="true">｜</span>
+        <button type="button" data-lang="ja" lang="ja" aria-label="日本語">JP</button>
       </div>
     </div>
     <aside class="legal-note" aria-label="disclaimer">
