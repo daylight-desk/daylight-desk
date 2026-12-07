@@ -150,12 +150,12 @@ function renderDetail() {
     recent.innerHTML = `<div class="empty">${t("empty")}</div>`;
     return;
   }
-  recent.innerHTML = `<table><thead><tr><th>${t("occurred")}</th><th></th><th>${t("sources")}</th></tr></thead><tbody>${
+  recent.innerHTML = `<table role="table"><thead role="rowgroup"><tr role="row"><th id="recent-date" scope="col">${t("occurred")}</th><th id="recent-event" scope="col">${t("navEvents")}</th><th id="recent-source" scope="col">${t("sources")}</th></tr></thead><tbody role="rowgroup">${
     list.slice(0, 12).map((e) => {
       const src = (e.sources || []).find((s) => s.role === "primary");
       const href = src ? safeUrl(src.url) : null;
       const extra = e.record_kind ? ` <span class="chip">${t("recordKind_" + e.record_kind) || e.record_kind}</span>` : "";
-      return `<tr><td>${formatSourceDate(e.occurred_at, e.occurred_at_zone)}</td><td><a href="event.html?id=${encodeURIComponent(e.id)}">${locText(e.title)}</a>${extra}</td><td data-label="${t("sources")}">${href ? `<a href="${href}" rel="noopener noreferrer">${src.publisher}</a>` : ""}</td></tr>`;
+      return `<tr role="row"><td role="cell" headers="recent-date">${formatSourceDate(e.occurred_at, e.occurred_at_zone)}</td><td role="cell" headers="recent-event"><a href="event.html?id=${encodeURIComponent(e.id)}">${locText(e.title)}</a>${extra}</td><td role="cell" headers="recent-source" data-label="${t("sources")}">${href ? `<a href="${href}" rel="noopener noreferrer">${src.publisher}</a>` : ""}</td></tr>`;
     }).join("")
   }</tbody></table>`;
 }
@@ -223,20 +223,35 @@ function renderNoticesStrip() {
     <ul>${preview}</ul>`;
 }
 
-function renderAll() {
-  const stamp = document.getElementById("asof");
-  stamp.replaceChildren();
-  const updated = document.createElement("span");
-  updated.append(`${t("updated")} `);
-  if (DATA.updated_at) {
+let planExpiryTimer;
+
+function renderUpdateTimes() {
+  clearTimeout(planExpiryTimer);
+  const putTime = (id, ms, fallback) => {
+    const target = document.getElementById(id);
+    target.replaceChildren();
+    if (ms === null) {
+      target.textContent = fallback;
+      return;
+    }
     const time = document.createElement("time");
-    time.dateTime = DATA.updated_at;
-    time.textContent = formatSiteStamp(DATA.updated_at);
-    updated.append(time);
-  } else updated.append(t("dataUnknown"));
-  const baseline = document.createElement("span");
-  baseline.textContent = `${t("asOf")} ${formatAsOf(SCORES.as_of, SCORES.as_of_timezone || DATA.as_of_timezone)}`;
-  stamp.append(updated, baseline);
+    time.dateTime = new Date(ms).toISOString();
+    time.textContent = UpdateTimes.format(ms, LANG);
+    target.append(time);
+  };
+  putTime("data-updated-at", UpdateTimes.instant(DATA.updated_at), t("dataUnknown"));
+  const now = Date.now();
+  const next = UpdateTimes.nextPlanned(DATA, now);
+  putTime("next-planned-update", next, t("nextUnscheduled"));
+  if (next !== null) {
+    // Expiry only changes this label; it never collects or reloads data.
+    planExpiryTimer = setTimeout(renderUpdateTimes, Math.min(next - now + 1, 2147483000));
+  }
+}
+
+function renderAll() {
+  renderUpdateTimes();
+  document.getElementById("asof").textContent = `${t("asOf")} ${formatAsOf(SCORES.as_of, SCORES.as_of_timezone || DATA.as_of_timezone)}`;
   renderNoticesStrip();
   renderMatrix();
   renderIndicators();
@@ -295,6 +310,9 @@ function boot() {
     renderStatus();
   });
   document.getElementById("reload-data").addEventListener("click", reloadData);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && DATA) renderUpdateTimes();
+  });
   reloadData();
 }
 

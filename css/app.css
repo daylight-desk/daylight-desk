@@ -360,13 +360,26 @@ td .chip { white-space: nowrap; margin-top: 4px; }
 .table-scroll { max-width: 100%; overflow-x: auto; }
 #event { overflow-wrap: anywhere; }
 
-/* Give each source its own readable row on narrow recent-event tables. */
-@media (max-width: 600px) {
+/* Stack by the table container budget, preserving full source words. */
+#recent { container-type: inline-size; }
+#recent a:focus { outline: 2px solid var(--accent); outline-offset: 3px; }
+#recent td:last-child { min-width: 200px; width: 240px; overflow-wrap: normal; word-break: normal; }
+#recent td:last-child a { display: inline-block; max-width: 100%; min-height: 44px; min-width: 44px; padding: 12px 0; overflow-wrap: normal; word-break: normal; }
+@container (max-width: 56rem) {
   #recent table, #recent tbody { display: block; }
-  #recent thead { display: none; }
+  #recent thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   #recent tr { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 8px 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
   #recent td { padding: 0; border: 0; min-width: 0; }
   #recent td:first-child { min-width: 0; }
-  #recent td:last-child { grid-column: 1 / -1; overflow-wrap: break-word; word-break: normal; font-size: 13px; color: var(--ink-soft); }
+  #recent td:last-child { grid-column: 1 / -1; width: auto; min-width: 0; font-size: 13px; color: var(--ink-soft); }
   #recent td:last-child::before { content: attr(data-label) " · "; }
+}
+
+.update-times { margin: 0 0 8px; font-size: 14px; }
+.update-times > div { display: grid; grid-template-columns: 165px minmax(0, 1fr); gap: 4px 12px; margin-bottom: 10px; }
+.update-times dt { font-weight: 600; }
+.update-times dd { margin: 0; min-width: 0; font-variant-numeric: tabular-nums; }
+.update-times time { overflow-wrap: break-word; }
+@media (max-width: 600px) {
+  .update-times > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }

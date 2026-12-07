@@ -2,6 +2,8 @@ const COPY_MASTER = "ja";
 
 const COPY = {
   ja: {
+    nextPlannedUpdate: "次回の更新予定",
+    nextUnscheduled: "まだ予定されていません",
     dataStatusLabel: "データの状態",
     reloadData: "公開データを再読み込み",
     reloadNote: "再読み込みは公開済みデータの取得です。新しい資料の収集は行いません。",
@@ -192,6 +194,8 @@ const COPY = {
     httpEvidence: "取得の結果",
   },
   "zh-Hant": {
+    nextPlannedUpdate: "下次預定更新",
+    nextUnscheduled: "尚未排定",
     dataStatusLabel: "資料狀態",
     reloadData: "重新載入公開資料",
     reloadNote: "重新載入僅取得已公開的資料，不會啟動新的資料蒐集。",
@@ -382,6 +386,8 @@ const COPY = {
     httpEvidence: "取得結果",
   },
   en: {
+    nextPlannedUpdate: "Next planned update",
+    nextUnscheduled: "Not scheduled",
     dataStatusLabel: "Data status",
     reloadData: "Reload published data",
     reloadNote: "Reload retrieves published data. It does not start a new collection.",
