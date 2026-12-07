@@ -359,3 +359,14 @@ td .chip { white-space: nowrap; margin-top: 4px; }
 
 .table-scroll { max-width: 100%; overflow-x: auto; }
 #event { overflow-wrap: anywhere; }
+
+/* Give each source its own readable row on narrow recent-event tables. */
+@media (max-width: 600px) {
+  #recent table, #recent tbody { display: block; }
+  #recent thead { display: none; }
+  #recent tr { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 8px 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  #recent td { padding: 0; border: 0; min-width: 0; }
+  #recent td:first-child { min-width: 0; }
+  #recent td:last-child { grid-column: 1 / -1; overflow-wrap: break-word; word-break: normal; font-size: 13px; color: var(--ink-soft); }
+  #recent td:last-child::before { content: attr(data-label) " · "; }
+}

@@ -155,7 +155,7 @@ function renderDetail() {
       const src = (e.sources || []).find((s) => s.role === "primary");
       const href = src ? safeUrl(src.url) : null;
       const extra = e.record_kind ? ` <span class="chip">${t("recordKind_" + e.record_kind) || e.record_kind}</span>` : "";
-      return `<tr><td>${formatSourceDate(e.occurred_at, e.occurred_at_zone)}</td><td><a href="event.html?id=${encodeURIComponent(e.id)}">${locText(e.title)}</a>${extra}</td><td>${href ? `<a href="${href}" rel="noopener noreferrer">${src.publisher}</a>` : ""}</td></tr>`;
+      return `<tr><td>${formatSourceDate(e.occurred_at, e.occurred_at_zone)}</td><td><a href="event.html?id=${encodeURIComponent(e.id)}">${locText(e.title)}</a>${extra}</td><td data-label="${t("sources")}">${href ? `<a href="${href}" rel="noopener noreferrer">${src.publisher}</a>` : ""}</td></tr>`;
     }).join("")
   }</tbody></table>`;
 }
@@ -247,7 +247,7 @@ let loading = false, stateKey = "dataLoading", noticesFailed = false;
 
 function renderStatus() {
   const status = document.getElementById("data-state");
-  status.textContent = t(stateKey) + (noticesFailed ? ` ${t("noticesFailed")}` : "");
+  status.textContent = t(stateKey) + (noticesFailed ? `${LANG === "en" ? " " : ""}${t("noticesFailed")}` : "");
   status.classList.toggle("load-error", stateKey === "dataFailed" || stateKey === "dataRetained");
   document.getElementById("reload-data").disabled = loading;
   document.getElementById("dashboard").setAttribute("aria-busy", String(loading));
