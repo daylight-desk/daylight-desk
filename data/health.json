@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Zurich",
-  "collector_success_at": "2026-12-06T02:24:01+01:00",
+  "collector_success_at": "2026-12-07T02:24:50+01:00",
   "as_of": "2026-12-05",
   "as_of_timezone": "Europe/Zurich",
   "published_events": 147,
@@ -35,8 +35,8 @@
     {
       "source": "taiwan_cga",
       "source_id": "TW-04",
-      "status": "opened",
-      "parsed": 12,
+      "status": "blocked",
+      "parsed": 0,
       "queued": 0,
       "blocked": false
     },
