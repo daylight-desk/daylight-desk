@@ -385,3 +385,9 @@ td .chip { white-space: nowrap; margin-top: 4px; }
 }
 
 .update-times > div[hidden] { display: none; }
+.daily-checks { margin-block: 18px; }
+.daily-checks h2 { margin-top: 0; }
+.daily-result { font-weight: 650; }
+.daily-day { font-variant-numeric: tabular-nums; }
+.daily-note { color: var(--ink-soft); font-size: 14px; }
+.daily-checks a { overflow-wrap: anywhere; }

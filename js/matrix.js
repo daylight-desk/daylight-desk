@@ -1,4 +1,6 @@
-let DATA, SCORES, NOTICES, selected = { direction: "china_taiwan", domain: "military" };
+let DATA, SCORES, NOTICES, CHECKS, selected = { direction: "china_taiwan", domain: "military" };
+DailyChecks.render(document.getElementById("daily-checks"), null);
+DailyChecks.watch(document.getElementById("daily-checks"), () => CHECKS);
 
 function isRecordCell(cell) {
   return cell && cell.view === "record";
@@ -251,6 +253,7 @@ function renderUpdateTimes() {
 }
 
 function renderAll() {
+  DailyChecks.render(document.getElementById("daily-checks"), CHECKS);
   renderUpdateTimes();
   document.getElementById("asof").textContent = `${t("asOf")} ${formatAsOf(SCORES.as_of, SCORES.as_of_timezone || DATA.as_of_timezone)}`;
   renderNoticesStrip();
@@ -276,15 +279,17 @@ async function reloadData() {
   stateKey = "dataLoading";
   renderStatus();
   try {
-    const [data, scores, notices] = await Promise.all([
+    const [data, scores, notices, checks] = await Promise.all([
       loadJSON("data/events.json"),
       loadJSON("data/scores.json"),
       loadJSON("data/alerts.json").catch(() => null),
+      loadJSON("data/daily_checks.json").catch(() => null),
     ]);
     if (!Array.isArray(data.events) || !Array.isArray(scores.cells) || !scores.as_of) {
       throw new Error("Invalid published data");
     }
     DATA = data;
+    CHECKS = checks;
     SCORES = scores;
     noticesFailed = !notices || !Array.isArray(notices.items);
     NOTICES = noticesFailed ? null : notices;

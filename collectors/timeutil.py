@@ -34,6 +34,7 @@ BUILD_OUTPUT_PATHS = (
     "data/sources.json",
     "data/alerts.json",
     "data/weekly.json",
+    "data/daily_checks.json",
     "feed.xml",
     "feed-en.xml",
     "feed-zh-Hant.xml",
@@ -252,6 +253,10 @@ def assert_build_clocks(root: Path) -> None:
             _check_feed(path, rel, hits)
             continue
         payload = json.loads(path.read_text(encoding="utf-8"))
+        if rel in {"data/events.json", "data/scores.json", "data/health.json", "data/alerts.json", "data/weekly.json"} and payload.get("as_of_timezone") != SITE_TZ_NAME:
+            hits.append(f"{rel}: as_of_timezone must be present and Europe/Zurich")
+        if rel == "data/daily_checks.json" and payload.get("timezone") != SITE_TZ_NAME:
+            hits.append(f"{rel}: daily check calendar must be Europe/Zurich")
         _walk(payload, rel, hits)
     if hits:
         raise SystemExit(

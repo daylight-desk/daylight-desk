@@ -4,7 +4,8 @@ from __future__ import annotations
 
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
-from collectors.textutil import AS_OF, clip, extract_main_text, parse_reiwa, strip_html
+from collectors.textutil import clip, extract_main_text, in_window, parse_reiwa, strip_html
+from collectors.runclock import resolve_run_day
 
 SOURCE_ID = "JP-08"
 URLS = (
@@ -13,7 +14,8 @@ URLS = (
 )
 
 
-def run() -> tuple[list[dict], dict]:
+def run(*, as_of=None) -> tuple[list[dict], dict]:
+    as_of = resolve_run_day(as_of)
     http = []
     notes = {
         "source": "japan_maff",
@@ -38,11 +40,18 @@ def run() -> tuple[list[dict], dict]:
         if "中国" not in full and "中華人民共和国" not in full:
             continue
         text = extract_main_text(html) or full
-        published = parse_reiwa(text) or parse_reiwa(full) or AS_OF.isoformat()
+        published = parse_reiwa(text)
+        if published and not in_window(published, as_of=as_of):
+            notes["date_excluded"] = notes.get("date_excluded", 0) + 1
+            continue
+        if not published:
+            notes["missing_source_date"] = notes.get("missing_source_date", 0) + 1
         quote = clip(text, 500)
         candidates.append(
             {
-                "id": event_id("maff", url, published),
+                "id": event_id("maff", url, published) if published else event_id("maff", url, "undated", res.sha256),
+                "source_date_status": "parsed" if published else "missing_source_date",
+                "original_sha256": res.sha256,
                 "source_id": SOURCE_ID,
                 "url": url,
                 "direction": "china_japan",
@@ -52,9 +61,9 @@ def run() -> tuple[list[dict], dict]:
                 "published_at": published,
                 "quote": quote,
                 "title": {
-                    "ja": f"農水省：対華の輸入規制ページ（{published}、日本側の公式立場）",
-                    "en": f"Japan MAFF: PRC import-restriction page ({published}, Japan statement)",
-                    "zh-Hant": f"日本農林水產省：對華輸入規制頁（{published}、日方表態）",
+                    "ja": "農水省：対華の輸入規制ページ（日本側の公式立場）",
+                    "en": "Japan MAFF: PRC import-restriction page (Japan statement)",
+                    "zh-Hant": "日本農林水產省：對華輸入規制頁（日方表態）",
                 },
                 "publisher": "Ministry of Agriculture, Forestry and Fisheries of Japan",
                 "country": "japan",

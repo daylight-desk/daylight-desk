@@ -262,7 +262,9 @@ class TimezoneTests(unittest.TestCase):
             '{"timezone": "Europe/Zurich", "updated_at": "2026-12-05T12:00:00+01:00"}\n',
             encoding="utf-8",
         )
-        payload = '{"timezone": "Europe/Zurich", "updated_at": "2026-12-05T12:00:00+01:00"}\n'
+        payload = '{"timezone": "Europe/Zurich", "as_of_timezone": "Europe/Zurich", "updated_at": "2026-12-05T12:00:00+01:00"}\n'
+        (tmp / "data/events.json").write_text(payload, encoding="utf-8")
+        (tmp / "data/daily_checks.json").write_text('{"timezone":"Europe/Zurich","records":[]}', encoding="utf-8")
         for name in ("scores.json", "health.json", "sources.json", "alerts.json", "weekly.json"):
             (tmp / "data" / name).write_text(payload, encoding="utf-8")
         feed = (

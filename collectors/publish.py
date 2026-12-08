@@ -12,6 +12,9 @@ from collectors.authority import score_sources
 from collectors.digest import build_notices, build_weekly, week_end_rfc
 from collectors.httputil import dump_json
 from collectors.queue import APPROVED, _load
+from collectors.daily_checks import compile_checks, instant as check_instant, file_bytes as check_file, without_run_confirmation
+from collectors.coverage_anchor import supported_day, create_replay
+from collectors.runclock import capture_run_day
 from collectors.schema import COPYRIGHT_LINE, CORRECTIONS_CONTACT, EDITORIAL, V1_DIRECTIONS, without_language_metadata
 from collectors.score import FORMULA_VERSION, build_scores, event_observation_level
 from collectors.timeutil import (
@@ -28,7 +31,6 @@ from collectors.validate import Reject, validate_event
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-AS_OF_DEFAULT = date(2026, 12, 5)
 
 
 def load_approved() -> list[dict]:
@@ -48,11 +50,46 @@ def load_approved() -> list[dict]:
     return list(by_id.values())
 
 
-def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = None) -> dict:
-    as_of = as_of or AS_OF_DEFAULT
+def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = None, check_runs: Path | None = None, replay_output: Path | None = None, run_verifier=None) -> dict:
+    if (ROOT / ".replay-only.json").exists():
+        raise ValueError("replay output cannot be a formal baseline")
+    if as_of is not None and replay_output is None:
+        raise ValueError("historical replay requires a separate --replay-output")
+    if as_of is None and replay_output is not None:
+        raise ValueError("--replay-output requires --as-of")
+    run_day = capture_run_day(as_of)
+    if as_of is None:
+        as_of = supported_day(ROOT)
+        if as_of > run_day:
+            raise ValueError("supported coverage is later than this run")
+        return _publish_to(ROOT, DATA, as_of=as_of, records=load_approved(), collector_notes=collector_notes,
+                           check_runs=check_runs, historical_replay=False, run_verifier=run_verifier)
+    records = load_approved()
+    target = create_replay(ROOT, replay_output, as_of)
+    return _publish_to(target, target / "data", as_of=as_of, records=records, collector_notes=collector_notes,
+                       check_runs=None, historical_replay=True, run_verifier=None)
+
+
+def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, historical_replay, run_verifier):
+    if check_runs is not None and check_runs.resolve().is_relative_to(root.resolve()):
+        raise ValueError("check evidence must remain outside the published tree")
+    daily = compile_checks(check_runs, run_verifier=run_verifier)
+    previous_daily = json.loads(check_file(data / "daily_checks.json")) if (data / "daily_checks.json").exists() else None
+    if previous_daily:
+        if previous_daily.get("timezone") != SITE_TZ_NAME or previous_daily.get("scope") != daily["scope"]:
+            raise ValueError("previous daily scope or timezone mismatch")
+        retained = {record["record_id"]: without_run_confirmation(record) for record in previous_daily["records"]}
+        retained.update({record["record_id"]: record for record in daily["records"]})
+        if len(retained) > 4096:
+            raise ValueError("daily history budget reached; no records were discarded")
+        daily["records"] = sorted(retained.values(), key=lambda row: (check_instant(row.get("reviewed_at") or row["checked_at"] or row["observed_at"]), row["record_id"]))
+    if len(json.dumps(daily, ensure_ascii=False, indent=2).encode("utf-8")) + 1 > 8 * 1024 * 1024:
+        raise ValueError("daily output byte budget exceeded; no records were discarded")
+    previous = json.loads((data / "events.json").read_text()) if (data / "events.json").exists() else {}
+    prior_health = json.loads((data / "health.json").read_text()) if (data / "health.json").exists() else {}
     accepted = []
     rejected = []
-    for event in load_approved():
+    for event in records:
         try:
             validate_event(event)
         except Reject as exc:
@@ -70,6 +107,8 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
         accepted.append(without_language_metadata(event))
 
     accepted.sort(key=lambda e: (e.get("occurred_at") or "", e.get("id") or ""), reverse=True)
+    content_unchanged = accepted == previous.get("events")
+    content_stamp = previous.get("updated_at") if content_unchanged else now_iso()
     dates = [e.get("occurred_at") for e in accepted if e.get("occurred_at")]
     payload = {
         "schema_version": 1,
@@ -80,7 +119,7 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
         "scoring_policy": "record_view_v1",
         "v1_directions": list(V1_DIRECTIONS),
         "timezone": SITE_TZ_NAME,
-        "updated_at": now_iso(),
+        "updated_at": content_stamp,
         "as_of": as_of.isoformat(),
         "as_of_timezone": SITE_TZ_NAME,
         "total": len(accepted),
@@ -100,44 +139,61 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
         "events": accepted,
         "aliases": {},
     }
-    dump_json(DATA / "events.json", payload)
-    _write_events_csv(accepted)
-    _write_sources_json(accepted)
-    jcg_path = DATA / "jcg_daily.json"
+    dump_json(data / "events.json", payload)
+    _write_events_csv(accepted, data=data)
+    _write_sources_json(accepted, content_stamp=content_stamp, data=data)
+    jcg_path = data / "jcg_daily.json"
     jcg_daily = None
     if jcg_path.exists():
         jcg_daily = json.loads(jcg_path.read_text(encoding="utf-8")).get("daily")
-    scores = build_scores(accepted, as_of, jcg_daily=jcg_daily)
-    dump_json(DATA / "scores.json", scores)
     public_events = [e for e in accepted if e.get("direction") in V1_DIRECTIONS]
-    notices = build_notices(public_events, scores, as_of)
-    weekly = build_weekly(public_events, as_of)
-    dump_json(DATA / "alerts.json", notices)
-    dump_json(DATA / "weekly.json", weekly)
-    _write_rss(public_events)
-    _write_weekly_rss(weekly)
+    if historical_replay:
+        scores = build_scores(accepted, as_of, jcg_daily=jcg_daily)
+        notices = build_notices(public_events, scores, as_of)
+        weekly = build_weekly(public_events, as_of)
+        dump_json(data / "scores.json", scores)
+        dump_json(data / "alerts.json", notices)
+        dump_json(data / "weekly.json", weekly)
+        _write_rss(public_events, root=root)
+        _write_weekly_rss(weekly, root=root)
+    else:
+        # A new clock date or a civil-only check does not establish global coverage.
+        # Retain the supported index, trends, notices and weekly boundary verbatim.
+        for name in ("scores.json", "alerts.json", "weekly.json"):
+            if not (data / name).is_file():
+                raise ValueError("supported coverage export missing: " + name)
+        if not content_unchanged:
+            _write_rss(public_events, root=root)
+    dump_json(data / "daily_checks.json", daily)
     dump_json(
-        DATA / "health.json",
+        data / "health.json",
         {
             "schema_version": 1,
             "timezone": SITE_TZ_NAME,
-            "collector_success_at": now_iso(),
+            "collector_success_at": prior_health.get("collector_success_at"),
+            "content_updated_at": content_stamp,
+            "generated_at": now_iso(),
+            "last_program_comparison_at": max((r["checked_at"] for r in daily["records"] if r.get("checked_at")), key=check_instant, default=None),
+            "last_full_confirmation_at": max((r["confirmation"]["finished_at"] for r in daily["records"] if r.get("state") == "no_new_information" and r.get("confirmation", {}).get("status") == "verified" and len(r.get("confirmed_sources", [])) == 4), key=check_instant, default=None),
+            "coverage_held": not historical_replay,
+            "historical_replay": historical_replay,
             "as_of": as_of.isoformat(),
             "as_of_timezone": SITE_TZ_NAME,
             "published_events": len(accepted),
             "v1_published_events": len([e for e in accepted if e.get("direction") in V1_DIRECTIONS]),
             "rejected_at_publish": rejected,
-            "collector_notes": collector_notes or [],
+            "collector_notes": collector_notes if collector_notes is not None else prior_health.get("collector_notes", []),
         },
     )
-    if not (DATA / "sources.json").exists():
+    if not (data / "sources.json").exists():
         raise SystemExit("data/sources.json is missing")
-    assert_build_clocks(ROOT)
+    assert_build_clocks(root)
     return {"published": len(accepted), "rejected": rejected}
 
 
-def _write_events_csv(events: list[dict]) -> None:
-    path = DATA / "events.csv"
+def _write_events_csv(events: list[dict], *, data=None) -> None:
+    data = data if data is not None else DATA
+    path = data / "events.csv"
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.writer(handle)
@@ -175,7 +231,8 @@ def _write_events_csv(events: list[dict]) -> None:
             )
 
 
-def _write_sources_json(events: list[dict]) -> None:
+def _write_sources_json(events: list[dict], *, content_stamp=None, data=None) -> None:
+    data = data if data is not None else DATA
     from collectors.catalog import SOURCES
 
     rows = []
@@ -197,12 +254,12 @@ def _write_sources_json(events: list[dict]) -> None:
             }
         )
     dump_json(
-        DATA / "sources.json",
+        data / "sources.json",
         {
             "schema_version": 1,
             "publisher": dict(EDITORIAL),
             "copyright": COPYRIGHT_LINE,
-            "updated_at": now_iso(),
+            "updated_at": content_stamp or now_iso(),
             "timezone": SITE_TZ_NAME,
             "total": len(rows),
             "groups": {
@@ -307,7 +364,8 @@ def _event_link(event: dict) -> str:
     return ""
 
 
-def _write_rss(events: list[dict]) -> None:
+def _write_rss(events: list[dict], *, root=None) -> None:
+    root = root if root is not None else ROOT
     for lang in FEED_LANGS:
         meta = FEED_CHANNEL[lang]
         items = []
@@ -329,10 +387,11 @@ def _write_rss(events: list[dict]) -> None:
     </item>"""
             )
         xml = _rss_wrap(meta["events_title"], "./", meta["events_desc"], items, lang)
-        (ROOT / meta["events_file"]).write_text(xml, encoding="utf-8")
+        (root / meta["events_file"]).write_text(xml, encoding="utf-8")
 
 
-def _write_weekly_rss(weekly: dict) -> None:
+def _write_weekly_rss(weekly: dict, *, root=None) -> None:
+    root = root if root is not None else ROOT
     for lang in FEED_LANGS:
         meta = FEED_CHANNEL[lang]
         items = []
@@ -350,4 +409,4 @@ def _write_weekly_rss(weekly: dict) -> None:
     </item>"""
             )
         xml = _rss_wrap(meta["weekly_title"], "./weekly.html", meta["weekly_desc"], items, lang)
-        (ROOT / meta["weekly_file"]).write_text(xml, encoding="utf-8")
+        (root / meta["weekly_file"]).write_text(xml, encoding="utf-8")

@@ -5,10 +5,12 @@ from __future__ import annotations
 import csv
 import io
 import re
+from datetime import timedelta
 
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
-from collectors.textutil import AS_OF, WINDOW_START, clip
+from collectors.textutil import WINDOW_DAYS, clip
+from collectors.runclock import resolve_run_day
 
 SOURCE_ID = "TW-08-alt"
 URL = "https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv"
@@ -23,7 +25,9 @@ def _decode(body: bytes) -> str:
     return body.decode("big5", errors="replace")
 
 
-def run() -> tuple[list[dict], dict]:
+def run(*, as_of=None) -> tuple[list[dict], dict]:
+    as_of = resolve_run_day(as_of)
+    window_start = as_of - timedelta(days=WINDOW_DAYS)
     http = []
     notes = {
         "source": "taiwan_mof",
@@ -71,9 +75,9 @@ def run() -> tuple[list[dict], dict]:
         m2 = re.search(r"(20\d{2})[/.\-年](\d{1,2})月?", period)
         if m2:
             published = f"{int(m2.group(1)):04d}-{int(m2.group(2)):02d}-01"
-        if not published or published < WINDOW_START.isoformat()[:7] + "-01":
+        if not published or published < window_start.isoformat()[:7] + "-01":
             continue
-        if published > AS_OF.isoformat():
+        if published > as_of.isoformat():
             continue
         quote = f"{header[period_idx]} {period}；{header[mainland_idx]} {row[mainland_idx]}"
         candidates.append(
@@ -84,8 +88,11 @@ def run() -> tuple[list[dict], dict]:
                 "direction": "china_taiwan",
                 "domain": "economic",
                 "grade": "normal",
-                "occurred_at": published,
-                "published_at": published,
+                "occurred_at": None,
+                "published_at": None,
+                "reference_period_start": published,
+                "source_date_status": "missing_source_date",
+                "original_sha256": res.sha256,
                 "quote": clip(quote, 400),
                 "title": {
                     "ja": f"台湾財政部：対中国大陸輸出 {period}（台湾側の公式立場）",
@@ -99,6 +106,7 @@ def run() -> tuple[list[dict], dict]:
             }
         )
         notes["parsed"] += 1
+        notes["missing_source_date"] = notes.get("missing_source_date", 0) + 1
         if notes["parsed"] >= 3:
             break
     notes["status"] = "opened" if candidates else "partial"

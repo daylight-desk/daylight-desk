@@ -6,14 +6,16 @@ import re
 
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
-from collectors.textutil import AS_OF, clip, extract_main_text, parse_reiwa, strip_html
+from collectors.textutil import clip, extract_main_text, in_window, parse_reiwa, strip_html
+from collectors.runclock import resolve_run_day
 
 SOURCE_ID = "JP-09"
 URL = "https://www.customs.go.jp/toukei/info/index.htm"
 TABLE = "https://www.customs.go.jp/toukei/info/tsdl.htm"
 
 
-def run() -> tuple[list[dict], dict]:
+def run(*, as_of=None) -> tuple[list[dict], dict]:
+    as_of = resolve_run_day(as_of)
     http = []
     notes = {
         "source": "japan_customs",
@@ -34,13 +36,20 @@ def run() -> tuple[list[dict], dict]:
     html = res.text("shift_jis")
     full = strip_html(html)
     text = extract_main_text(html) or full
-    published = parse_reiwa(text) or parse_reiwa(full) or AS_OF.isoformat()
+    published = parse_reiwa(text)
+    if published and not in_window(published, as_of=as_of):
+        notes.update(status="opened", date_excluded=1)
+        return [], notes
+    if not published:
+        notes["missing_source_date"] = 1
     m = re.search(r"令和\s*[0-9０-９]+\s*年\s*[0-9０-９]+\s*月分", text) or re.search(r"令和\s*[0-9０-９]+\s*年\s*[0-9０-９]+\s*月分", full)
     month_label = m.group(0) if m else "貿易統計"
     quote = clip(text, 500)
     candidates = [
         {
-            "id": event_id("customs_jp", URL, published),
+            "id": event_id("customs_jp", URL, published) if published else event_id("customs_jp", URL, "undated", res.sha256),
+            "source_date_status": "parsed" if published else "missing_source_date",
+            "original_sha256": res.sha256,
             "source_id": SOURCE_ID,
             "url": URL,
             "direction": "china_japan",

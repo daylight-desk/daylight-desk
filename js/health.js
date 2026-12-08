@@ -1,6 +1,10 @@
+DailyChecks.render(document.getElementById("daily-checks"), null);
 async function boot() {
   mountChrome("health");
   const data = await loadJSON("data/health.json");
+  const checks = await loadJSON("data/daily_checks.json").catch(() => null);
+  DailyChecks.watch(document.getElementById("daily-checks"), () => checks);
+  const events = await loadJSON("data/events.json").catch(() => null);
   let catalog = { sources: [] };
   let status = { sources: [] };
   try { catalog = await loadJSON("data/sources.json"); } catch (err) { /* optional */ }
@@ -9,6 +13,7 @@ async function boot() {
   (catalog.sources || []).forEach((s) => { byId[s.id] = s; });
   (status.sources || []).forEach((s) => { byId[s.id] = Object.assign({}, byId[s.id] || {}, s, { name: (byId[s.id] || s).name }); });
   const draw = () => {
+    DailyChecks.render(document.getElementById("daily-checks"), checks);
     const notes = (data.collector_notes || []).map((n) => {
       const spec = byId[n.source_id] || {};
       const name = locText(spec.name) || locText((spec.name || {}));
@@ -22,13 +27,15 @@ async function boot() {
       return `<div class="card"><h3>${heading}</h3><p>${state}</p>${parsed}</div>`;
     }).join("");
     const published = data.v1_published_events != null ? data.v1_published_events : data.published_events || 0;
-    const lastUpdate = Date.parse(data.collector_success_at);
+    const contentUpdated = data.content_updated_at || (events && events.updated_at);
+    const lastUpdate = Date.parse(contentUpdated);
     const stale = Date.now() - lastUpdate > 36 * 60 * 60 * 1000;
     document.getElementById("health").innerHTML = `
-      <p>${t("updated")}: ${formatSiteStamp(data.collector_success_at)}</p>
+      <p>${t("updated")}: ${contentUpdated ? formatSiteStamp(contentUpdated) : t("dataUnknown")}</p>
       ${stale ? `<p class="legal-note">${t("staleUpdate")}</p>` : ""}
       <p>${t("asOf")}: ${formatAsOf(data.as_of, data.as_of_timezone)}</p>
       <p>${fillMsg("healthPublished", published)}</p>
+      <p>${t("dailyLegacy")}</p>
       <div class="perspectives">${notes || ""}</div>
     `;
   };

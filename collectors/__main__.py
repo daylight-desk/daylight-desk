@@ -9,6 +9,8 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from collectors.catalog import SOURCES
+from collectors.civil_receipt import CIVIL_SOURCES, previous_originals, response_counts
+from collectors.runclock import parse_run_day, capture_run_day
 from collectors.fetchers import (
     china_mfa,
     china_mofcom,
@@ -47,13 +49,16 @@ FETCHERS = [
 ]
 
 
-def _approve_valid(items: list[dict]) -> dict:
+def _approve_valid(items: list[dict], *, collectors=None) -> dict:
     stats = {"shaped": 0, "approved": 0, "rejected": 0, "reasons": []}
     pending = _load(PENDING)
     keep = []
     approved = _load(APPROVED)
     known = {item.get("id") for item in approved.get("items", [])}
     for item in pending.get("items", []):
+        if collectors is not None and item.get("collector") not in collectors:
+            keep.append(item)
+            continue
         shaped = shape_event(item)
         if not shaped:
             keep.append(item)
@@ -84,15 +89,23 @@ def _approve_valid(items: list[dict]) -> dict:
 
 
 def cmd_fetch(args: argparse.Namespace) -> int:
+    try:
+        run_day = capture_run_day(getattr(args, "as_of", None))
+    except ValueError as exc:
+        print(str(exc))
+        return 2
+    previous, previous_available = previous_originals(ROOT / "data/raw/manifest.jsonl")
     reports = []
     total = 0
     fetchers = list(FETCHERS)
     if args.only:
         fetchers = [f for f in fetchers if f[0] == args.only]
+    if getattr(args, "civil_only", False):
+        fetchers = [f for f in fetchers if f[0] in CIVIL_SOURCES]
     for name, fn in fetchers:
         print(f"fetch {name} ...")
         try:
-            candidates, notes = fn()
+            candidates, notes = fn(as_of=run_day) if name in CIVIL_SOURCES else fn()
         except Exception as exc:  # noqa: BLE001
             notes = {"source": name, "error": str(exc), "blocked": False, "status": "blocked", "http": []}
             candidates = []
@@ -101,6 +114,11 @@ def cmd_fetch(args: argparse.Namespace) -> int:
         total += added
         notes["queued"] = added
         notes["candidate_count"] = len(candidates)
+        if name in CIVIL_SOURCES:
+            notes["run_day"] = run_day.isoformat()
+            notes["run_day_basis"] = SITE_TZ_NAME
+            notes["duplicate_candidates"] = len(candidates) - added
+            notes["raw_result"] = response_counts(notes, previous, previous_available)
         if llm_enabled():
             for cand in candidates:
                 try:
@@ -120,7 +138,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
     by_source = {r.get("source"): r for r in reports}
     prev_by_id = {}
     status_path = ROOT / "data" / "sources_status.json"
-    if args.only and status_path.exists():
+    if (args.only or getattr(args, "civil_only", False)) and status_path.exists():
         prev = json.loads(status_path.read_text(encoding="utf-8"))
         prev_by_id = {s.get("id"): s for s in prev.get("sources") or []}
     for spec in SOURCES:
@@ -153,6 +171,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                 ],
                 "notes": report.get("notes") or report.get("error") or report.get("terms"),
                 "blocked": bool(report.get("blocked")),
+                **({"civil_batch": {key: report.get(key) for key in ("run_day", "run_day_basis", "candidate_count", "duplicate_candidates", "missing_source_date", "date_excluded", "raw_result")}} if spec["collector"] in CIVIL_SOURCES and report else {}),
             }
         )
     dump_json(
@@ -171,7 +190,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
             "sources": status_rows,
         },
     )
-    approved = _approve_valid([])
+    approved = _approve_valid([], collectors=CIVIL_SOURCES if getattr(args, "civil_only", False) else None)
     print(f"done. {total} new queue items. auto-approved {approved['approved']}. pending={len(_load(PENDING).get('items', []))}")
     return 0
 
@@ -206,7 +225,11 @@ def cmd_publish(args: argparse.Namespace) -> int:
             }
             for n in raw
         ]
-    result = publish(collector_notes=notes)
+    try:
+        result = publish(as_of=getattr(args, "as_of", None), collector_notes=notes, check_runs=getattr(args, "check_runs", None), replay_output=getattr(args, "replay_output", None))
+    except (ValueError, OSError) as exc:
+        print(str(exc))
+        return 2
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if not result["rejected"] else 1
 
@@ -262,11 +285,16 @@ def main() -> int:
     names = [name for name, _ in FETCHERS]
     p_fetch = sub.add_parser("fetch", help="run deterministic fetchers into the review queue")
     p_fetch.add_argument("--only", choices=names)
+    p_fetch.add_argument("--civil-only", action="store_true", help="select only the four civil trade sources")
+    p_fetch.add_argument("--as-of", type=parse_run_day, help="explicit historical Swiss calendar date, YYYY-MM-DD")
     p_rev = sub.add_parser("review", help="list/approve/reject queue items")
     p_rev.add_argument("review_cmd", choices=["list", "approve", "reject"])
     p_rev.add_argument("--id")
     p_rev.add_argument("--note", default="")
-    sub.add_parser("publish", help="write events.json, scores, RSS, health from approved items")
+    p_publish = sub.add_parser("publish", help="write events.json, scores, RSS, health from approved items")
+    p_publish.add_argument("--as-of", type=parse_run_day, help="explicit historical Swiss calendar date, YYYY-MM-DD")
+    p_publish.add_argument("--replay-output", type=Path, help="required separate, non-existing export directory for --as-of")
+    p_publish.add_argument("--check-runs", type=Path, help="bounded local completion evidence directory outside the published tree")
     sub.add_parser("check-tz", help="require Europe/Zurich offsets on generated timestamps")
     p_imp = sub.add_parser("import", help="load extra seed events from JSON into the review queue")
     p_imp.add_argument("--file", required=True, help="path to {events:[...]} JSON (same schema as seed_events.json)")

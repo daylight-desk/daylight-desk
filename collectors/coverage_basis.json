@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "source_commit": "a1632c8f2d0456ee81434de7c56000a0c145795d",
+  "previous_commit": "4220b082824479eca06e32b877f8b169ae3c9f75",
+  "coverage_day": "2026-12-05",
+  "timezone": "Europe/Zurich",
+  "comparison": "same_effective_content_only_top_level_updated_at_differs",
+  "files": {
+    "data/scores.json": {
+      "sha256": "1212e4a80b9ea5d292789820c1304be785f78ed03353b5b9f3b0c6c1f77be80d",
+      "effective_content_sha256": "f4bffa4fc0baf4bea840efd8d8a2b540816ba2dc9847a8b7e76e898bff55ee09",
+      "previous_sha256": "1212e4a80b9ea5d292789820c1304be785f78ed03353b5b9f3b0c6c1f77be80d",
+      "previous_updated_at": null,
+      "updated_at": null
+    },
+    "data/alerts.json": {
+      "sha256": "d5a5921cc1612660cda2b7edca68442e9c4baacfefa59231ca6258981ff98100",
+      "effective_content_sha256": "60db0e71fdcb1cbbdc7f01037df3e589fb72fabe15c64c7eb63e423d187a9f24",
+      "previous_sha256": "d782326c8ee86489053678b578080ba209db6c354fd5fc55588cd7f1b11e7935",
+      "previous_updated_at": "2026-12-07T02:24:50+01:00",
+      "updated_at": "2026-12-08T02:08:34+01:00"
+    },
+    "data/weekly.json": {
+      "sha256": "71d530b4617c0320aec0a747f8e33a6ba414e743e5fc6a81e8f52f8dd17febc4",
+      "effective_content_sha256": "85ebf5fa874eba2edd45106eb2a74ac5bca7698cc28982b4f7c8ed0c72331128",
+      "previous_sha256": "b2878f71753bcf8daa7827440bd8f237cc3b32e7a7718763f3aa2e62a9724198",
+      "previous_updated_at": "2026-12-07T02:24:50+01:00",
+      "updated_at": "2026-12-08T02:08:34+01:00"
+    }
+  }
+}

@@ -7,6 +7,7 @@ import re
 from collectors.httputil import evidence, fetch
 from collectors.schema import event_id
 from collectors.textutil import clip, extract_main_text, hrefs, in_window, parse_cn_date, strip_html
+from collectors.runclock import resolve_run_day
 
 SOURCE_ID = "CN-04"
 LIST_URLS = (
@@ -17,24 +18,27 @@ LIST_URLS = (
 HINT = re.compile(r"日本|台湾|台灣")
 
 
-def parse_article(url: str, html: str) -> dict | None:
+def parse_article(url: str, html: str, *, as_of=None, original_sha256="") -> dict | None:
+    as_of = resolve_run_day(as_of)
     full = strip_html(html)
     text = extract_main_text(html) or full
     if not HINT.search(full):
         return None
-    published = parse_cn_date(full) or parse_cn_date(text)
-    if not in_window(published):
+    published = parse_cn_date(text)
+    if published and not in_window(published, as_of=as_of):
         return None
     direction = "china_taiwan" if any(t in full for t in ("台湾", "台灣")) and "日本" not in full else "china_japan"
     idx = min((i for i in (text.find("日本"), text.find("台湾"), text.find("台灣")) if i >= 0), default=0)
     quote = clip(text, 500, start=idx)
     title = {
-        "ja": f"中国側の公式立場：商務部（{published}）",
-        "en": f"PRC statement: MOFCOM ({published})",
-        "zh-Hant": f"中方表態：商務部（{published}）",
+        "ja": "中国側の公式立場：商務部",
+        "en": "PRC statement: MOFCOM",
+        "zh-Hant": "中方表態：商務部",
     }
     return {
-        "id": event_id("cn_mofcom", url, published or "", direction),
+        "id": event_id("cn_mofcom", url, published or "undated", direction, *([original_sha256] if not published else [])),
+        "source_date_status": "parsed" if published else "missing_source_date",
+        "original_sha256": original_sha256,
         "source_id": SOURCE_ID,
         "url": url,
         "direction": direction,
@@ -53,7 +57,8 @@ def parse_article(url: str, html: str) -> dict | None:
     }
 
 
-def run() -> tuple[list[dict], dict]:
+def run(*, as_of=None) -> tuple[list[dict], dict]:
+    as_of = resolve_run_day(as_of)
     http = []
     notes = {
         "source": "china_mofcom",
@@ -82,9 +87,11 @@ def run() -> tuple[list[dict], dict]:
         http.append(evidence(res))
         if not res.ok:
             continue
-        parsed = parse_article(url, res.text())
+        parsed = parse_article(url, res.text(), as_of=as_of, original_sha256=res.sha256)
         if parsed:
             notes["parsed"] += 1
             candidates.append(parsed)
+            if not parsed["published_at"]:
+                notes["missing_source_date"] = notes.get("missing_source_date", 0) + 1
     notes["status"] = "opened" if candidates else "partial"
     return candidates, notes

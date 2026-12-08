@@ -8,8 +8,9 @@ from datetime import date, datetime
 from html import unescape
 
 WINDOW_DAYS = 60
-AS_OF = date(2026, 12, 5)
-WINDOW_START = AS_OF.fromordinal(AS_OF.toordinal() - WINDOW_DAYS)
+# Non-trade callers keep their existing window until separately reviewed.
+# Civil trade callers must explicitly pass the day captured at their entry point.
+LEGACY_NON_TRADE_END = date(2026, 12, 5)
 
 _FW = str.maketrans("０１２３４５６７８９", "0123456789")
 DATE_ISO = re.compile(r"(20\d{2})[-/.](\d{1,2})[-/.](\d{1,2})")
@@ -39,14 +40,15 @@ def _int(token: str) -> int:
     return int(str(token).translate(_FW))
 
 
-def in_window(day: str | None) -> bool:
+def in_window(day: str | None, *, as_of: date | None = None) -> bool:
     if not day:
         return False
     try:
         d = date.fromisoformat(day[:10])
     except ValueError:
         return False
-    return WINDOW_START <= d <= AS_OF
+    end = as_of if as_of is not None else LEGACY_NON_TRADE_END
+    return end.fromordinal(end.toordinal() - WINDOW_DAYS) <= d <= end
 
 
 def parse_iso_date(text: str) -> str | None:
