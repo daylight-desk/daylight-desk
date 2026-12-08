@@ -1,0 +1,11 @@
+{
+  "schema_version": 2,
+  "timezone": "Europe/Zurich",
+  "scope": [
+    "japan_maff",
+    "japan_customs",
+    "taiwan_mof",
+    "china_mofcom"
+  ],
+  "records": []
+}
