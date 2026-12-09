@@ -3,7 +3,7 @@
   "timezone": "Europe/Zurich",
   "collector_success_at": "2026-12-08T02:08:34+01:00",
   "content_updated_at": "2026-12-08T02:08:34+01:00",
-  "generated_at": "2026-12-09T14:15:42+01:00",
+  "generated_at": "2026-12-09T20:06:34+01:00",
   "last_program_comparison_at": null,
   "last_full_confirmation_at": null,
   "coverage_held": true,
@@ -50,8 +50,8 @@
       "source": "japan_maff",
       "source_id": "JP-08",
       "status": "opened",
-      "parsed": 2,
-      "queued": 0,
+      "parsed": 1,
+      "queued": 1,
       "blocked": false
     },
     {
@@ -67,15 +67,15 @@
       "source_id": "JP-09",
       "status": "opened",
       "parsed": 1,
-      "queued": 0,
+      "queued": 1,
       "blocked": false
     },
     {
       "source": "taiwan_mof",
       "source_id": "TW-08-alt",
       "status": "opened",
-      "parsed": 1,
-      "queued": 0,
+      "parsed": 2,
+      "queued": 1,
       "blocked": false
     },
     {

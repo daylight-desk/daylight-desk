@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T02:08:34+01:00",
+  "fetched_at": "2026-12-09T20:06:34+01:00",
   "reports": [
     {
       "source": "taiwan_mnd",
@@ -12,7 +12,7 @@
           "blocked": true,
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-08T01:05:56+00:00",
+          "fetched_at_utc": "2026-12-09T19:03:45+00:00",
           "skipped": "robots",
           "content_type": ""
         }
@@ -34,8 +34,8 @@
           "error": null,
           "blocked": false,
           "bytes": 1820496,
-          "sha256": "9d61a324e9c7c3cc63f2f5569b7d1cf23334e1d06aef33ffa9f3510d26c5238d",
-          "fetched_at_utc": "2026-12-08T01:05:56+00:00",
+          "sha256": "9ad7c48091f073b3a4b08ae3aa5dae6f1f99eed2ad1b146505b3f9166ce4b4a1",
+          "fetched_at_utc": "2026-12-09T19:03:46+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -46,7 +46,7 @@
           "blocked": false,
           "bytes": 230060,
           "sha256": "86bbf20c84a61bd991e99d312e367c741c7a04ca2d8e925ba13100750c685bf6",
-          "fetched_at_utc": "2026-12-08T01:06:00+00:00",
+          "fetched_at_utc": "2026-12-09T19:03:49+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -57,7 +57,7 @@
           "blocked": false,
           "bytes": 86287,
           "sha256": "8db2e435d56ea45cb90eac5bd593f0a775b21070f20e93db38b73c8e216cd6f0",
-          "fetched_at_utc": "2026-12-08T01:06:03+00:00",
+          "fetched_at_utc": "2026-12-09T19:03:52+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -68,7 +68,7 @@
           "blocked": false,
           "bytes": 328442,
           "sha256": "50115d0893406482ca4569d5806bd3ae7dbe1ca3c7468867471e4b5296699e29",
-          "fetched_at_utc": "2026-12-08T01:06:06+00:00",
+          "fetched_at_utc": "2026-12-09T19:03:55+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -79,7 +79,7 @@
           "blocked": false,
           "bytes": 331421,
           "sha256": "9f1f2241eec924dde52adbba27e3f3b677c864d30890c3eb34380b2ac665733c",
-          "fetched_at_utc": "2026-12-08T01:06:08+00:00",
+          "fetched_at_utc": "2026-12-09T19:03:58+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -90,7 +90,7 @@
           "blocked": false,
           "bytes": 1122344,
           "sha256": "689b41ba3b5cccccb5f64bd825287e690043131009f60658300629d6a749408b",
-          "fetched_at_utc": "2026-12-08T01:06:11+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:01+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -101,7 +101,7 @@
           "blocked": false,
           "bytes": 256668,
           "sha256": "d754f97cbf3fc4938bf784a3ec0c2d76655bd7493c880a038addd910b9fddff4",
-          "fetched_at_utc": "2026-12-08T01:06:15+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:04+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -112,7 +112,7 @@
           "blocked": false,
           "bytes": 406152,
           "sha256": "711a2b51e69b51b98e5fa1fda1fd53d76b74afcf9ae13a259b4031fd16af5664",
-          "fetched_at_utc": "2026-12-08T01:06:17+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:07+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -123,7 +123,7 @@
           "blocked": false,
           "bytes": 328425,
           "sha256": "dc1d97e16265987ec1f87b6aca9f4afb678762404f48a46ec42b3b183e1ccd9b",
-          "fetched_at_utc": "2026-12-08T01:06:21+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:10+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -134,7 +134,7 @@
           "blocked": false,
           "bytes": 1467391,
           "sha256": "b86656f9217b3432d54bd1a8b3b2ba545b34103428ad30aa0fadbf0468d16d08",
-          "fetched_at_utc": "2026-12-08T01:06:23+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:13+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -145,7 +145,7 @@
           "blocked": false,
           "bytes": 274646,
           "sha256": "528933cff5aba8d4694a492ae3abfae8603cd4d37585519f83b048e01d87ae1c",
-          "fetched_at_utc": "2026-12-08T01:06:27+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:16+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -156,7 +156,7 @@
           "blocked": false,
           "bytes": 113618,
           "sha256": "04777666424980a8aa5856fd58b29f95af7e12647a415259d70e1b99d6176852",
-          "fetched_at_utc": "2026-12-08T01:06:30+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:19+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -167,7 +167,7 @@
           "blocked": false,
           "bytes": 348056,
           "sha256": "085e3d41856e778784ea6f01a3279ccf7ec20670034814ae89583b1218d58faa",
-          "fetched_at_utc": "2026-12-08T01:06:32+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:22+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         }
@@ -191,7 +191,7 @@
           "blocked": false,
           "bytes": 21211,
           "sha256": "0eaff74b52c94fa4f52437ba6db532c29427236297f5b256eae90b5d3ab8ab86",
-          "fetched_at_utc": "2026-12-08T01:06:36+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:25+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -200,9 +200,9 @@
           "status": 200,
           "error": null,
           "blocked": false,
-          "bytes": 60798,
-          "sha256": "c55ebaf4318f02d7cff2eceb830c647d0e9bfe230f4a2b8c223ef26dd2da5e8b",
-          "fetched_at_utc": "2026-12-08T01:06:39+00:00",
+          "bytes": 61094,
+          "sha256": "900d1bae8021be2ff2d8cd384b09366aa158fe3c60177856151b4a7f9af6065c",
+          "fetched_at_utc": "2026-12-09T19:04:29+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -213,7 +213,7 @@
           "blocked": false,
           "bytes": 62080,
           "sha256": "a88aed40eb29ac244e88454e858c81a61d605e4b86a67e249a67cb28eabc02ff",
-          "fetched_at_utc": "2026-12-08T01:06:43+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:32+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         },
@@ -224,7 +224,7 @@
           "blocked": false,
           "bytes": 61900,
           "sha256": "cff55c1380d7699f263760e919c2f9c0e173cb82d33e72f27895aef2bfbcbe93",
-          "fetched_at_utc": "2026-12-08T01:06:46+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:36+00:00",
           "skipped": null,
           "content_type": "application/pdf"
         }
@@ -245,9 +245,9 @@
           "status": 200,
           "error": null,
           "blocked": false,
-          "bytes": 2437814,
-          "sha256": "3750369254bc1e9a797bd1fc93157e34fcff19e371837e2f190106926ee3bc4d",
-          "fetched_at_utc": "2026-12-08T01:06:48+00:00",
+          "bytes": 2441291,
+          "sha256": "2432f4c7dfe1dcca9d1b85de839a8874492fb770ff35e3c2f1ec2e07e2cd1fc7",
+          "fetched_at_utc": "2026-12-09T19:04:38+00:00",
           "skipped": null,
           "content_type": "text/xml;charset=UTF-8"
         },
@@ -257,8 +257,8 @@
           "error": null,
           "blocked": false,
           "bytes": 64372,
-          "sha256": "149f85d9e5398f979e0aa3afa40b43508c37d7a60bc980bf003e4829ce0651f1",
-          "fetched_at_utc": "2026-12-08T01:06:57+00:00",
+          "sha256": "b0ce08befcfab64e43de421170a97d068fae04ecf66e849f44022d834ab07a17",
+          "fetched_at_utc": "2026-12-09T19:04:53+00:00",
           "skipped": null,
           "content_type": "text/html;charset=utf-8"
         }
@@ -281,7 +281,7 @@
           "blocked": false,
           "bytes": 42429,
           "sha256": "4b94cea63206acdb7562b2f1de1102788eb4db2d0ca282e41324b7b523b9d586",
-          "fetched_at_utc": "2026-12-08T01:07:00+00:00",
+          "fetched_at_utc": "2026-12-09T19:04:56+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -292,16 +292,30 @@
           "blocked": false,
           "bytes": 57358,
           "sha256": "e30330dcbb2a1c7fbee1fb0b307b03b680c35a99e9e5bc3cef6e10f8cfea828d",
-          "fetched_at_utc": "2026-12-08T01:07:03+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:00+00:00",
           "skipped": null,
           "content_type": "text/html"
         }
       ],
-      "parsed": 2,
+      "parsed": 1,
       "blocked": false,
       "status": "opened",
-      "queued": 0,
-      "candidate_count": 2,
+      "missing_source_date": 1,
+      "date_excluded": 1,
+      "queued": 1,
+      "candidate_count": 1,
+      "run_day": "2026-12-09",
+      "run_day_basis": "Europe/Zurich",
+      "duplicate_candidates": 0,
+      "raw_result": {
+        "new_originals": 0,
+        "unchanged_originals": 2,
+        "restored_originals": 0,
+        "failed_requests": 0,
+        "unclassified_originals": 0,
+        "outcome": "unchanged_originals_only_not_review_attestation",
+        "previous_manifest_available": true
+      },
       "llm": "disabled"
     },
     {
@@ -315,7 +329,7 @@
           "blocked": false,
           "bytes": 1820144,
           "sha256": "b1c547cd5a08e8bd03f5a7d04f500a13fcba493ea8b973a74998736e531eff81",
-          "fetched_at_utc": "2026-12-08T01:07:06+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:03+00:00",
           "skipped": null,
           "content_type": "text/xml"
         }
@@ -338,7 +352,7 @@
           "blocked": false,
           "bytes": 15821,
           "sha256": "93ef831a6db8021d58c4ada68a91e9ab13e4b57dd444cf7781ecf4969e064720",
-          "fetched_at_utc": "2026-12-08T01:07:10+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:07+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -349,7 +363,7 @@
           "blocked": false,
           "bytes": 34897,
           "sha256": "188f59937530a69e2a79b1c2709a80361d4464c9a293337025b82153d2e99dad",
-          "fetched_at_utc": "2026-12-08T01:07:14+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:11+00:00",
           "skipped": null,
           "content_type": "text/html"
         }
@@ -357,8 +371,21 @@
       "parsed": 1,
       "blocked": false,
       "status": "opened",
-      "queued": 0,
+      "missing_source_date": 1,
+      "queued": 1,
       "candidate_count": 1,
+      "run_day": "2026-12-09",
+      "run_day_basis": "Europe/Zurich",
+      "duplicate_candidates": 0,
+      "raw_result": {
+        "new_originals": 0,
+        "unchanged_originals": 2,
+        "restored_originals": 0,
+        "failed_requests": 0,
+        "unclassified_originals": 0,
+        "outcome": "unchanged_originals_only_not_review_attestation",
+        "previous_manifest_available": true
+      },
       "llm": "disabled"
     },
     {
@@ -370,18 +397,31 @@
           "status": 200,
           "error": null,
           "blocked": false,
-          "bytes": 342098,
-          "sha256": "90a468b0befb1b7e9857ee8532eb1315f0fa60af83b3d165465f47f426336843",
-          "fetched_at_utc": "2026-12-08T01:07:17+00:00",
+          "bytes": 343129,
+          "sha256": "24e2e5a51df7fde9ded7c7525cbf20e961de4cdea72a730a50d4dd21ef472e73",
+          "fetched_at_utc": "2026-12-09T19:05:14+00:00",
           "skipped": null,
           "content_type": "application/octet-stream"
         }
       ],
-      "parsed": 1,
+      "parsed": 2,
       "blocked": false,
       "status": "opened",
-      "queued": 0,
-      "candidate_count": 1,
+      "missing_source_date": 2,
+      "queued": 1,
+      "candidate_count": 2,
+      "run_day": "2026-12-09",
+      "run_day_basis": "Europe/Zurich",
+      "duplicate_candidates": 1,
+      "raw_result": {
+        "new_originals": 1,
+        "unchanged_originals": 0,
+        "restored_originals": 0,
+        "failed_requests": 0,
+        "unclassified_originals": 0,
+        "outcome": "changed_originals_require_verification",
+        "previous_manifest_available": true
+      },
       "llm": "disabled"
     },
     {
@@ -393,9 +433,31 @@
           "status": 200,
           "error": null,
           "blocked": false,
-          "bytes": 63498,
-          "sha256": "16c7afa9c1b8eb1e41551ded60539b266c5b334128eb94b59fb35193b1e39510",
-          "fetched_at_utc": "2026-12-08T01:07:22+00:00",
+          "bytes": 63496,
+          "sha256": "49635406b1b3d1a11b4926b8507c23d1ebb05c46d182d70da1b0b2b09dac6f02",
+          "fetched_at_utc": "2026-12-09T19:05:21+00:00",
+          "skipped": null,
+          "content_type": "text/html"
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261209_12076019.shtml",
+          "status": 200,
+          "error": null,
+          "blocked": false,
+          "bytes": 67520,
+          "sha256": "e09337894b54a7f65c068ec1a68f4ccbe99a09059098161dfd88ce72800c9a80",
+          "fetched_at_utc": "2026-12-09T19:05:24+00:00",
+          "skipped": null,
+          "content_type": "text/html"
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261208_12075139.shtml",
+          "status": 200,
+          "error": null,
+          "blocked": false,
+          "bytes": 65992,
+          "sha256": "600c29132e282f5657b27deab1407af59b48ce6c2539dd2f1066c74c1623ff4b",
+          "fetched_at_utc": "2026-12-09T19:05:27+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -404,9 +466,9 @@
           "status": 200,
           "error": null,
           "blocked": false,
-          "bytes": 65978,
-          "sha256": "c0f8e3ed96f68e702ff9eb50a55859a0241a7c2d91b3279232f32229acb69356",
-          "fetched_at_utc": "2026-12-08T01:07:25+00:00",
+          "bytes": 66412,
+          "sha256": "56f61129296aa4861e6c81c06425976e4fbbb576ce22b5f6c002574ddfd8c6fb",
+          "fetched_at_utc": "2026-12-09T19:05:30+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -417,7 +479,7 @@
           "blocked": false,
           "bytes": 69167,
           "sha256": "439cfe7a8aef22adc778f7d860f65640746c5b7c39d18f8bb87e4a854f2ed272",
-          "fetched_at_utc": "2026-12-08T01:07:28+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:33+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -428,7 +490,7 @@
           "blocked": false,
           "bytes": 66765,
           "sha256": "b4d7ece77815911957271e379be85e887249b7656b86a9bcda0f30a97de5a2a7",
-          "fetched_at_utc": "2026-12-08T01:07:32+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:36+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -439,7 +501,7 @@
           "blocked": false,
           "bytes": 66816,
           "sha256": "250f2d625fe6fed6e66c7ffc74d4a556ce61c35a96a774f4afd6c8873a9dc92c",
-          "fetched_at_utc": "2026-12-08T01:07:35+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:40+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -450,7 +512,7 @@
           "blocked": false,
           "bytes": 64916,
           "sha256": "0057622535ef80881879e9ef1cd7a932ac2f7c0e1ac560360b4364c765598305",
-          "fetched_at_utc": "2026-12-08T01:07:38+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:42+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -461,7 +523,7 @@
           "blocked": false,
           "bytes": 66561,
           "sha256": "1841e0bea795cca93f72f544f00ffacbbf8a9a59fe2062b19414a122b4015f86",
-          "fetched_at_utc": "2026-12-08T01:07:41+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:46+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -472,7 +534,7 @@
           "blocked": false,
           "bytes": 65677,
           "sha256": "d82f953a358564ddab9f39f91de0a23af3366564be084a7290f944d3099e165e",
-          "fetched_at_utc": "2026-12-08T01:07:43+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:48+00:00",
           "skipped": null,
           "content_type": "text/html"
         },
@@ -483,29 +545,7 @@
           "blocked": false,
           "bytes": 66691,
           "sha256": "fc34983d1b64327fdd11f1fadb124d4dc559449b5196598b82124f08708b2fac",
-          "fetched_at_utc": "2026-12-08T01:07:47+00:00",
-          "skipped": null,
-          "content_type": "text/html"
-        },
-        {
-          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261124_12066219.shtml",
-          "status": 200,
-          "error": null,
-          "blocked": false,
-          "bytes": 65444,
-          "sha256": "0fa3040387656aae93e51c34aef8ffa4ca77290ac14f540e6bdc831c2b93c625",
-          "fetched_at_utc": "2026-12-08T01:07:50+00:00",
-          "skipped": null,
-          "content_type": "text/html"
-        },
-        {
-          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261123_12065449.shtml",
-          "status": 200,
-          "error": null,
-          "blocked": false,
-          "bytes": 71453,
-          "sha256": "05d3f5a2c24745e66c078446f49f62c9b0d9fce5d9849a4bc7ce101d791078a6",
-          "fetched_at_utc": "2026-12-08T01:07:53+00:00",
+          "fetched_at_utc": "2026-12-09T19:05:51+00:00",
           "skipped": null,
           "content_type": "text/html"
         }
@@ -527,8 +567,19 @@
           "error": null,
           "blocked": false,
           "bytes": 16503,
-          "sha256": "d82d6a03173c4b7644cb5c19cb1d006333b8691fd7aea2f5fca5e4ee2cfaf961",
-          "fetched_at_utc": "2026-12-08T01:07:56+00:00",
+          "sha256": "21a2543e880fa6ed58969f8e6a3f6bfe3131fb697f349958fc03a7ed326a4d2e",
+          "fetched_at_utc": "2026-12-09T19:05:55+00:00",
+          "skipped": null,
+          "content_type": "text/html; charset=gb2312"
+        },
+        {
+          "url": "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202612/t20261209_12828957.htm",
+          "status": 200,
+          "error": null,
+          "blocked": false,
+          "bytes": 25600,
+          "sha256": "0966e8c55edddc6f548f1c709e68a643330aced529b23f563dc5aec2b78867bc",
+          "fetched_at_utc": "2026-12-09T19:05:59+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -539,7 +590,7 @@
           "blocked": false,
           "bytes": 29923,
           "sha256": "93162f3fc7777756f826ee93f5165ce5f7099a88f5a862c0727899623a75b159",
-          "fetched_at_utc": "2026-12-08T01:08:00+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:03+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -550,7 +601,7 @@
           "blocked": false,
           "bytes": 23988,
           "sha256": "74e686680054412dcfb855128dc0a1e2460af9a11988ebb8129e2fe7259d1fd8",
-          "fetched_at_utc": "2026-12-08T01:08:02+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:05+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -561,7 +612,7 @@
           "blocked": false,
           "bytes": 20379,
           "sha256": "af7a6e8dc81095f06a5b5e283cca1e69880bea0e3545fed379521ee014391f1e",
-          "fetched_at_utc": "2026-12-08T01:08:06+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:08+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -572,7 +623,7 @@
           "blocked": false,
           "bytes": 23156,
           "sha256": "1174a90ce2319e0731059248edd1264485ac756e3b2c0fe4cf7aa4f6714e0b06",
-          "fetched_at_utc": "2026-12-08T01:08:09+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:11+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -583,7 +634,7 @@
           "blocked": false,
           "bytes": 26213,
           "sha256": "444afb57c8b3039cc184d996aad841a8e37e37046ea03274d7e3ecf5fadd2763",
-          "fetched_at_utc": "2026-12-08T01:08:11+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:14+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -594,7 +645,7 @@
           "blocked": false,
           "bytes": 20117,
           "sha256": "6dca8e9b3eabab32a52c1f3828205cbf6d15edd9a64018bbb35615ee55b5c7a1",
-          "fetched_at_utc": "2026-12-08T01:08:16+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:18+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -605,7 +656,7 @@
           "blocked": false,
           "bytes": 24400,
           "sha256": "138cf1dbfdd8b44fee56305152b6abecd7b5011689805cfa661ff2d5cc6bf75e",
-          "fetched_at_utc": "2026-12-08T01:08:17+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:22+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -616,7 +667,7 @@
           "blocked": false,
           "bytes": 26964,
           "sha256": "307d390a80e3328e6a161e588df292c70dcb4f2327436b1e09f2df5925d0d3eb",
-          "fetched_at_utc": "2026-12-08T01:08:21+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:23+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         },
@@ -627,18 +678,7 @@
           "blocked": false,
           "bytes": 24765,
           "sha256": "7b1a98384d3040a040f403d3d707bb2a24fa33c5dcaee2c4cfa7ef44b2048832",
-          "fetched_at_utc": "2026-12-08T01:08:24+00:00",
-          "skipped": null,
-          "content_type": "text/html; charset=gb2312"
-        },
-        {
-          "url": "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202609/t20260923_12814547.htm",
-          "status": 200,
-          "error": null,
-          "blocked": false,
-          "bytes": 25365,
-          "sha256": "cf86cdb015550b276db3e23eca21197755516597581d3a59b8a7070ab24a930e",
-          "fetched_at_utc": "2026-12-08T01:08:28+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:26+00:00",
           "skipped": null,
           "content_type": "text/html; charset=gb2312"
         }
@@ -661,7 +701,7 @@
           "blocked": true,
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-08T01:08:29+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:28+00:00",
           "skipped": "robots",
           "content_type": ""
         },
@@ -672,7 +712,7 @@
           "blocked": true,
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-08T01:08:29+00:00",
+          "fetched_at_utc": "2026-12-09T19:06:28+00:00",
           "skipped": "robots",
           "content_type": ""
         },
@@ -681,9 +721,9 @@
           "status": 200,
           "error": null,
           "blocked": false,
-          "bytes": 16821,
-          "sha256": "f088fbd286d641356f82d35cb4363b8430283dd8401d3c94c6fbd80fce11b66d",
-          "fetched_at_utc": "2026-12-08T01:08:29+00:00",
+          "bytes": 16062,
+          "sha256": "64963f35720dec4da455794cbda1bc6fdf45336f6d24f4995cfa1b37e85f264c",
+          "fetched_at_utc": "2026-12-09T19:06:28+00:00",
           "skipped": null,
           "content_type": "text/html"
         }
@@ -693,6 +733,18 @@
       "status": "partial",
       "queued": 0,
       "candidate_count": 0,
+      "run_day": "2026-12-09",
+      "run_day_basis": "Europe/Zurich",
+      "duplicate_candidates": 0,
+      "raw_result": {
+        "new_originals": 1,
+        "unchanged_originals": 0,
+        "restored_originals": 0,
+        "failed_requests": 2,
+        "unclassified_originals": 0,
+        "outcome": "partial_or_failed",
+        "previous_manifest_available": true
+      },
       "llm": "disabled"
     }
   ]

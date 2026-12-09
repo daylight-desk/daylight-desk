@@ -771,7 +771,80 @@
       "collector": "cn_jp_seed",
       "deduped": true,
       "review_note": "duplicate of existing seed or JCG monthly territorial-sea slice"
+    },
+    {
+      "id": "7a3a1e001a1651cb",
+      "source_date_status": "missing_source_date",
+      "original_sha256": "4b94cea63206acdb7562b2f1de1102788eb4db2d0ca282e41324b7b523b9d586",
+      "source_id": "JP-08",
+      "url": "https://www.maff.go.jp/j/export/e_info/hukushima_kakukokukensa.html",
+      "direction": "china_japan",
+      "domain": "economic",
+      "grade": "elevated",
+      "occurred_at": null,
+      "published_at": null,
+      "quote": "東京電力福島第一原子力発電所事故及びALPS処理水の海洋放出に伴う諸外国・地域の輸入規制への対応 2011年3月11日に発生した東京電力福島第一原子力発電所事故及び2023年8月24日に開始したALPS処理水の海洋放出に伴い、日本の食品に対し放射性物質に係る規制を実施している国・地域があります。 1.諸外国・地域の規制措置等 (1) 輸入規制の概要 (2) 輸入規制撤廃の経緯 (3) 諸外国・地域の規制措置 アジア ロシア・CIS (4) 諸外国・地域における規制措置の変遷 諸外国・地域における規制措置の変遷 2.日本における食品の安全性確保に関する資料 上記資料及び関連情報の英語版は以下のページをご覧ください。",
+      "title": {
+        "ja": "農水省：対華の輸入規制ページ（日本側の公式立場）",
+        "en": "Japan MAFF: PRC import-restriction page (Japan statement)",
+        "zh-Hant": "日本農林水產省：對華輸入規制頁（日方表態）"
+      },
+      "publisher": "Ministry of Agriculture, Forestry and Fisheries of Japan",
+      "country": "japan",
+      "collector": "japan_maff",
+      "assets": {},
+      "queued_at": "2026-12-09T20:05:03+01:00",
+      "status": "pending"
+    },
+    {
+      "id": "92d5c144b88675d5",
+      "source_date_status": "missing_source_date",
+      "original_sha256": "93ef831a6db8021d58c4ada68a91e9ab13e4b57dd444cf7781ecf4969e064720",
+      "source_id": "JP-09",
+      "url": "https://www.customs.go.jp/toukei/info/index.htm",
+      "direction": "china_japan",
+      "domain": "economic",
+      "grade": "normal",
+      "occurred_at": null,
+      "published_at": null,
+      "quote": "財務省貿易統計 Trade Statistics of Japan。新着情報 12月08日 令和8年11月上中旬分速報発表 11月06日 貿易統計ホームページにおける公表形式の変更について 08月07日 （更新）貿易統計におけるASEANの貿易指数について 07月30日 財務省貿易統計の令和8年6月分（e-Stat掲載）の一部掲載の遅延解消について 過去の新着情報一覧へ 報道発表 令和8年10月の貿易総額（速報値） 詳細な資料はこちら 輸出額 11兆7,688億円（前年同月比 20.5％） 輸入額 12兆2,453億円（前年同月比 21.6％） 差引額 ▲4,765億円 次回公表予定日 12月16日 詳細な公表予定日はこちら ピックアップ 統計の概要 統計の目的 貿易統計検索 検索ページ 普通貿易統計 国別総額表 統計品別表 品別国別表 他の統計表で検索したい場合はこちら 正誤情報 特殊貿易統計 船舶・航空機統計 参考資料 年別輸出入総額の推移表（1950年以降） 輸出入額の推移（地域（国）別･主要商品別）（1979年以降） 貿易統計過去データ（1970年〜1987年）",
+      "title": {
+        "ja": "財務省貿易統計：令和8年6月分（日本側の公式立場）",
+        "en": "Japan Customs trade statistics: 令和8年6月分 (Japan statement)",
+        "zh-Hant": "日本財務省貿易統計：令和8年6月分（日方表態）"
+      },
+      "publisher": "Ministry of Finance / Japan Customs",
+      "country": "japan",
+      "collector": "japan_customs",
+      "assets": {},
+      "queued_at": "2026-12-09T20:05:14+01:00",
+      "status": "pending"
+    },
+    {
+      "id": "3fa8537e9e9f38e5",
+      "source_id": "TW-08-alt",
+      "url": "https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv",
+      "direction": "china_taiwan",
+      "domain": "economic",
+      "grade": "normal",
+      "occurred_at": null,
+      "published_at": null,
+      "reference_period_start": "2026-11-01",
+      "source_date_status": "missing_source_date",
+      "original_sha256": "24e2e5a51df7fde9ded7c7525cbf20e961de4cdea72a730a50d4dd21ef472e73",
+      "quote": "Exports to Country (Unit: US$ Thousand) 2026年11月；中國大陸(千元) 12461834",
+      "title": {
+        "ja": "台湾財政部：対中国大陸輸出 2026年11月（台湾側の公式立場）",
+        "en": "Taiwan MOF: exports to mainland 2026年11月 (Taiwan statement)",
+        "zh-Hant": "臺灣財政部：對中國大陸出口 2026年11月（台方表態）"
+      },
+      "publisher": "Ministry of Finance, ROC (Taiwan)",
+      "country": "taiwan",
+      "collector": "taiwan_mof",
+      "assets": {},
+      "queued_at": "2026-12-09T20:05:21+01:00",
+      "status": "pending"
     }
   ],
-  "updated_at": "2026-12-08T02:08:34+01:00"
+  "updated_at": "2026-12-09T20:06:34+01:00"
 }
