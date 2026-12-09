@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "japan-customs-advance-list-20261208",
+      "source": "japan_customs",
+      "source_commit": "a1632c8f2d0456ee81434de7c56000a0c145795d",
+      "source_url": "https://www.customs.go.jp/toukei/info/index.htm",
+      "source_publisher": "Japan Customs / 財務省貿易統計",
+      "original_sha256": "93ef831a6db8021d58c4ada68a91e9ab13e4b57dd444cf7781ecf4969e064720",
+      "original_bytes": 15821,
+      "original_encoding": "shift_jis",
+      "observed_at": "2026-12-08T02:07:10+01:00",
+      "source_date_text": "12月08日",
+      "publication_date": null,
+      "statistical_period_text": "令和8年11月上中旬分",
+      "original_title": "令和8年11月上中旬分速報発表",
+      "linked_url": "https://www.customs.go.jp/toukei/latest/index.htm",
+      "title": {
+        "ja": "財務省貿易統計の一覧に11月上中旬分の速報",
+        "zh-Hant": "日本海關列表刊登11月上中旬貿易統計速報",
+        "en": "Japan Customs lists advance trade statistics for early and mid-November"
+      },
+      "summary": {
+        "ja": "保存した財務省貿易統計の一覧には「令和8年11月上中旬分速報発表」が掲載され、日付欄は「12月08日」となっています。本欄はこの一覧項目を記録します。リンク先の統計表の内容や数値は今回の照合範囲に含まれていません。",
+        "zh-Hant": "保存的日本海關貿易統計列表刊登「令和8年11月上中旬分速報発表」，日期欄為「12月08日」。本則記錄這一列表項目；所連結統計表的內容與數值不在本次核對範圍內。",
+        "en": "The saved Japan Customs trade-statistics list contains “令和8年11月上中旬分速報発表”, with “12月08日” in its date field. This note records that list entry. The linked statistical tables and their figures are outside this check's scope."
+      }
+    }
+  ]
+}

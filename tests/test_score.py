@@ -265,6 +265,7 @@ class TimezoneTests(unittest.TestCase):
         payload = '{"timezone": "Europe/Zurich", "as_of_timezone": "Europe/Zurich", "updated_at": "2026-12-05T12:00:00+01:00"}\n'
         (tmp / "data/events.json").write_text(payload, encoding="utf-8")
         (tmp / "data/daily_checks.json").write_text('{"timezone":"Europe/Zurich","records":[]}', encoding="utf-8")
+        (tmp / "data/economic_updates.json").write_text('{"timezone":"Europe/Zurich","records":[]}', encoding="utf-8")
         for name in ("scores.json", "health.json", "sources.json", "alerts.json", "weekly.json"):
             (tmp / "data" / name).write_text(payload, encoding="utf-8")
         feed = (
@@ -279,6 +280,9 @@ class TimezoneTests(unittest.TestCase):
         (tmp / "weekly-en.xml").write_text(feed, encoding="utf-8")
         (tmp / "weekly-zh-Hant.xml").write_text(feed, encoding="utf-8")
         assert_build_clocks(tmp)
+        (tmp / "data/economic_updates.json").write_text('{"timezone":"Europe/Zurich","records":[{"observed_at":"2026-12-08T01:07:10Z"}]}', encoding="utf-8")
+        with self.assertRaises(SystemExit):
+            assert_build_clocks(tmp)
 
 
 class DigestTests(unittest.TestCase):

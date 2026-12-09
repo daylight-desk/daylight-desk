@@ -391,3 +391,10 @@ td .chip { white-space: nowrap; margin-top: 4px; }
 .daily-day { font-variant-numeric: tabular-nums; }
 .daily-note { color: var(--ink-soft); font-size: 14px; }
 .daily-checks a { overflow-wrap: anywhere; }
+:root .source-update-meta {display:flex;flex-wrap:wrap;gap:0.5rem 2rem;margin:1rem 0;}
+:root .source-update-meta div {min-width:0;}
+:root .source-update-meta dt {font-size:0.85rem;color:var(--ink-soft);}
+:root .source-update-meta dd {margin:0;}
+:root .source-update blockquote {margin:1rem 0;padding:0.6rem 1rem;border-left:3px solid currentColor;}
+:root .source-update-hash {overflow-wrap:anywhere;word-break:break-word;}
+:root .source-update details {margin-top:1rem;}

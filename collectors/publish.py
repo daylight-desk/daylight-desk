@@ -71,6 +71,8 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
 
 
 def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, historical_replay, run_verifier):
+    from collectors.economic_updates import build_updates, write_updates
+    source_updates = build_updates(ROOT) if (ROOT / 'content/economic_updates.json').exists() else None
     if check_runs is not None and check_runs.resolve().is_relative_to(root.resolve()):
         raise ValueError("check evidence must remain outside the published tree")
     daily = compile_checks(check_runs, run_verifier=run_verifier)
@@ -165,6 +167,8 @@ def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, hist
         if not content_unchanged:
             _write_rss(public_events, root=root)
     dump_json(data / "daily_checks.json", daily)
+    if source_updates is not None:
+        write_updates(data / "economic_updates.json", source_updates)
     dump_json(
         data / "health.json",
         {

@@ -35,6 +35,7 @@ BUILD_OUTPUT_PATHS = (
     "data/alerts.json",
     "data/weekly.json",
     "data/daily_checks.json",
+    "data/economic_updates.json",
     "feed.xml",
     "feed-en.xml",
     "feed-zh-Hant.xml",

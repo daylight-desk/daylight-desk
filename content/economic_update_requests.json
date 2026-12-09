@@ -1,0 +1,42 @@
+{
+  "source_commit": "a1632c8f2d0456ee81434de7c56000a0c145795d",
+  "source_status_sha256": "da677942942b4dd9e566f85bd3351c3f87db320b5d5b484e0639024df6b429fa",
+  "sources": [
+    {
+      "id": "JP-09",
+      "collector": "japan_customs",
+      "name": {
+        "ja": "財務省貿易統計",
+        "en": "Japan Customs trade statistics",
+        "zh-Hant": "財務省貿易統計"
+      },
+      "country": "japan",
+      "url": "https://www.customs.go.jp/toukei/info/index.htm",
+      "status": "opened",
+      "events_queued": 0,
+      "parsed": 1,
+      "http": [
+        {
+          "url": "https://www.customs.go.jp/toukei/info/index.htm",
+          "status": 200,
+          "error": null,
+          "bytes": 15821,
+          "sha256": "93ef831a6db8021d58c4ada68a91e9ab13e4b57dd444cf7781ecf4969e064720",
+          "fetched_at_utc": "2026-12-08T01:07:10+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.customs.go.jp/toukei/info/tsdl.htm",
+          "status": 200,
+          "error": null,
+          "bytes": 34897,
+          "sha256": "188f59937530a69e2a79b1c2709a80361d4464c9a293337025b82153d2e99dad",
+          "fetched_at_utc": "2026-12-08T01:07:14+00:00",
+          "skipped": null
+        }
+      ],
+      "notes": null,
+      "blocked": false
+    }
+  ]
+}
