@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/Zurich",
+  "originals": [
+    {
+      "source_url": "https://www.customs.go.jp/toukei/info/index.htm",
+      "original_sha256": "93ef831a6db8021d58c4ada68a91e9ab13e4b57dd444cf7781ecf4969e064720",
+      "first_retrieved_at": "2026-12-08T02:07:10+01:00",
+      "basis": "earliest_successful_source_content_manifest_record"
+    }
+  ]
+}
