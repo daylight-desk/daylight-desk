@@ -68,7 +68,12 @@ const DailyChecks = (() => {
       const names = values => values.map(s => t("dailySource_" + s)).join(LANG === "en" ? ", " : "、");
       if (result.checked_sources.length) add("p", `${t("dailyChecked")}: ${names(result.checked_sources)}`);
       if (result.confirmed_sources.length) add("p", `${t("dailyConfirmed")}: ${names(result.confirmed_sources)}`);
-      if (result.unchecked_sources.length) add("p", `${t("dailyUnchecked")}: ${names(result.unchecked_sources)}`);
+      const changed = (result.source_results || []).filter(r => r.category === "changed_pending" || r.changed_originals > 0).map(r => r.source);
+      const unavailable = (result.source_results || []).filter(r => r.category === "unavailable" || r.failed_requests > 0).map(r => r.source);
+      const awaiting = result.unchecked_sources.filter(s => !changed.includes(s) && !unavailable.includes(s));
+      if (changed.length) add("p", `${t("dailyChangedPending")}: ${names(changed)}`);
+      if (unavailable.length) add("p", `${t("dailyUnavailable")}: ${names(unavailable)}`);
+      if (awaiting.length) add("p", `${t("dailyUnchecked")}: ${names(awaiting)}`);
       if (result.checked_at) add("p", `${t("dailyCompleted")}: ${UpdateTimes.format(Date.parse(result.checked_at))}`);
       if (result.collection_days && result.collection_days.length) add("p", `${t("dailyBatchDay")}: ${result.collection_days.join(", ")} (${zone})`);
       const checkedUrls = (result.source_results || []).filter(row => row.complete && row.collection_days && row.collection_days.length === 1 && row.collection_days[0] === result.day).flatMap(row => row.urls || []);

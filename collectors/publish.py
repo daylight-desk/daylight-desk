@@ -12,7 +12,7 @@ from collectors.authority import score_sources
 from collectors.digest import build_notices, build_weekly, week_end_rfc
 from collectors.httputil import dump_json
 from collectors.queue import APPROVED, _load
-from collectors.daily_checks import compile_checks, instant as check_instant, file_bytes as check_file, without_run_confirmation
+from collectors.daily_checks import compile_checks, instant as check_instant, file_bytes as check_file, revalidate_retained, without_run_confirmation
 from collectors.coverage_anchor import supported_day, create_replay
 from collectors.runclock import capture_run_day
 from collectors.schema import COPYRIGHT_LINE, CORRECTIONS_CONTACT, EDITORIAL, V1_DIRECTIONS, without_language_metadata
@@ -73,6 +73,9 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
 def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, historical_replay, run_verifier):
     from collectors.economic_updates import build_updates, write_updates
     source_updates = build_updates(ROOT) if (ROOT / 'content/economic_updates.json').exists() else None
+    from collectors.latest_information import build_retrieval_index
+    retrieval_index = build_retrieval_index(ROOT, source_updates)
+    from collectors.home_updates import build_home_updates
     if check_runs is not None and check_runs.resolve().is_relative_to(root.resolve()):
         raise ValueError("check evidence must remain outside the published tree")
     daily = compile_checks(check_runs, run_verifier=run_verifier)
@@ -80,7 +83,9 @@ def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, hist
     if previous_daily:
         if previous_daily.get("timezone") != SITE_TZ_NAME or previous_daily.get("scope") != daily["scope"]:
             raise ValueError("previous daily scope or timezone mismatch")
-        retained = {record["record_id"]: without_run_confirmation(record) for record in previous_daily["records"]}
+        # Strip unsupported public confirmation first, as before. A primary
+        # lookup then receives this fixed fact record and may fill only proof.
+        retained = {record["record_id"]: revalidate_retained(without_run_confirmation(record), run_verifier) for record in previous_daily["records"]}
         retained.update({record["record_id"]: record for record in daily["records"]})
         if len(retained) > 4096:
             raise ValueError("daily history budget reached; no records were discarded")
@@ -141,6 +146,8 @@ def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, hist
         "events": accepted,
         "aliases": {},
     }
+    # Validate before the first output write, using only accepted records.
+    home_updates = build_home_updates(ROOT, payload, source_updates)
     dump_json(data / "events.json", payload)
     _write_events_csv(accepted, data=data)
     _write_sources_json(accepted, content_stamp=content_stamp, data=data)
@@ -167,6 +174,8 @@ def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, hist
         if not content_unchanged:
             _write_rss(public_events, root=root)
     dump_json(data / "daily_checks.json", daily)
+    dump_json(data / "latest_retrievals.json", retrieval_index)
+    dump_json(data / "home_updates.json", home_updates)
     if source_updates is not None:
         write_updates(data / "economic_updates.json", source_updates)
     dump_json(

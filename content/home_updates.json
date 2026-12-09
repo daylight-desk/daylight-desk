@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "reference": {
+        "kind": "note",
+        "id": "japan-customs-advance-list-20261208"
+      },
+      "kind": "official_notice",
+      "source_url": "https://www.customs.go.jp/toukei/info/index.htm",
+      "original_sha256": "93ef831a6db8021d58c4ada68a91e9ab13e4b57dd444cf7781ecf4969e064720"
+    },
+    {
+      "reference": {
+        "kind": "event",
+        "id": "2ce3b318b03f2c25"
+      },
+      "kind": "page_snapshot",
+      "source_url": "https://www.customs.go.jp/toukei/info/index.htm",
+      "original_sha256": "1708185f8305663a7eaffdde277a759047889c25e7c27ee2aee9fba54cf91ec8",
+      "encoding": "cp932",
+      "title": {
+        "ja": "財務省貿易統計の一覧ページの保存記録",
+        "zh-Hant": "日本海關貿易統計列表的頁面快照",
+        "en": "Saved snapshot of the Japan Customs trade-statistics list"
+      }
+    },
+    {
+      "reference": {
+        "kind": "event",
+        "id": "52b369eb14f6e145"
+      },
+      "kind": "page_snapshot",
+      "source_url": "https://www.maff.go.jp/j/export/e_info/hukushima_kakukokukensa.html",
+      "original_sha256": "4b94cea63206acdb7562b2f1de1102788eb4db2d0ca282e41324b7b523b9d586",
+      "encoding": "utf-8",
+      "title": {
+        "ja": "農林水産省の輸入規制対応ページの保存記録",
+        "zh-Hant": "日本農林水產省輸入規制頁面的快照",
+        "en": "Saved snapshot of the MAFF import-restrictions page"
+      }
+    }
+  ]
+}

@@ -398,3 +398,17 @@ td .chip { white-space: nowrap; margin-top: 4px; }
 :root .source-update blockquote {margin:1rem 0;padding:0.6rem 1rem;border-left:3px solid currentColor;}
 :root .source-update-hash {overflow-wrap:anywhere;word-break:break-word;}
 :root .source-update details {margin-top:1rem;}
+:root .source-updates {margin-bottom:1.5rem;}
+:root .source-update h3 {text-transform:none;letter-spacing:normal;}
+
+
+.home-updates {margin-block:18px;}
+.home-updates h2 {margin:0 0 0.6rem;}
+.home-message h3 {text-transform:none;letter-spacing:normal;font-size:1rem;margin:0.35rem 0;}
+.home-message p {margin:0.35rem 0;font-size:0.85rem;}
+.home-kind,.home-source {font-size:0.8rem;}
+.home-more {margin-top:0.6rem;}
+.home-more article+article {border-top:1px solid var(--line);margin-top:0.75rem;padding-top:0.75rem;}
+.home-evidence {margin-top:0.35rem;font-size:0.85rem;}
+.home-hash,.home-updates a {overflow-wrap:anywhere;}
+.home-message {min-width:0;}

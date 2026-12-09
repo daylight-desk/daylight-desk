@@ -1,6 +1,7 @@
 """Evidence-bound civil checks. Completion is a run record, never an approval."""
 from __future__ import annotations
 import argparse
+import copy
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -74,12 +75,13 @@ def verify_packet(root):
         requests = source.get("requests") or []
         if not isinstance(requests, list) or len(requests) > 32:
             raise ValueError("request budget exceeded")
-        checks = []
+        checks, changed, failures = [], 0, 0
         for request in requests:
             observed_times.append(instant(request["fetched_at"]))
             if not url_ok(name, request["url"]):
                 raise ValueError("source host mismatch")
             if request.get("status") != 200 or request.get("error") or request.get("skipped"):
+                failures += 1
                 continue
             sha = request.get("sha256", "")
             if not re.fullmatch(r"[a-f0-9]{64}", sha):
@@ -109,6 +111,7 @@ def verify_packet(root):
                          and prior.get("collector") == name and prior.get("integrity_verified") is True
                          and instant(prior["observed_at"]) < instant(request["fetched_at"]))
             checks.append(unchanged)
+            changed += comparison.get("state") in {"changed", "restored_older_content"}
         new_requests = all((request.get("batch_evidence") or {}).get("state") == "new"
                            and not (request.get("batch_evidence") or {}).get("parent_evidence_errors")
                            and (request.get("batch_evidence") or {}).get("parent_identity_matches") == 0
@@ -117,7 +120,9 @@ def verify_packet(root):
                     and source.get("batch_request_state") == "all_new" and bool(requests)
                     and new_requests and len(checks) == len(requests) and all(checks) and not row.get("holds"))
         request_days = sorted({instant(swiss(request["fetched_at"])).date().isoformat() for request in requests})
+        category = "unchanged" if complete else "unavailable" if failures or row.get("collection_state") in {"partial", "failed"} else "changed_pending" if changed else "unverified"
         results.append({"source": name, "complete": complete, "unchanged_originals": sum(checks), "collection_days": request_days,
+                        "category": category, "changed_originals": changed, "failed_requests": failures,
                         "urls": [request["url"] for request in requests],
                         "reason": "recorded_requests_and_unchanged_originals_verified" if complete else "partial_failed_changed_or_unverified"})
     checked = [row["source"] for row in results if row["complete"]]
@@ -157,6 +162,7 @@ def read_run(root, *, run_verifier=None):
               "state": "unverified", "checked_sources": [], "unchecked_sources": list(SCOPE), "context": "no_completion_evidence",
               "confirmation": {"status": "none", "reason": "no_program_completion", "confirmed_sources": []}, "confirmed_sources": []}
     has_completion = (root / "completion.json").exists()
+    program_identity = None
     try:
         completion = json.loads(file_bytes(root / "completion.json"))
         result, inputs = verify_packet(root)
@@ -169,6 +175,8 @@ def read_run(root, *, run_verifier=None):
         checked_at = swiss(completion["checked_at"])
         if instant(checked_at) < instant(observed):
             raise ValueError("completion precedes batch")
+        program_identity = digest(encoded({"batch_id": batch_id, "inputs": inputs, "checked_at": checked_at,
+                                           "checker_sha256": completion["checker_sha256"], "result_sha256": completion["result_sha256"]}))
         program_day = instant(checked_at).date().isoformat()
         confirmation = resolve_run(run_verifier if completion["context"] != "offline_replay" else None, input_digest=digest(encoded(inputs)), target_day=program_day, sources=SCOPE,
                                    observed_at=observed, compared_at=checked_at, parse_instant=instant, format_swiss=swiss)
@@ -191,7 +199,7 @@ def read_run(root, *, run_verifier=None):
                       context=completion["context"], state=state)
     except (ValueError, OSError, KeyError, TypeError):
         record["completion_invalid"] = has_completion
-    record["record_id"] = digest(encoded(record))
+    record["record_id"] = program_identity or digest(encoded(record))
     return record
 
 
@@ -200,9 +208,49 @@ def without_run_confirmation(record):
     value = dict(record)
     value["confirmed_sources"] = []
     value["confirmation"] = {"status": "none", "reason": "not_revalidated_from_primary_run", "confirmed_sources": []}
-    if value.get("state") not in {"historical_review", "failed", "unverified"}:
+    if value.get("state") not in {"historical_review", "failed", "unverified", "partial"}:
         value["state"] = "no_confirmation"
     return value
+
+
+def revalidate_retained(record, verifier=None):
+    """Only confirmation may cross the primary lookup boundary.
+
+    Facts and their dates belong to the retained program record. A lookup
+    cannot replace them, even with the same record id or by mutating input.
+    """
+    retained = copy.deepcopy(record)
+    retained["confirmed_sources"] = []
+    retained["confirmation"] = {"status": "none", "reason": "not_revalidated_from_primary_run", "confirmed_sources": []}
+    if verifier is not None and callable(getattr(verifier, "revalidate", None)):
+        try:
+            value = verifier.revalidate(copy.deepcopy(record))
+            proof = value.get("confirmation", {}) if isinstance(value, dict) else {}
+            finished = instant(proof["finished_at"])
+            if (value.get("record_id") != retained.get("record_id") or proof.get("status") != "verified"
+                    or proof.get("execution_status") != "verified"
+                    or not re.fullmatch(r"[a-f0-9]{64}", proof.get("run_reference", ""))
+                    or not re.fullmatch(r"[a-f0-9]{64}", proof.get("response_digest", ""))
+                    or finished > datetime.now(timezone.utc)
+                    or finished < instant(retained["checked_at"])
+                    or finished.astimezone(SITE_TZ).date().isoformat() != retained["day"]
+                    or retained.get("context") != "recorded_batch"):
+                return retained
+            claims = proof.get("confirmed_sources")
+            if not isinstance(claims, list) or len(claims) > 4 or len(set(claims)) != len(claims) or not set(claims).issubset(SCOPE):
+                return retained
+            eligible = {row["source"] for row in retained.get("source_results", [])
+                        if row.get("complete") is True and row.get("category") == "unchanged"
+                        and row.get("collection_days") == [retained["day"]]}
+            confirmed = [name for name in SCOPE if name in claims and name in eligible]
+            if confirmed:
+                retained["confirmed_sources"] = confirmed
+                retained["confirmation"] = {"status": "verified", "execution_status": "verified",
+                    "reason": "primary_run_resolved_by_trusted_host", "finished_at": swiss(proof["finished_at"]),
+                    "run_reference": proof["run_reference"], "response_digest": proof["response_digest"], "confirmed_sources": confirmed}
+        except Exception:
+            pass
+    return retained
 
 
 def compile_checks(directory=None, *, run_verifier=None):

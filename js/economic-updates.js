@@ -39,10 +39,21 @@ const EconomicUpdates = (() => {
   async function boot() {
     const root = document.getElementById("economic-updates");
     if (!root) return;
-    let data;
-    document.addEventListener("pm-lang", () => render(root, data));
-    try { data = await loadJSON("data/economic_updates.json"); render(root, data); }
-    catch (_) { root.hidden = false; root.textContent = t("economicLoadError"); }
+    let data, failed = false, loading = false;
+    const redraw = () => {
+      if (failed) { root.hidden = false; root.textContent = t("economicLoadError"); }
+      else render(root, data);
+    };
+    const refresh = async () => {
+      if (loading) return;
+      loading = true;
+      try { data = await loadJSON("data/economic_updates.json"); failed = false; }
+      catch (_) { failed = true; }
+      finally { loading = false; redraw(); }
+    };
+    document.addEventListener("pm-lang", redraw);
+    document.getElementById("reload-data")?.addEventListener("click", refresh);
+    await refresh();
   }
   return { render, boot };
 })();
