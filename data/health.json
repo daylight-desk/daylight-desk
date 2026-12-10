@@ -3,7 +3,7 @@
   "timezone": "Europe/Zurich",
   "collector_success_at": "2026-12-08T02:08:34+01:00",
   "content_updated_at": "2026-12-10T10:26:24+01:00",
-  "generated_at": "2026-12-10T10:26:24+01:00",
+  "generated_at": "2026-12-11T00:04:49+01:00",
   "last_program_comparison_at": null,
   "last_full_confirmation_at": null,
   "coverage_held": true,
@@ -81,10 +81,10 @@
     {
       "source": "china_mfa",
       "source_id": "CN-01",
-      "status": "blocked",
-      "parsed": 0,
+      "status": "opened",
+      "parsed": 5,
       "queued": 0,
-      "blocked": true
+      "blocked": false
     },
     {
       "source": "china_tao",
@@ -97,7 +97,7 @@
     {
       "source": "china_mofcom",
       "source_id": "CN-04",
-      "status": "blocked",
+      "status": "partial",
       "parsed": 0,
       "queued": 0,
       "blocked": true

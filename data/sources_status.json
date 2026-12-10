@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T08:04:57+01:00",
+  "updated_at": "2026-12-11T00:04:49+01:00",
   "timezone": "Europe/Zurich",
   "user_agent": "DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me)",
   "policy": {
@@ -30,7 +30,7 @@
           "error": "robots.txt disallows this path",
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-10T07:02:28+00:00",
+          "fetched_at_utc": "2026-12-10T23:01:52+00:00",
           "skipped": "robots"
         }
       ],
@@ -57,7 +57,7 @@
           "error": null,
           "bytes": 21211,
           "sha256": "0eaff74b52c94fa4f52437ba6db532c29427236297f5b256eae90b5d3ab8ab86",
-          "fetched_at_utc": "2026-12-10T07:03:13+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:36+00:00",
           "skipped": null
         },
         {
@@ -66,7 +66,7 @@
           "error": null,
           "bytes": 61081,
           "sha256": "6a46318dcceadd199ed035dec5edc1d7c0685f8a5c8364e4a4852fb66f72d264",
-          "fetched_at_utc": "2026-12-10T07:03:17+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:41+00:00",
           "skipped": null
         },
         {
@@ -75,7 +75,7 @@
           "error": null,
           "bytes": 62080,
           "sha256": "a88aed40eb29ac244e88454e858c81a61d605e4b86a67e249a67cb28eabc02ff",
-          "fetched_at_utc": "2026-12-10T07:03:21+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:44+00:00",
           "skipped": null
         },
         {
@@ -84,7 +84,7 @@
           "error": null,
           "bytes": 61900,
           "sha256": "cff55c1380d7699f263760e919c2f9c0e173cb82d33e72f27895aef2bfbcbe93",
-          "fetched_at_utc": "2026-12-10T07:03:24+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:47+00:00",
           "skipped": null
         }
       ],
@@ -110,8 +110,8 @@
           "status": 200,
           "error": null,
           "bytes": 1820496,
-          "sha256": "a6ec289ec830dd52cf6da7e0c1e899282820be09b6fa99a0f301dd62781258ec",
-          "fetched_at_utc": "2026-12-10T07:02:32+00:00",
+          "sha256": "633504aaa53e045845cc11abbf0d632701848d35b12d1162e9a5c2ac9bae57d2",
+          "fetched_at_utc": "2026-12-10T23:01:54+00:00",
           "skipped": null
         },
         {
@@ -120,7 +120,7 @@
           "error": null,
           "bytes": 230060,
           "sha256": "86bbf20c84a61bd991e99d312e367c741c7a04ca2d8e925ba13100750c685bf6",
-          "fetched_at_utc": "2026-12-10T07:02:36+00:00",
+          "fetched_at_utc": "2026-12-10T23:01:59+00:00",
           "skipped": null
         },
         {
@@ -129,7 +129,7 @@
           "error": null,
           "bytes": 86287,
           "sha256": "8db2e435d56ea45cb90eac5bd593f0a775b21070f20e93db38b73c8e216cd6f0",
-          "fetched_at_utc": "2026-12-10T07:02:40+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:02+00:00",
           "skipped": null
         },
         {
@@ -138,7 +138,7 @@
           "error": null,
           "bytes": 328442,
           "sha256": "50115d0893406482ca4569d5806bd3ae7dbe1ca3c7468867471e4b5296699e29",
-          "fetched_at_utc": "2026-12-10T07:02:42+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:05+00:00",
           "skipped": null
         },
         {
@@ -147,7 +147,7 @@
           "error": null,
           "bytes": 331421,
           "sha256": "9f1f2241eec924dde52adbba27e3f3b677c864d30890c3eb34380b2ac665733c",
-          "fetched_at_utc": "2026-12-10T07:02:46+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:09+00:00",
           "skipped": null
         },
         {
@@ -156,7 +156,7 @@
           "error": null,
           "bytes": 1122344,
           "sha256": "689b41ba3b5cccccb5f64bd825287e690043131009f60658300629d6a749408b",
-          "fetched_at_utc": "2026-12-10T07:02:49+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:12+00:00",
           "skipped": null
         },
         {
@@ -165,7 +165,7 @@
           "error": null,
           "bytes": 256668,
           "sha256": "d754f97cbf3fc4938bf784a3ec0c2d76655bd7493c880a038addd910b9fddff4",
-          "fetched_at_utc": "2026-12-10T07:02:52+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:15+00:00",
           "skipped": null
         },
         {
@@ -174,7 +174,7 @@
           "error": null,
           "bytes": 406152,
           "sha256": "711a2b51e69b51b98e5fa1fda1fd53d76b74afcf9ae13a259b4031fd16af5664",
-          "fetched_at_utc": "2026-12-10T07:02:55+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:18+00:00",
           "skipped": null
         },
         {
@@ -183,7 +183,7 @@
           "error": null,
           "bytes": 328425,
           "sha256": "dc1d97e16265987ec1f87b6aca9f4afb678762404f48a46ec42b3b183e1ccd9b",
-          "fetched_at_utc": "2026-12-10T07:02:58+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:21+00:00",
           "skipped": null
         },
         {
@@ -192,7 +192,7 @@
           "error": null,
           "bytes": 1467391,
           "sha256": "b86656f9217b3432d54bd1a8b3b2ba545b34103428ad30aa0fadbf0468d16d08",
-          "fetched_at_utc": "2026-12-10T07:03:01+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:24+00:00",
           "skipped": null
         },
         {
@@ -201,7 +201,7 @@
           "error": null,
           "bytes": 274646,
           "sha256": "528933cff5aba8d4694a492ae3abfae8603cd4d37585519f83b048e01d87ae1c",
-          "fetched_at_utc": "2026-12-10T07:03:04+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:27+00:00",
           "skipped": null
         },
         {
@@ -210,7 +210,7 @@
           "error": null,
           "bytes": 113618,
           "sha256": "04777666424980a8aa5856fd58b29f95af7e12647a415259d70e1b99d6176852",
-          "fetched_at_utc": "2026-12-10T07:03:07+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:30+00:00",
           "skipped": null
         },
         {
@@ -219,7 +219,7 @@
           "error": null,
           "bytes": 348056,
           "sha256": "085e3d41856e778784ea6f01a3279ccf7ec20670034814ae89583b1218d58faa",
-          "fetched_at_utc": "2026-12-10T07:03:09+00:00",
+          "fetched_at_utc": "2026-12-10T23:02:32+00:00",
           "skipped": null
         }
       ],
@@ -244,9 +244,9 @@
           "url": "https://www.cga.gov.tw/GipOpen/wSite/rss?ctNode=650&mp=999",
           "status": 200,
           "error": null,
-          "bytes": 2441688,
-          "sha256": "d7e307ad8db2e8bf090939ee4bf4b52f3ea2f71ceb18696df247c228556f81f2",
-          "fetched_at_utc": "2026-12-10T07:03:27+00:00",
+          "bytes": 2444973,
+          "sha256": "60197951228c8aad2215f0de9baba6b92981e1b822c41edd71d11edc9235eb2e",
+          "fetched_at_utc": "2026-12-10T23:02:50+00:00",
           "skipped": null
         },
         {
@@ -254,8 +254,8 @@
           "status": 200,
           "error": null,
           "bytes": 64372,
-          "sha256": "a60a9d8af36fec6e5cc98d467bb467e78f698e551ecfce2e3768b78b0bc8989e",
-          "fetched_at_utc": "2026-12-10T07:03:39+00:00",
+          "sha256": "4d1d33b393346461588b3e0db9bdbae41792bf6805acd4f533c95dc26ad1f015",
+          "fetched_at_utc": "2026-12-10T23:03:01+00:00",
           "skipped": null
         }
       ],
@@ -282,7 +282,7 @@
           "error": null,
           "bytes": 42429,
           "sha256": "4b94cea63206acdb7562b2f1de1102788eb4db2d0ca282e41324b7b523b9d586",
-          "fetched_at_utc": "2026-12-10T07:03:43+00:00",
+          "fetched_at_utc": "2026-12-10T23:03:05+00:00",
           "skipped": null
         },
         {
@@ -291,14 +291,14 @@
           "error": null,
           "bytes": 57358,
           "sha256": "e30330dcbb2a1c7fbee1fb0b307b03b680c35a99e9e5bc3cef6e10f8cfea828d",
-          "fetched_at_utc": "2026-12-10T07:03:48+00:00",
+          "fetched_at_utc": "2026-12-10T23:03:10+00:00",
           "skipped": null
         }
       ],
       "notes": null,
       "blocked": false,
       "civil_batch": {
-        "run_day": "2026-12-10",
+        "run_day": "2026-12-11",
         "run_day_basis": "Europe/Zurich",
         "candidate_count": 1,
         "duplicate_candidates": 1,
@@ -335,7 +335,7 @@
           "error": null,
           "bytes": 1820144,
           "sha256": "b1c547cd5a08e8bd03f5a7d04f500a13fcba493ea8b973a74998736e531eff81",
-          "fetched_at_utc": "2026-12-10T07:03:51+00:00",
+          "fetched_at_utc": "2026-12-10T23:03:13+00:00",
           "skipped": null
         }
       ],
@@ -362,7 +362,7 @@
           "error": null,
           "bytes": 15821,
           "sha256": "93ef831a6db8021d58c4ada68a91e9ab13e4b57dd444cf7781ecf4969e064720",
-          "fetched_at_utc": "2026-12-10T07:03:57+00:00",
+          "fetched_at_utc": "2026-12-10T23:03:19+00:00",
           "skipped": null
         },
         {
@@ -371,14 +371,14 @@
           "error": null,
           "bytes": 34897,
           "sha256": "188f59937530a69e2a79b1c2709a80361d4464c9a293337025b82153d2e99dad",
-          "fetched_at_utc": "2026-12-10T07:04:04+00:00",
+          "fetched_at_utc": "2026-12-10T23:03:23+00:00",
           "skipped": null
         }
       ],
       "notes": null,
       "blocked": false,
       "civil_batch": {
-        "run_day": "2026-12-10",
+        "run_day": "2026-12-11",
         "run_day_basis": "Europe/Zurich",
         "candidate_count": 1,
         "duplicate_candidates": 1,
@@ -415,14 +415,14 @@
           "error": null,
           "bytes": 343129,
           "sha256": "24e2e5a51df7fde9ded7c7525cbf20e961de4cdea72a730a50d4dd21ef472e73",
-          "fetched_at_utc": "2026-12-10T07:04:06+00:00",
+          "fetched_at_utc": "2026-12-10T23:03:26+00:00",
           "skipped": null
         }
       ],
       "notes": null,
       "blocked": false,
       "civil_batch": {
-        "run_day": "2026-12-10",
+        "run_day": "2026-12-11",
         "run_day_basis": "Europe/Zurich",
         "candidate_count": 2,
         "duplicate_candidates": 2,
@@ -449,40 +449,112 @@
       },
       "country": "china",
       "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/",
-      "status": "blocked",
+      "status": "opened",
       "events_queued": 0,
-      "parsed": 0,
+      "parsed": 5,
       "http": [
         {
           "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/",
-          "status": null,
-          "error": "robots.txt disallows this path",
-          "bytes": 0,
-          "sha256": "",
-          "fetched_at_utc": "2026-12-10T07:04:14+00:00",
-          "skipped": "robots"
+          "status": 200,
+          "error": null,
+          "bytes": 63496,
+          "sha256": "6b3168583b591088cf2bbad5b4dbfd22b7b334891ece6aa825119f1c4d48780c",
+          "fetched_at_utc": "2026-12-10T23:03:33+00:00",
+          "skipped": null
         },
         {
-          "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/",
-          "status": null,
-          "error": "robots.txt disallows this path",
-          "bytes": 0,
-          "sha256": "",
-          "fetched_at_utc": "2026-12-10T07:04:16+00:00",
-          "skipped": "robots"
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261210_12076983.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 65730,
+          "sha256": "40539b0cc8500e43f653385910de8eee1d9ca0f75cfd21b8f152045377c913de",
+          "fetched_at_utc": "2026-12-10T23:03:37+00:00",
+          "skipped": null
         },
         {
-          "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/",
-          "status": null,
-          "error": "robots.txt disallows this path",
-          "bytes": 0,
-          "sha256": "",
-          "fetched_at_utc": "2026-12-10T07:04:16+00:00",
-          "skipped": "robots"
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261209_12076019.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 67520,
+          "sha256": "e09337894b54a7f65c068ec1a68f4ccbe99a09059098161dfd88ce72800c9a80",
+          "fetched_at_utc": "2026-12-10T23:03:41+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261208_12075139.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 66418,
+          "sha256": "3ba8833c1af3ef12f7ca010bfa3d986653079d0a938a54ecd3a8ed92e4fa6f11",
+          "fetched_at_utc": "2026-12-10T23:03:44+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261207_12074540.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 66412,
+          "sha256": "56f61129296aa4861e6c81c06425976e4fbbb576ce22b5f6c002574ddfd8c6fb",
+          "fetched_at_utc": "2026-12-10T23:03:47+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261204_12073436.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 69167,
+          "sha256": "439cfe7a8aef22adc778f7d860f65640746c5b7c39d18f8bb87e4a854f2ed272",
+          "fetched_at_utc": "2026-12-10T23:03:50+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261203_12072584.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 66765,
+          "sha256": "b4d7ece77815911957271e379be85e887249b7656b86a9bcda0f30a97de5a2a7",
+          "fetched_at_utc": "2026-12-10T23:03:53+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261202_12071795.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 66816,
+          "sha256": "250f2d625fe6fed6e66c7ffc74d4a556ce61c35a96a774f4afd6c8873a9dc92c",
+          "fetched_at_utc": "2026-12-10T23:03:56+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261201_12070860.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 64916,
+          "sha256": "0057622535ef80881879e9ef1cd7a932ac2f7c0e1ac560360b4364c765598305",
+          "fetched_at_utc": "2026-12-10T23:03:59+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261130_12069903.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 66561,
+          "sha256": "1841e0bea795cca93f72f544f00ffacbbf8a9a59fe2062b19414a122b4015f86",
+          "fetched_at_utc": "2026-12-10T23:04:02+00:00",
+          "skipped": null
+        },
+        {
+          "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202611/t20261126_12067797.shtml",
+          "status": 200,
+          "error": null,
+          "bytes": 65677,
+          "sha256": "d82f953a358564ddab9f39f91de0a23af3366564be084a7290f944d3099e165e",
+          "fetched_at_utc": "2026-12-10T23:04:05+00:00",
+          "skipped": null
         }
       ],
       "notes": null,
-      "blocked": true
+      "blocked": false
     },
     {
       "id": "CN-03",
@@ -504,7 +576,7 @@
           "error": null,
           "bytes": 16503,
           "sha256": "21a2543e880fa6ed58969f8e6a3f6bfe3131fb697f349958fc03a7ed326a4d2e",
-          "fetched_at_utc": "2026-12-10T07:04:18+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:08+00:00",
           "skipped": null
         },
         {
@@ -513,7 +585,7 @@
           "error": null,
           "bytes": 25600,
           "sha256": "0966e8c55edddc6f548f1c709e68a643330aced529b23f563dc5aec2b78867bc",
-          "fetched_at_utc": "2026-12-10T07:04:23+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:12+00:00",
           "skipped": null
         },
         {
@@ -522,7 +594,7 @@
           "error": null,
           "bytes": 29923,
           "sha256": "93162f3fc7777756f826ee93f5165ce5f7099a88f5a862c0727899623a75b159",
-          "fetched_at_utc": "2026-12-10T07:04:27+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:16+00:00",
           "skipped": null
         },
         {
@@ -531,7 +603,7 @@
           "error": null,
           "bytes": 23988,
           "sha256": "74e686680054412dcfb855128dc0a1e2460af9a11988ebb8129e2fe7259d1fd8",
-          "fetched_at_utc": "2026-12-10T07:04:30+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:19+00:00",
           "skipped": null
         },
         {
@@ -540,7 +612,7 @@
           "error": null,
           "bytes": 20379,
           "sha256": "af7a6e8dc81095f06a5b5e283cca1e69880bea0e3545fed379521ee014391f1e",
-          "fetched_at_utc": "2026-12-10T07:04:33+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:22+00:00",
           "skipped": null
         },
         {
@@ -549,7 +621,7 @@
           "error": null,
           "bytes": 23156,
           "sha256": "1174a90ce2319e0731059248edd1264485ac756e3b2c0fe4cf7aa4f6714e0b06",
-          "fetched_at_utc": "2026-12-10T07:04:36+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:25+00:00",
           "skipped": null
         },
         {
@@ -558,7 +630,7 @@
           "error": null,
           "bytes": 26213,
           "sha256": "444afb57c8b3039cc184d996aad841a8e37e37046ea03274d7e3ecf5fadd2763",
-          "fetched_at_utc": "2026-12-10T07:04:39+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:28+00:00",
           "skipped": null
         },
         {
@@ -567,7 +639,7 @@
           "error": null,
           "bytes": 20117,
           "sha256": "6dca8e9b3eabab32a52c1f3828205cbf6d15edd9a64018bbb35615ee55b5c7a1",
-          "fetched_at_utc": "2026-12-10T07:04:42+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:31+00:00",
           "skipped": null
         },
         {
@@ -576,7 +648,7 @@
           "error": null,
           "bytes": 24400,
           "sha256": "138cf1dbfdd8b44fee56305152b6abecd7b5011689805cfa661ff2d5cc6bf75e",
-          "fetched_at_utc": "2026-12-10T07:04:45+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:34+00:00",
           "skipped": null
         },
         {
@@ -585,7 +657,7 @@
           "error": null,
           "bytes": 26964,
           "sha256": "307d390a80e3328e6a161e588df292c70dcb4f2327436b1e09f2df5925d0d3eb",
-          "fetched_at_utc": "2026-12-10T07:04:48+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:37+00:00",
           "skipped": null
         },
         {
@@ -594,7 +666,7 @@
           "error": null,
           "bytes": 24765,
           "sha256": "7b1a98384d3040a040f403d3d707bb2a24fa33c5dcaee2c4cfa7ef44b2048832",
-          "fetched_at_utc": "2026-12-10T07:04:51+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:40+00:00",
           "skipped": null
         }
       ],
@@ -611,7 +683,7 @@
       },
       "country": "china",
       "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/index.html",
-      "status": "blocked",
+      "status": "partial",
       "events_queued": 0,
       "parsed": 0,
       "http": [
@@ -621,7 +693,7 @@
           "error": "robots.txt disallows this path",
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-10T07:04:54+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:43+00:00",
           "skipped": "robots"
         },
         {
@@ -630,23 +702,23 @@
           "error": "robots.txt disallows this path",
           "bytes": 0,
           "sha256": "",
-          "fetched_at_utc": "2026-12-10T07:04:56+00:00",
+          "fetched_at_utc": "2026-12-10T23:04:44+00:00",
           "skipped": "robots"
         },
         {
           "url": "https://english.mofcom.gov.cn/",
-          "status": null,
-          "error": "robots.txt disallows this path",
-          "bytes": 0,
-          "sha256": "",
-          "fetched_at_utc": "2026-12-10T07:04:56+00:00",
-          "skipped": "robots"
+          "status": 200,
+          "error": null,
+          "bytes": 16062,
+          "sha256": "64963f35720dec4da455794cbda1bc6fdf45336f6d24f4995cfa1b37e85f264c",
+          "fetched_at_utc": "2026-12-10T23:04:44+00:00",
+          "skipped": null
         }
       ],
       "notes": null,
       "blocked": true,
       "civil_batch": {
-        "run_day": "2026-12-10",
+        "run_day": "2026-12-11",
         "run_day_basis": "Europe/Zurich",
         "candidate_count": 0,
         "duplicate_candidates": 0,
@@ -654,9 +726,9 @@
         "date_excluded": null,
         "raw_result": {
           "new_originals": 0,
-          "unchanged_originals": 0,
+          "unchanged_originals": 1,
           "restored_originals": 0,
-          "failed_requests": 3,
+          "failed_requests": 2,
           "unclassified_originals": 0,
           "outcome": "partial_or_failed",
           "previous_manifest_available": true
