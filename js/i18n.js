@@ -2,6 +2,16 @@ const COPY_MASTER = "ja";
 
 const COPY = {
   ja: {
+    collectionAt: "直近の自動収集",
+    collectionLoading: "自動収集の取得記録を読み込んでいます。",
+    collectionUnavailable: "自動収集の取得記録を表示できません。",
+    collectionNoNew: "{sources}の資料を取得し、新しい候補は見つかりませんでした。",
+    collectionChanged: "新しい候補または原資料の変化があった{sources}の資料を取得しました。",
+    collectionQueued: "登録された候補：{n} 件。公表件数ではありません。",
+    collectionIncomplete: "今回の取得が完了していない情報源：{n} 件。",
+    collectionScope: "これは収集プログラムの取得記録で、日ごとの照合結果はその実行証拠に基づき、表内の日付は事象の発生日です。",
+    collectionDetails: "情報源別の取得記録",
+
     homeHeading: "最新情報の要約",
     homeSnapshot: "ページの保存記録",
     homeNotice: "公式情報の告知項目",
@@ -238,8 +248,20 @@ const COPY = {
     govTerms: "政府データは各情報源の利用条件に従います（例：統幕・海保は PDL1.0）。サイトの文章は CC BY 4.0、コードは MIT です。",
     fetchPolicy: "収集プログラムは DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me) を名乗り、robots.txt に従い、同一ホストへの要求は3秒以上間隔を空け、1ホストあたり最大15回とします。",
     httpEvidence: "取得の結果",
+    collectionSourceOne: "{n} 件の情報源",
+    collectionSourceMany: "{n} 件の情報源",
   },
   "zh-Hant": {
+    collectionAt: "最近一次自動採集",
+    collectionLoading: "正在載入自動採集的取得記錄。",
+    collectionUnavailable: "無法顯示自動採集的取得記錄。",
+    collectionNoNew: "成功取得 {sources}的資料，未發現新候選。",
+    collectionChanged: "從 {sources}取得新候選或有變化的原始資料。",
+    collectionQueued: "登錄候選：{n} 筆，並非已發布事件數。",
+    collectionIncomplete: "本次未完成取得的來源：{n} 個。",
+    collectionScope: "這是採集程序的取得記錄；每日核對結果另依其執行證據確認，表內仍為各事件的發生日期。",
+    collectionDetails: "各來源取得記錄",
+
     homeHeading: "最新消息摘要",
     homeSnapshot: "網頁快照",
     homeNotice: "官方資料公告項目",
@@ -476,8 +498,20 @@ const COPY = {
     govTerms: "政府資料依各來源條款（例如統幕、海保為 PDL1.0）。本站文章為 CC BY 4.0，程式碼為 MIT。",
     fetchPolicy: "收集程式以 DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me) 表明身分，遵守 robots.txt，對同一主機的請求間隔至少 3 秒，每主機最多 15 次。",
     httpEvidence: "取得結果",
+    collectionSourceOne: "{n} 個來源",
+    collectionSourceMany: "{n} 個來源",
   },
   en: {
+    collectionAt: "Latest automatic collection",
+    collectionLoading: "Loading automatic collection records.",
+    collectionUnavailable: "Automatic collection records are unavailable.",
+    collectionNoNew: "Retrieved material from {sources}; no new candidates found.",
+    collectionChanged: "Retrieved new candidates or changed original material from {sources}.",
+    collectionQueued: "Candidates queued: {n}; this is not a published event count.",
+    collectionIncomplete: "Retrieval not completed in this run: {n} sources.",
+    collectionScope: "These are the collection program’s retrieval records; daily check results require their own execution evidence, and the table retains event dates.",
+    collectionDetails: "Retrieval records by source",
+
     homeHeading: "Latest published updates",
     homeSnapshot: "Page snapshot",
     homeNotice: "Official-source notice entry",
@@ -714,6 +748,9 @@ const COPY = {
     govTerms: "Government data keeps each source’s own terms (for example PDL1.0 for Joint Staff and Coast Guard). Site text is CC BY 4.0; code is MIT.",
     fetchPolicy: "Collectors identify themselves with DaylightDeskCollector/1.0 (+https://daylight-desk.pages.dev/sources.html; daylight.desk@proton.me), obey robots.txt, wait at least 3 seconds between requests to the same host, and make at most 15 requests per host.",
     httpEvidence: "Retrieval result",
+    collectionSourceOne: "{n} source",
+    collectionSourceMany: "{n} sources",
+    collectionIncompleteOne: "Retrieval not completed in this run: {n} source.",
   },
 };
 
