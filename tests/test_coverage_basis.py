@@ -85,6 +85,7 @@ class CoverageBasisTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / 'site'
             self.clone(root)
+            initial_content_stamp = json.loads((root / 'data/events.json').read_text())['updated_at']
             before = self.snapshot(root)
             # The real entry reads seed + approved queue, not its own generated
             # events as a second-round source for title normalization.
@@ -95,8 +96,40 @@ class CoverageBasisTests(unittest.TestCase):
             changed = {p for p in before if before[p] != after.get(p)}
             self.assertLessEqual(changed, {'data/health.json'})
             self.assertLessEqual(set(after) - set(before), {'data/daily_checks.json'})
-            self.assertEqual(json.loads((root / 'data/events.json').read_text())['updated_at'], '2026-12-08T02:08:34+01:00')
+            self.assertEqual(json.loads((root / 'data/events.json').read_text())['updated_at'], initial_content_stamp)
             self.assertEqual(json.loads((root / 'data/scores.json').read_text())['as_of'], '2026-12-05')
+
+    def test_content_change_advances_content_clock_without_changing_coverage(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / 'site'
+            self.clone(root)
+            path = root / 'data/events.json'
+            prior = json.loads(path.read_text())
+            # An explicit fixture clock does not depend on the current site's
+            # generated timestamp. Production clocks remain untouched.
+            prior['updated_at'] = '2026-12-08T02:08:34+01:00'
+            path.write_text(json.dumps(prior))
+            coverage = {name: (root / 'data' / name).read_bytes()
+                        for name in ('scores.json', 'alerts.json', 'weekly.json')}
+            collector_time = json.loads((root / 'data/health.json').read_text())['collector_success_at']
+            records = copy.deepcopy(publisher.load_approved())
+            records[0]['summary']['en'] += ' Additional source detail.'
+            expected_summary = records[0]['summary']['en']
+            expected_id = records[0]['id']
+            new_stamp = '2026-12-10T12:00:00+01:00'
+            with patch.object(publisher, 'ROOT', root), patch.object(publisher, 'DATA', root / 'data'), patch.object(publisher, 'load_approved', return_value=records), patch.object(publisher, 'now_iso', return_value=new_stamp):
+                result = publisher.publish()
+            self.assertEqual(result, {'published': len(prior['events']), 'rejected': []})
+            output = json.loads(path.read_text())
+            self.assertEqual(output['updated_at'], new_stamp)
+            self.assertNotEqual(output['updated_at'], prior['updated_at'])
+            self.assertEqual(next(e for e in output['events'] if e['id'] == expected_id)['summary']['en'], expected_summary)
+            health = json.loads((root / 'data/health.json').read_text())
+            self.assertEqual(health['content_updated_at'], new_stamp)
+            self.assertEqual(health['collector_success_at'], collector_time)
+            self.assertTrue(health['coverage_held'])
+            for name, body in coverage.items():
+                self.assertEqual((root / 'data' / name).read_bytes(), body)
 
 
 if __name__ == '__main__':

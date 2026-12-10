@@ -5617,19 +5617,19 @@
     {
       "id": "cnjp-20261130-02",
       "occurred_at": "2026-11-30",
-      "published_at": "2026-12-01",
-      "disclosed_at": "2026-12-01",
+      "published_at": "2026-11-30",
+      "disclosed_at": "2026-11-30",
       "direction": "china_japan",
       "domain": "economic",
       "title": {
-        "ja": "中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。",
-        "en": "PRC Ministry of Commerce and General Administration of Customs Announcement No. 63 applies export controls from 29 December to legged robots of certain specifications, joints, and related software and technology.",
-        "zh-Hant": "中國商務部、海關總署以第63號公告，自12月29日起對特定規格的足式機器人、關節及相關軟體、技術實施出口管制。"
+        "ja": "中国側の公式立場：脚式ロボット関連品目の輸出管理",
+        "zh-Hant": "中方表態：足式機器人相關物項出口管制",
+        "en": "PRC statement: export controls on legged-robot items"
       },
       "summary": {
-        "ja": "中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。",
-        "en": "PRC Ministry of Commerce and General Administration of Customs Announcement No. 63 applies export controls from 29 December to legged robots of certain specifications, joints, and related software and technology.",
-        "zh-Hant": "中國商務部、海關總署以第63號公告，自12月29日起對特定規格的足式機器人、關節及相關軟體、技術實施出口管制。"
+        "ja": "中国商務部は、一部の脚式ロボット関連品目に対する輸出管理を12月29日から実施すると説明した。対象品目には偵察や爆発物処理などの軍事用途があるとし、規定に適合する輸出許可申請は承認すると述べた。",
+        "zh-Hant": "中國商務部表示，部分足式機器人相關物項的出口管制將於12月29日起實施，並稱相關物項可用於偵察、排爆等軍事領域，符合規定的出口許可申請將獲批准。",
+        "en": "China’s Ministry of Commerce said export controls on some legged-robot items would take effect on 29 December. It cited military uses including reconnaissance and explosive-ordnance disposal, and said export-licence applications meeting the rules would be approved."
       },
       "needs_human_review": true,
       "assets": {},
@@ -5637,12 +5637,12 @@
         {
           "country": "china",
           "publisher": "Ministry of Commerce of the PRC",
-          "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
-          "published_at": "2026-12-01",
-          "quote": "中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+          "published_at": "2026-11-30",
+          "published_at_zone": "UTC+8",
+          "quote": "答：根据《中华人民共和国出口管制法》等有关法律法规，11月30日，商务部会同相关部门发布对部分腿式机器人相关物项实施出口管制的公告。相关措施将于12月29日起正式实施。此前，我们已经向与中方建立了出口管制对话机制的有关国家和地区作了通报。此次措施涉及物项可用于侦察、排爆等军事领域，军民两用属性明显，中方依法依规对其实施出口管制，符合国际通行做法，目的是维护国家安全和利益，履行防扩散等国际义务。与此同时，中方致力于维护全球产业链供应链安全稳定，依法依规对相关出口许可申请进行审查，对符合规定的申请，中方将予以批准。中方愿通过双边出口管制对话交流机制，与相关方就出口管制政策和实践开展沟通对话，进一步认真履行防扩散等国际义务，积极促进、便利合规贸易。",
           "role": "china_stated_position",
-          "label": "China's own stated position",
-          "quote_origin": "machine_draft",
+          "quote_origin": "source",
           "quote_lang": "source"
         }
       ],
@@ -5659,25 +5659,25 @@
         "china_stated_position": {
           "status": "found",
           "publisher": "Ministry of Commerce of the PRC",
-          "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
-          "published_at": "2026-12-01",
-          "quote": "中国商務部・海関総署は公告第63号で、一定仕様の脚式ロボット、関節、関連ソフトウェア・技術に12月29日から輸出管理を適用するとした。",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+          "published_at": "2026-11-30",
+          "quote": "答：根据《中华人民共和国出口管制法》等有关法律法规，11月30日，商务部会同相关部门发布对部分腿式机器人相关物项实施出口管制的公告。相关措施将于12月29日起正式实施。此前，我们已经向与中方建立了出口管制对话机制的有关国家和地区作了通报。此次措施涉及物项可用于侦察、排爆等军事领域，军民两用属性明显，中方依法依规对其实施出口管制，符合国际通行做法，目的是维护国家安全和利益，履行防扩散等国际义务。与此同时，中方致力于维护全球产业链供应链安全稳定，依法依规对相关出口许可申请进行审查，对符合规定的申请，中方将予以批准。中方愿通过双边出口管制对话交流机制，与相关方就出口管制政策和实践开展沟通对话，进一步认真履行防扩散等国际义务，积极促进、便利合规贸易。",
           "label": "China's own stated position",
-          "note": "China's own stated position. Not a Japan, Taiwan or US primary source."
+          "note": "China's own stated position. Not a Japan, Taiwan or US primary source.",
+          "published_at_zone": "UTC+8"
         }
       },
       "secondary_sources": [],
       "additional_source_urls": [
-        "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"
+        "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
       ],
       "report_dates": [
         "2026-12-01",
         "2026-12-02"
       ],
-      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
       "verified": true,
       "checked_at": "2026-12-05T12:51:40+01:00",
-      "notes": "Report note: Date uncertain: the reports give no announcement date, so the start of the 2026-12-01 report's observation window is used. The announcement does not name Japan as a target; applicability to Japan and supply-chain effects are unconfirmed.",
       "dimension": "D6",
       "inbox_source_type": "中方自述",
       "score_eligible": true,
