@@ -3,7 +3,7 @@
   "timezone": "Europe/Zurich",
   "collector_success_at": "2026-12-08T02:08:34+01:00",
   "content_updated_at": "2026-12-08T02:08:34+01:00",
-  "generated_at": "2026-12-10T00:39:19+01:00",
+  "generated_at": "2026-12-10T08:05:14+01:00",
   "last_program_comparison_at": null,
   "last_full_confirmation_at": null,
   "coverage_held": true,
@@ -51,7 +51,7 @@
       "source_id": "JP-08",
       "status": "opened",
       "parsed": 1,
-      "queued": 1,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -67,7 +67,7 @@
       "source_id": "JP-09",
       "status": "opened",
       "parsed": 1,
-      "queued": 1,
+      "queued": 0,
       "blocked": false
     },
     {
@@ -75,16 +75,16 @@
       "source_id": "TW-08-alt",
       "status": "opened",
       "parsed": 2,
-      "queued": 1,
+      "queued": 0,
       "blocked": false
     },
     {
       "source": "china_mfa",
       "source_id": "CN-01",
-      "status": "opened",
-      "parsed": 5,
+      "status": "blocked",
+      "parsed": 0,
       "queued": 0,
-      "blocked": false
+      "blocked": true
     },
     {
       "source": "china_tao",
@@ -97,7 +97,7 @@
     {
       "source": "china_mofcom",
       "source_id": "CN-04",
-      "status": "partial",
+      "status": "blocked",
       "parsed": 0,
       "queued": 0,
       "blocked": true
