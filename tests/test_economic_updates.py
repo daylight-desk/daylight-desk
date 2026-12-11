@@ -92,6 +92,7 @@ class EconomicUpdateTests(unittest.TestCase):
                        {'source_date_text': '2026-11-01'},
                        {'statistical_period_text': '2026年10月'},
                        {'previous_sha256': 'a' * 64},
+                       {'source_commit': 'a' * 40},
                        {'observed_at': '2026-12-10T20:05:14+01:00'}):
             with self.subTest(change=change):
                 value = copy.deepcopy(original)

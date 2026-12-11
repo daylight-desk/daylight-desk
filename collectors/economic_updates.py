@@ -23,7 +23,8 @@ TAIWAN_PREVIOUS = '90a468b0befb1b7e9857ee8532eb1315f0fa60af83b3d165465f47f426336
 
 def taiwan_note(root, value, body, manifest):
     """One curated CSV row, with separate verbatim cells and retrieval evidence."""
-    if value['original_sha256'] != TAIWAN_SHA or value.get('previous_sha256') != TAIWAN_PREVIOUS:
+    if (value['original_sha256'] != TAIWAN_SHA or value.get('previous_sha256') != TAIWAN_PREVIOUS
+            or value.get('source_commit') != '10fbb84050ff08fe3de35186d5ca1dffc40534d8'):
         raise ValueError('source note CSV original selection mismatch')
     rows = list(csv.reader(io.StringIO(body.decode('big5', errors='strict'))))
     previous_path = 'data/raw/' + TAIWAN_PREVIOUS[:2] + '/' + TAIWAN_PREVIOUS
