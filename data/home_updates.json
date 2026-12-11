@@ -5,6 +5,64 @@
     {
       "reference": {
         "kind": "note",
+        "id": "taiwan-mof-exports-202611"
+      },
+      "kind": "official_notice",
+      "title": {
+        "en": "Taiwan’s exports to mainland China in November 2026",
+        "zh-Hant": "2026 年 11 月臺灣對中國大陸出口統計",
+        "ja": "2026年11月の台湾の中国大陸向け輸出"
+      },
+      "source_url": "https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv",
+      "href": "https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv",
+      "original_sha256": "24e2e5a51df7fde9ded7c7525cbf20e961de4cdea72a730a50d4dd21ef472e73",
+      "first_retrieved_at": "2026-12-09T20:05:14+01:00",
+      "date_basis": "source_content_first_success",
+      "record_date": null,
+      "display_only": true,
+      "summary": {
+        "en": "Taiwan’s Ministry of Finance lists 12461834 for November and 116961588 for January–November in the column “中國大陸(千元)”. The table heading reads “Exports to Country (Unit: US$ Thousand)”. Hong Kong and Macao are listed separately. We first retrieved the table containing the November row on 9 December 2026 at 20:05:14 CET. The previous copy did not contain this row. The file gives no publication date.",
+        "zh-Hant": "財政部統計表「中國大陸(千元)」欄列出，11 月出口額為 12461834，1 至 11 月累計為 116961588。表頭原文為「Exports to Country (Unit: US$ Thousand)」，單位為千美元。香港及澳門另列。本站於瑞士時間 2026 年 12 月 9 日 20:05:14 首次取得含 11 月資料列的版本，前一份存檔尚無此列。原檔未載公布日期。",
+        "ja": "台湾財政部の統計表によると、「中國大陸(千元)」欄の輸出額は11月が12461834、1～11月の累計が116961588だった。表頭の原文は「Exports to Country (Unit: US$ Thousand)」で、単位は千米ドル。香港とマカオは別掲。11月分を含む表を当サイトが初めて取得したのは、スイス時間の2026年12月9日20時05分14秒。直前の保存版に11月分はなく、ファイルには公表日の記載がない。"
+      },
+      "quote": "Exports to Country (Unit: US$ Thousand)\n中國大陸(千元)\n2026年累計至11月\n116961588\n2026年11月\n12461834",
+      "original_cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "text": "Exports to Country (Unit: US$ Thousand)"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "text": "中國大陸(千元)"
+        },
+        {
+          "row": 327,
+          "column": 1,
+          "text": "2026年累計至11月"
+        },
+        {
+          "row": 327,
+          "column": 4,
+          "text": "116961588"
+        },
+        {
+          "row": 338,
+          "column": 1,
+          "text": "2026年11月"
+        },
+        {
+          "row": 338,
+          "column": 4,
+          "text": "12461834"
+        }
+      ],
+      "note_scope": "saved_statistics_row_only"
+    },
+    {
+      "reference": {
+        "kind": "note",
         "id": "japan-customs-advance-list-20261208"
       },
       "kind": "official_notice",

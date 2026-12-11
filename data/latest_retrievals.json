@@ -3,6 +3,12 @@
   "timezone": "Europe/Zurich",
   "originals": [
     {
+      "source_url": "https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv",
+      "original_sha256": "24e2e5a51df7fde9ded7c7525cbf20e961de4cdea72a730a50d4dd21ef472e73",
+      "first_retrieved_at": "2026-12-09T20:05:14+01:00",
+      "basis": "earliest_successful_source_content_manifest_record"
+    },
+    {
       "source_url": "https://www.customs.go.jp/toukei/info/index.htm",
       "original_sha256": "93ef831a6db8021d58c4ada68a91e9ab13e4b57dd444cf7781ecf4969e064720",
       "first_retrieved_at": "2026-12-08T02:07:10+01:00",
