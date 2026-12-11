@@ -39,6 +39,15 @@
         "zh-Hant": "日本農林水產省輸入規制頁面的快照",
         "en": "Saved snapshot of the MAFF import-restrictions page"
       }
+    },
+    {
+      "reference": {
+        "kind": "note",
+        "id": "taiwan-mof-exports-202611"
+      },
+      "kind": "official_notice",
+      "source_url": "https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv",
+      "original_sha256": "24e2e5a51df7fde9ded7c7525cbf20e961de4cdea72a730a50d4dd21ef472e73"
     }
   ]
 }

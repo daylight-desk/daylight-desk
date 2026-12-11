@@ -85,6 +85,7 @@ def build_home_updates(root, events, notes):
                        'record_date':record_date,'display_only':True,
                        'summary':record.get('summary') if key[0]=='note' else None,
                        'quote':record.get('original_quote') if key[0]=='note' else source.get('quote'),
+                       **({'original_cells': record['original_cells']} if key[0]=='note' and record.get('original_cells') else {}),
                        'note_scope':record.get('scope') if key[0]=='note' else None})
     def order(row):
         if row['first_retrieved_at']:

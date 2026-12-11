@@ -16,7 +16,11 @@ class HomeUpdatesTests(unittest.TestCase):
         return build_home_updates(root,events or json.loads((root/'data/events.json').read_text()),json.loads((root/'data/economic_updates.json').read_text()))
 
     def test_actual_snapshots_and_list_notice_have_separate_exact_first_times(self):
-        result=self.build(self.repo)['records']
+        all_rows=self.build(self.repo)['records']
+        self.assertEqual(all_rows[0]['reference']['id'],'taiwan-mof-exports-202611')
+        self.assertEqual(all_rows[0]['first_retrieved_at'],'2026-12-09T20:05:14+01:00')
+        self.assertIsNone(all_rows[0]['record_date'])
+        result=all_rows[1:]
         self.assertEqual([r['kind'] for r in result],['official_notice','page_snapshot','page_snapshot'])
         self.assertEqual([r['first_retrieved_at'] for r in result],['2026-12-08T02:07:10+01:00','2026-12-05T17:44:31+01:00','2026-12-05T17:44:21+01:00'])
         self.assertEqual([r['reference']['id'] for r in result[1:]],['2ce3b318b03f2c25','52b369eb14f6e145'])

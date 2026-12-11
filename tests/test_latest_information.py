@@ -36,5 +36,5 @@ class LatestRetrievalTests(unittest.TestCase):
         updates=json.loads((root/'data/economic_updates.json').read_text())
         events=(root/'data/events.json').read_bytes()
         result=build_retrieval_index(root,updates)
-        self.assertEqual(result['originals'][0]['first_retrieved_at'],'2026-12-08T02:07:10+01:00')
+        self.assertEqual(next(r for r in result['originals'] if r['source_url'].startswith('https://www.customs.go.jp/'))['first_retrieved_at'],'2026-12-08T02:07:10+01:00')
         self.assertEqual(events,(root/'data/events.json').read_bytes())

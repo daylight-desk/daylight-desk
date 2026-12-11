@@ -28,7 +28,14 @@ const LatestInformation = (() => {
       const evidence=add(item,"details","","home-evidence");add(evidence,"summary",t("homeEvidence"));
       if(row.note_scope==="saved_list_entry_only")add(evidence,"p",t("homeListOnly"));
       if(row.summary?.[LANG])add(evidence,"p",row.summary[LANG]);
-      if(row.quote)add(evidence,"blockquote",row.quote);
+      if(row.note_scope==="saved_statistics_row_only" && Array.isArray(row.original_cells) && row.original_cells.length===6){
+        const cells=row.original_cells,table=add(evidence,"table","");
+        add(table,"caption",cells[0].text);
+        const head=add(table,"thead",""),heading=add(head,"tr","");
+        add(heading,"th","");add(heading,"th",cells[1].text);
+        const body=add(table,"tbody","");
+        for(const offset of [2,4]){const line=add(body,"tr","");add(line,"th",cells[offset].text);add(line,"td",cells[offset+1].text);}
+      }else if(row.quote)add(evidence,"blockquote",row.quote);
       if(row.original_sha256)add(evidence,"p","SHA-256: "+row.original_sha256,"home-hash");
     }
     article(rows[0],root);

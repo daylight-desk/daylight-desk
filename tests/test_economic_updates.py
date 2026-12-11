@@ -28,7 +28,7 @@ class EconomicUpdateTests(unittest.TestCase):
     def test_actual_original_quote_observation_and_determinism(self):
         first = notes.build_updates(self.root)
         self.assertEqual(first, notes.build_updates(self.root))
-        record = first['records'][0]
+        record = next(r for r in first['records'] if r['source'] == 'japan_customs')
         self.assertEqual(record['observed_at'], '2026-12-08T02:07:10+01:00')
         self.assertEqual(record['original_quote'], '12月08日 令和8年11月上中旬分速報発表')
         self.assertIsNone(record['publication_date'])
@@ -45,7 +45,7 @@ class EconomicUpdateTests(unittest.TestCase):
             notes.build_updates(self.root)
 
     def test_original_mutation_rejected(self):
-        data = notes.build_updates(self.root)['records'][0]
+        data = next(r for r in notes.build_updates(self.root)['records'] if r['source'] == 'japan_customs')
         path = self.root / data['original_path']
         path.write_bytes(path.read_bytes() + b' ')
         with self.assertRaisesRegex(ValueError, 'integrity mismatch'):
@@ -70,6 +70,46 @@ class EconomicUpdateTests(unittest.TestCase):
         expected = notes.build_updates(self.root)
         (self.root / 'data/sources_status.json').write_text('{"updated_at":"2026-12-09T02:07:10+01:00","sources":[]}')
         self.assertEqual(notes.build_updates(self.root), expected)
+
+    def test_taiwan_verbatim_cells_and_first_retrieval_only(self):
+        result = notes.build_updates(self.root)
+        row = next(r for r in result['records'] if r['source'] == 'taiwan_mof')
+        self.assertEqual(row['observed_at'], '2026-12-09T20:05:14+01:00')
+        self.assertIsNone(row['publication_date'])
+        self.assertIsNone(row['source_date_text'])
+        self.assertFalse(row['score_eligible'])
+        self.assertEqual(row['scope'], 'saved_statistics_row_only')
+        self.assertEqual([c['text'] for c in row['original_cells']], [
+            'Exports to Country (Unit: US$ Thousand)', '中國大陸(千元)',
+            '2026年累計至11月', '116961588', '2026年11月', '12461834'])
+        self.assertNotIn('occurred_at', row)
+        self.assertNotIn('published_at', row)
+
+    def test_taiwan_date_scope_and_first_retrieval_tampering_stops(self):
+        path = self.root / 'content/economic_updates.json'
+        original = json.loads(path.read_text())
+        for change in ({'publication_date': '2026-11-01'},
+                       {'source_date_text': '2026-11-01'},
+                       {'statistical_period_text': '2026年10月'},
+                       {'previous_sha256': 'a' * 64},
+                       {'observed_at': '2026-12-10T20:05:14+01:00'}):
+            with self.subTest(change=change):
+                value = copy.deepcopy(original)
+                value['records'][1].update(change)
+                path.write_text(json.dumps(value))
+                with self.assertRaises(ValueError):
+                    notes.build_updates(self.root)
+        path.write_text(json.dumps(original))
+
+    def test_taiwan_requires_successful_previous_and_first_manifest_rows(self):
+        path = self.root / 'data/raw/manifest.jsonl'
+        original = path.read_text()
+        for sha in (notes.TAIWAN_PREVIOUS, notes.TAIWAN_SHA):
+            with self.subTest(sha=sha):
+                rows = [json.loads(line) for line in original.splitlines()]
+                path.write_text('\n'.join(json.dumps(r) for r in rows if r.get('sha256') != sha))
+                with self.assertRaisesRegex(ValueError, 'first retrieval binding mismatch'):
+                    notes.build_updates(self.root)
 
     def test_invalid_note_stops_before_publisher_writes(self):
         self.edit(lambda r: r.update(source_date_text='12月09日'))

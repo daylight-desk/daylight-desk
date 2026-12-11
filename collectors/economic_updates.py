@@ -1,5 +1,7 @@
 """Deterministic source-list notes, separate from pressure events and scoring."""
 from datetime import datetime
+import csv
+import io
 import hashlib
 from html.parser import HTMLParser
 import json
@@ -14,6 +16,41 @@ from zoneinfo import ZoneInfo
 LANGUAGES = {'ja', 'zh-Hant', 'en'}
 SOURCE = 'https://www.customs.go.jp/toukei/info/index.htm'
 REQUEST_PROOF_SHA256 = '954678a07a5f6641acb40c9d4da417bd24baaed7f39b7fa16be02795a2614669'
+TAIWAN_SOURCE = 'https://service.mof.gov.tw/public/data/statistic/trade/u2010ex.csv'
+TAIWAN_SHA = '24e2e5a51df7fde9ded7c7525cbf20e961de4cdea72a730a50d4dd21ef472e73'
+TAIWAN_PREVIOUS = '90a468b0befb1b7e9857ee8532eb1315f0fa60af83b3d165465f47f426336843'
+
+
+def taiwan_note(root, value, body, manifest):
+    """One curated CSV row, with separate verbatim cells and retrieval evidence."""
+    if value['original_sha256'] != TAIWAN_SHA or value.get('previous_sha256') != TAIWAN_PREVIOUS:
+        raise ValueError('source note CSV original selection mismatch')
+    rows = list(csv.reader(io.StringIO(body.decode('big5', errors='strict'))))
+    previous_path = 'data/raw/' + TAIWAN_PREVIOUS[:2] + '/' + TAIWAN_PREVIOUS
+    previous = bounded(root / previous_path, root=root)
+    if hashlib.sha256(previous).hexdigest() != TAIWAN_PREVIOUS:
+        raise ValueError('source note previous original integrity mismatch')
+    old_rows = list(csv.reader(io.StringIO(previous.decode('big5', errors='strict'))))
+    cells = [rows[0][0], rows[0][3], rows[326][0], rows[326][3], rows[337][0], rows[337][3]]
+    if cells != ['Exports to Country (Unit: US$ Thousand)', '中國大陸(千元)',
+                 '2026年累計至11月', '116961588', '2026年11月', '12461834']:
+        raise ValueError('source note CSV cells mismatch')
+    if rows[0][4] != '香港(千元)' or rows[0][16] != '澳門(千元)' or any(r[0] == '2026年11月' for r in old_rows):
+        raise ValueError('source note CSV scope or previous row mismatch')
+    successful = lambda sha, path, size: [r for r in manifest if r.get('url') == TAIWAN_SOURCE
+        and r.get('sha256') == sha and r.get('path') == path and r.get('bytes') == size
+        and r.get('status') == 200 and not r.get('error') and not r.get('skipped')]
+    current = successful(TAIWAN_SHA, value['original_path'], len(body))
+    old = successful(TAIWAN_PREVIOUS, previous_path, len(previous))
+    observed = instant(value['observed_at'])
+    if not current or min(instant(r['fetched_at_utc']) for r in current) != observed or not old or max(instant(r['fetched_at_utc']) for r in old) >= observed:
+        raise ValueError('source note CSV first retrieval binding mismatch')
+    if value.get('source_date_text') is not None or value.get('statistical_period_text') != '2026年11月':
+        raise ValueError('source note CSV date or period mismatch')
+    return dict(value, kind='official_statistics_csv_row', score_eligible=False,
+                scope='saved_statistics_row_only', original_quote='\n'.join(cells),
+                original_cells=[{'row': r, 'column': c, 'text': rows[r-1][c-1]}
+                                for r, c in [(1, 1), (1, 4), (327, 1), (327, 4), (338, 1), (338, 4)]])
 
 
 def bounded(path, limit=4 * 1024 * 1024, *, root):
@@ -96,11 +133,13 @@ def build_updates(root):
             raise ValueError('source note identity invalid')
         ids.add(value['id'])
         sha = value.get('original_sha256', '')
-        if not re.fullmatch(r'[a-f0-9]{64}', sha) or value.get('source_url') != SOURCE or value.get('source') != 'japan_customs' or value.get('original_encoding') != 'shift_jis':
+        customs = value.get('source') == 'japan_customs' and value.get('source_url') == SOURCE and value.get('original_encoding') == 'shift_jis'
+        taiwan = value.get('source') == 'taiwan_mof' and value.get('source_url') == TAIWAN_SOURCE and value.get('original_encoding') == 'big5'
+        if not re.fullmatch(r'[a-f0-9]{64}', sha) or not (customs or taiwan):
             raise ValueError('source note source invalid')
         if not re.fullmatch(r'[a-f0-9]{40}', value.get('source_commit', '')) or value.get('publication_date') is not None:
             raise ValueError('source note publication date is not established')
-        if value['source_commit'] != status.get('source_commit'):
+        if customs and value['source_commit'] != status.get('source_commit'):
             raise ValueError('source note request commit mismatch')
         for key in ('title', 'summary'):
             if set(value.get(key, {})) != LANGUAGES or any(not isinstance(v, str) or not v.strip() or len(v) > 2000 for v in value[key].values()):
@@ -112,6 +151,10 @@ def build_updates(root):
         observed = instant(value['observed_at'])
         if observed.isoformat() != observed.astimezone(ZoneInfo('Europe/Zurich')).isoformat():
             raise ValueError('source note display time must be Europe/Zurich')
+        if taiwan:
+            value['original_path'] = path
+            records.append(taiwan_note(root, value, body, manifest))
+            continue
         requests = [r for row in status['sources'] if row.get('collector') == value['source'] for r in row['http']
                     if r.get('url') == SOURCE and r.get('sha256') == sha and r.get('status') == 200 and not r.get('error')
                     and instant(r['fetched_at_utc']) == observed]
