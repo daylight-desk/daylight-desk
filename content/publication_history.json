@@ -1,12 +1,12 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "records": [
     {
-      "content_sha256": "0790940b25582d3ba1b9e61bd01dfe788acecf099b69779daa46ea28b5fcd7e9",
-      "published_at": "2026-12-12T01:02:53.758376+01:00",
+      "content_sha256": "a6180174ff6a05001466a38e917bb0a2c51d281626e73635b318f21298d04e88",
+      "publication_at": "2026-12-12T01:02:53.758376+01:00",
+      "time_basis": "known_publication",
       "deployment_id": "b2ab8c0b-8a05-45f8-a1a1-8fbe93c173d0",
-      "commit": "0776471ab4e82299e3a6b32c599a19ed7663984b",
-      "status": "success"
+      "commit": "0776471ab4e82299e3a6b32c599a19ed7663984b"
     }
   ]
 }

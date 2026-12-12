@@ -3,7 +3,9 @@ const COPY_MASTER = "ja";
 const COPY = {
   ja: {
     collectionAt: "直近の自動収集",
-    contentPublished: "直近の内容公開",
+    contentPublished: "本版の発行時刻",
+    publicationIssueScope: "本版の発行準備時に確定した時刻です。配信完了時刻ではありません。",
+    publicationKnownScope: "既存版の公開記録に基づく時刻です。",
     eventDatabaseUpdated: "イベントデータ更新",
     publicationUnavailable: "公開記録に基づく時刻を表示できません。",
     collectionCompletionScope: "今回の取得処理の終了時刻。対象 {total} 件中、取得未完了 {n} 件。",
@@ -257,7 +259,9 @@ const COPY = {
   },
   "zh-Hant": {
     collectionAt: "最近一次自動採集",
-    contentPublished: "最近內容發布",
+    contentPublished: "本版簽發時間",
+    publicationIssueScope: "此時間於本版發布準備時確定，並非部署完成時間。",
+    publicationKnownScope: "沿用既有版本發布記錄中的時間。",
     eventDatabaseUpdated: "事件庫更新",
     publicationUnavailable: "無法顯示有發布記錄支持的時間。",
     collectionCompletionScope: "本次來源取得流程結束時間；{total} 個來源中，{n} 個未完成取得。",
@@ -511,7 +515,9 @@ const COPY = {
   },
   en: {
     collectionAt: "Latest automatic collection",
-    contentPublished: "Latest content publication",
+    contentPublished: "Edition issue time",
+    publicationIssueScope: "Fixed when this edition was prepared for release; not deployment completion.",
+    publicationKnownScope: "Time retained from this existing edition’s publication record.",
     eventDatabaseUpdated: "Event database updated",
     publicationUnavailable: "A recorded publication time is unavailable.",
     collectionCompletionScope: "Retrieval loop finished; retrieval incomplete for {n} of {total} sources.",

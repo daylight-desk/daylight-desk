@@ -226,7 +226,7 @@ def cmd_publish(args: argparse.Namespace) -> int:
             for n in raw
         ]
     try:
-        result = publish(as_of=getattr(args, "as_of", None), collector_notes=notes, check_runs=getattr(args, "check_runs", None), replay_output=getattr(args, "replay_output", None))
+        result = publish(as_of=getattr(args, "as_of", None), collector_notes=notes, check_runs=getattr(args, "check_runs", None), replay_output=getattr(args, "replay_output", None), prepare_release=getattr(args, "prepare_release", False))
     except (ValueError, OSError) as exc:
         print(str(exc))
         return 2
@@ -292,6 +292,7 @@ def main() -> int:
     p_rev.add_argument("--id")
     p_rev.add_argument("--note", default="")
     p_publish = sub.add_parser("publish", help="write events.json, scores, RSS, health from approved items")
+    p_publish.add_argument("--prepare-release", action="store_true", help="freeze this edition's issue time before normal review, commit and deployment")
     p_publish.add_argument("--as-of", type=parse_run_day, help="explicit historical Swiss calendar date, YYYY-MM-DD")
     p_publish.add_argument("--replay-output", type=Path, help="required separate, non-existing export directory for --as-of")
     p_publish.add_argument("--check-runs", type=Path, help="bounded local completion evidence directory outside the published tree")

@@ -50,7 +50,9 @@ def load_approved() -> list[dict]:
     return list(by_id.values())
 
 
-def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = None, check_runs: Path | None = None, replay_output: Path | None = None, run_verifier=None) -> dict:
+def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = None, check_runs: Path | None = None, replay_output: Path | None = None, run_verifier=None, prepare_release=False) -> dict:
+    if prepare_release and (as_of is not None or replay_output is not None):
+        raise ValueError('release preparation cannot target a historical replay')
     if (ROOT / ".replay-only.json").exists():
         raise ValueError("replay output cannot be a formal baseline")
     if as_of is not None and replay_output is None:
@@ -63,14 +65,14 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
         if as_of > run_day:
             raise ValueError("supported coverage is later than this run")
         return _publish_to(ROOT, DATA, as_of=as_of, records=load_approved(), collector_notes=collector_notes,
-                           check_runs=check_runs, historical_replay=False, run_verifier=run_verifier)
+                           check_runs=check_runs, historical_replay=False, run_verifier=run_verifier, prepare_release=prepare_release)
     records = load_approved()
     target = create_replay(ROOT, replay_output, as_of)
     return _publish_to(target, target / "data", as_of=as_of, records=records, collector_notes=collector_notes,
                        check_runs=None, historical_replay=True, run_verifier=None)
 
 
-def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, historical_replay, run_verifier):
+def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, historical_replay, run_verifier, prepare_release=False):
     from collectors.economic_updates import build_updates, write_updates
     source_updates = build_updates(ROOT) if (ROOT / 'content/economic_updates.json').exists() else None
     from collectors.latest_information import build_retrieval_index
@@ -149,7 +151,9 @@ def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, hist
     # Validate before the first output write, using only accepted records.
     home_updates = build_home_updates(ROOT, payload, source_updates)
     from collectors.publication import build_publication
-    publication = build_publication(ROOT, accepted, source_updates)
+    if prepare_release and rejected:
+        raise ValueError('release preparation rejected invalid events')
+    publication = build_publication(root, accepted, source_updates, home_updates, prepare_release=prepare_release)
     dump_json(data / "events.json", payload)
     _write_events_csv(accepted, data=data)
     _write_sources_json(accepted, content_stamp=content_stamp, data=data)

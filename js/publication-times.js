@@ -1,11 +1,12 @@
 // Each clock has its own evidence. Never substitute the page-load clock.
 const PublicationTimes = (() => {
   function publication(data) {
-    if (data?.schema_version !== 1 || data.timezone !== 'Europe/Zurich' ||
+    if (data?.schema_version !== 2 || data.timezone !== 'Europe/Zurich' ||
         !/^[a-f0-9]{64}$/.test(data.content_sha256 || '') ||
-        !/^[a-f0-9]{40}$/.test(data.commit || '') ||
-        !/^[a-f0-9-]{36}$/.test(data.deployment_id || '')) return null;
-    return UpdateTimes.instant(data.published_at);
+        !['known_publication','edition_issue'].includes(data.time_basis)) return null;
+    if(data.time_basis==='known_publication' && (!/^[a-f0-9]{40}$/.test(data.commit || '') ||
+        !/^[a-f0-9-]{36}$/.test(data.deployment_id || ''))) return null;
+    return UpdateTimes.instant(data.publication_at);
   }
   function collection(data, run) {
     // Reuse the exact source/report binding used by the detailed collection row.
@@ -29,6 +30,8 @@ const PublicationTimes = (() => {
     let published = null, collected = null, generation = 0;
     const redraw = () => {
       put('content-published-at', publication(published), t('publicationUnavailable'));
+      document.getElementById('content-publication-scope').textContent = publication(published) !== null ?
+        t(published.time_basis==='edition_issue'?'publicationIssueScope':'publicationKnownScope') : '';
       put('collection-completed-at', collected?.at ?? null, t('collectionUnavailable'));
       document.getElementById('collection-completed-note').textContent = collected ?
         t('collectionCompletionScope').replace('{n}', String(collected.incomplete)).replace('{total}', String(collected.total)) : '';
