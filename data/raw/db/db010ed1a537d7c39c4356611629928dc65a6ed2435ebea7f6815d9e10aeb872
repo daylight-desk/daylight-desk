@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta id="meta_desc" name="description" content="中華民國空軍" /><meta id="meta_key" name="keywords" content="空軍司令部" /><meta id="SNS_img" property="og:image" content="https://air.mnd.gov.tw//Photo/News0/202612050915_982876.jpg" /><meta id="SNS_title" property="og:title" content="中共解放軍臺海周邊海、空域動態（115年12月5日）" /><title>
+	中共解放軍臺海周邊海、空域動態（115年12月5日） - 空情動態 - 熱門資訊 - 中華民國空軍
+</title><link rel="shortcut" href="/favicon.ico" type="image/x-icon" /><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" /><meta name="format-detection" content="telephone=no" /><meta name="viewport" content="width=device-width" />
+    <!-- Google Analysis追蹤碼 Start -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-122987735-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-122987735-1');
+    </script>
+    <!-- Google Analysis追蹤碼 End -->
+    <script src="../../JS/jquery.min.js"></script>
+	<link type="text/css" rel="stylesheet" href="/TW/CSS/ugC_Main.css?ts=202609150505" />
+    <!--Swiper-->
+    <script src="../../JS/Swiper/js/swiper.min.js?ts=202504161451"></script>
+    <link rel="stylesheet" href="../../JS/Swiper/Css/swiper.min.css" />
+    <!--SlickNav-->
+    <script src="../../JS/SlickNav/modernizr.min.js"></script>
+    <script src="../../JS/SlickNav/jquery.slicknav.js"></script>
+    <link rel="stylesheet" href="../../JS/SlickNav/slicknav.css" />
+    <script>
+        $(function () {
+            $('#scrollToMenu').slicknav({
+				closeOnClick:true, 
+				afterOpen: function(trigger){
+					if($(trigger).attr('aria-haspopup') == 'true'){ 
+						$(trigger).attr('aria-expanded', 'true');
+					}
+				}, 
+				afterClose: function(trigger){
+					if($(trigger).attr('aria-haspopup') == 'true'){ 
+						$(trigger).attr('aria-expanded', 'false');
+					}
+				}
+			});
+			$('.slicknav_item.slicknav_row > a').keyup(function (event) {
+				if (event.key === "Enter") {
+					var $liParent = $(this).parent().parent();
+					$liParent.toggleClass("slicknav_collapsed").toggleClass("slicknav_open");
+					if($liParent.hasClass("slicknav_open")){
+						$liParent.find('> ul[role="menu"]').show().attr("aria-hidden", "false").find('a').each(function( index ) {
+							$(this).attr("tabindex", "0");
+						});
+					}else{
+						$liParent.find('> ul[role="menu"]').hide().attr("aria-hidden", "true").find('a').each(function( index ) {
+							$(this).attr("tabindex", "-1");
+						});
+					}
+					$liParent.siblings().each(function( index ) {
+					  	$(this).removeClass("slicknav_open");
+						if(!$(this).hasClass("slicknav_collapsed")) $(this).addClass("slicknav_collapsed");
+						$(this).find('> ul[role="menu"]').hide().attr("aria-hidden", "true").find('a').each(function( index ) {
+							$(this).attr("tabindex", "-1");
+						});
+					});
+				}
+			});
+			
+			//選單開合
+            if ($(window).width() > 960) {
+                $('.Header .Nav .NavLi').mouseenter(function (e) {
+                    $(this).children(".SubNav").stop(true, true).slideDown('fast');
+                }).mouseleave(function (e) {
+                    $(this).children(".SubNav").stop(true, true).slideUp('fast');
+                });
+                //無障礙Tab選單
+                $('.Header .Nav .NavLi').keyup(function () {
+                    $(this).children().show();
+                    $(this).siblings().children('ul').hide();
+                });
+
+
+                //子分類 - 無障礙Tab選單
+                $(".Header .Nav .NavLi .SubNav li > a").keyup(function () {
+                    $(this).siblings().show();
+                    $(this).siblings().addClass('SubSubNav');
+
+                    $(".SubSubNav > li > a").last().blur(function () {
+                        $('.SubSubNav').hide();
+                        $(this).parents().parents().removeClass('SubSubNav');
+                    });
+                });
+           	}
+			$('.Accesskey_JtoC').focus(function(event){
+			  	$('#scrollToMenu').slicknav('close');
+		   	});  
+            $(".GoTop").click(function () {
+                $("html,body").animate({ scrollTop: 0 }, 900);
+                return false;
+            });
+        });
+		
+        //滑動置頂, 偵測menu是否碰到螢幕頂端
+        $(window).scroll(function () {
+            var ScreenTop = $(window).scrollTop(); //螢幕頂端的座標
+			var MenuTop = 0;
+			if($('.DefHotNews').offset()){
+				MenuTop = $('.DefHotNews').offset().top; //Menu的座標
+			}
+            if (ScreenTop >= MenuTop) {
+                $('.Wrapper').addClass("WrapperFixed");
+            } else {
+                $('.Wrapper').removeClass("WrapperFixed");
+            }
+        });
+        if (navigator.userAgent.match(/MSIE 10/i) || navigator.userAgent.match(/Trident\/7\./) || navigator.userAgent.match(/Edge\/12\./)) {
+            $('body').on("mousewheel", function () {
+                event.preventDefault();
+                var wd = event.wheelDelta;
+                var csp = window.pageYOffset;
+                window.scrollTo(0, csp - wd);
+            });
+        }
+    </script>
+    <!--網站樣式設定-->
+    <link type="text/css" rel="stylesheet" href="/TW/CSS/ugC_Main.css?ts=202502241653" />
+</head>
+<body id="Body">
+    <!--FB粉絲團崁入碼-->
+    <div id="fb-root"></div>
+    <script>(function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = 'https://connect.facebook.net/zh_TW/sdk.js#xfbml=1&version=v3.2&appId=242567863265977&autoLogAppEvents=1';
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));</script>
+    <form method="post" action="./News_Detail.aspx?CID=213&amp;ID=59443" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="uQYkAO4K8S2lNIR9aBr+KIE5i1QizPIESQMJ4VWHe7ATL+664DpRvodH2rCqrHNbpP63ReZ3nYeOUF78QolAX2h2nY0z4eZKRvL+9YffmWGFoeuSt63asO8KHNTCe0dPu86UKJmD7+RUBsaZM6MIyuAuidGj2lGTwCrddzNjiL+sOEJzLxLzZaeEgaZ68NVIpHOknJ/Lu6yU86eKECR6G9PGrgSRIDG0CJsWkzntDBTOtk7+1oyNqWc96FH3i1Gej08DLGdv8lSRmNI2SJbfVS5M0RhXc+Asj5OZ5boV/bQCD5HwsYYEm66jl+Ly5fh6yckYoaNQY8GD2QC/DijZpFTb9PhRb2zu4QWwci9+cWU+chvvYreUZq0vbVh0qhCqpDYLYyghQjPzEy1QH9gZo3Ih0lz+bx4uEFF6xip6xt1LgEhHi2uDT9qIL3Rk+z8CJL6D1t3O9ucOHlpkfB+1RLGVVDbafcXFcUGFivCFD1HJ4RWwyR3H6SavoF+nPfdIzR6bY2oM7Mzs51vK4Wr3F58U0nLb63203cg+gAo7H+SylBkLzio0CnDznhtwl2wZgdPzxCD5MMIyYNVBG0j2jf2nH5R6D5O8TEdtWjySbGNo1uBmKvgc7ruPpLyuqwuF8iRa2cDNomCrHnW9KujxcTwwXqTbm+scfM+jC+T90+eP6hLOg5lhV2IUpUqNqbXBS8xCZB1N8oqy/qErWZLqihE/gGqmqfQIB1Vw4xvqVRoFkU9+iDFqE2zBnoIBB6MxeMpuBqEhI3el7OM+BpSLIZ9sIpFgMIhE/LuVTum4+HUdum/4IOhq7SiQWjDideBlYXVCgDQY6E5AJdKr+7CRV3GopOAx0FLypx1ZNW9RREFrqYWAIiwuPns2raulFnekwozGA1zk3ZLilUeTDcwpfEjgcesL6/yp1P0O7Ds7b2Nv4VXgR7FowLFnWnTI3g570F6JYHSG3Ue/yIf8Ih4DGycXGXMxO6DNF6hFJagdiUYUv9ap6MS2m2zsS71/o3Vd+FsiqHjwMnDAtL7SuYEiXZgA8DaHNxiOjF2rXPwJUPiy9tn0c9Wit+SQd8FgLPmZ0p+2tOeVKRymspmJrGanKkuqRSB7jh+xLnj7Ba/WfylpLml8i9Lmd/NHqyVzbAvhbMosfmmxIVJRB5doF2CftZcfs6rZyY8J73uk4AX8mRIk9D3sV8TiUzRp6zl95tCyB3440IY8bazDxt8P8w1ZTY4I3aVtFh7PUOeXOXEW0dFEdEl72mff3pzXBBOT7BZ5eEqqUQDsLtQSqCN0fu+5kcNtohXK0KVvGYrGuWvlt0yoMdQIanAHaPRqXaEUx3oNCDh4qPVPtlhxNgv3kvUcCPEtKY2KAhpCenu+3H8xqEcQfIUIEqd1tZd72XsOvnnXsmBTzkzj0Yg7/tC4D25WsUKyAchPvCmQ2jAmjz3CUGhrfXpT6fV8Pd5UV9/N7AFgNxXTQ07RcNtdtXey5pSD5g2RUPzzZaF4b5+bn9l4adHMpgJ40CpCmN6Fbx8p4dG3emwIyn6mVgqgQk71lWSFt0Cf0B5Dsko6K6QPX9btCTe42HDczRXUz3FpZ9z8uKVlDr93270RxUOYjeY2n0qI8kUXrAzaJ9nXCSwAlqKgGG6aPoK8o7uVCWXsb7ryaPNL8yi5bBQpLX3cbkBtoeUfhlIZiU1W4RXoYmLYYP0sErAaKQTQVvi5GbOmPX/rkhiHzOlay+t09mj8mjy/SzLzR5P8pbQM10IbxxlrytBLux4iAX+mfx6Xmaonfj9DFKWcVwW1RwwNdFhqvu4v3aC792tJOhkMuVdmntl1p8nBgiybKBmm" />
+
+
+<script src="/ScriptResource.axd?d=qph9tUZ6hGPLbkznkRkqTaaK4yJzaiKckIu1oEk2nW4OqJpFqsXSirbU7R9FSP8iAt9RrM-GRMaiKZ17-kDcyfNNozqqiRJWLKnB0At9aastihwT0&amp;t=ffffffffdc32f924" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="AC577F43" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="qRHKmyxE6UZ/YOs7efhNEGJMZTiiLP9dXt6Qy17j/W0fViX0R2eI3qy9dHYdC7vRE3SYroSE11F4sVdJMTM3BzH8Aq+FvThcVJLzk88EDr049U3wd467oTCPEMiWF38vGZiC179hkf24T+H4QwUPmoPdDN1FZAJv9wEeYDIPOHLD7TMG8QZfS1wbIk+KTiPxM04e/M/H57RWjWIqbtN9XzEeZVJobaflBQgrptcNQi/epRnm" />
+        
+        <!--FixedAds START 整塊有資料再秀
+        <div class="FixedAds" style="display: none;">
+            <span id="btnShow" href="javascript:void(0)">
+                <i class="material-icons">keyboard_arrow_down</i>
+
+            </span>
+            <a id="hl_Ads" class="Ads"></a>
+        </div>
+        <script>
+            $(document).ready(function () {
+                $("#btnShow").click(function () {
+                    $(this).stop(true, true).toggleClass("AdClose");
+                    $(this).siblings(".Ads").stop(true, true).slideToggle();
+                });
+            });
+        </script>
+        FixedAds END-->
+        <!--Wrapper START-->
+        <div class="Wrapper">
+            <!--Header START-->
+            <header class="Header">
+                <noscript>
+                    <span style="color: red; font-weight: bold;">您的瀏覽器不支援JavaScript功能，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript狀態!</span>
+                </noscript>
+                <a href="#C" class="Accesskey_JtoC" title="跳到主要內容區塊">主要內容區塊</a>
+				<a class="icon-sitemap" title="移至網站導覽" href="../WebInfo/SiteMap.aspx">網站導覽</a>
+                <!--Logo START-->
+                <span class="Logo"><a href="/" title="首頁">中華民國空軍</a></span>
+                <!--Logo END-->
+                <!--Nav START-->
+                <nav class="Nav" id="scrollToMenu">
+                    <a id="U" href="#U" accesskey="U" class="Accesskey_U" title="上方選單">:::</a>
+                    <!--上方選單 Start-->
+                    <ul id="ul_menu"><li class="NavLi"><a title="移至關於空軍" href="../About/About_List.aspx">關於空軍</a><ul class="SubNav"><li><a title="移至空軍簡介" href="../About/About_List.aspx">空軍簡介</a><ul><li><a title="詳細內容" href="/TW/About/About_Detail.aspx?ID=2">空軍願景</a></li><li><a title="詳細內容" href="/TW/About/About_Detail.aspx?ID=3">空軍任務</a></li><li><a title="詳細內容" href="/TW/About/About_Detail.aspx?ID=4">歷史簡述</a></li><li><a title="詳細內容" href="/TW/About/About_Detail.aspx?ID=5">空軍軍旗</a></li><li><a title="詳細內容" href="/TW/About/About_Detail.aspx?ID=86">組織職掌</a></li></ul></li><li><a title="移至領導階層" href="../Leadership/Leader_List.aspx">領導階層</a><ul><li><a title="移至司令介紹" href="../Leadership/Leader_Detail.aspx?CID=3&amp;ID=1">司令介紹</a></li><li><a title="移至副司令介紹" href="../Leadership/Leader_List.aspx?CID=132">副司令介紹</a></li><li><a title="移至士督長介紹" href="../Leadership/Leader_Detail.aspx?CID=133&amp;ID=2">士督長介紹</a></li><li><a title="移至歷任(總)司令" href="../Leadership/Leader_List.aspx?CID=4">歷任(總)司令</a></li></ul></li></ul></li><li class="NavLi"><a title="移至空軍單位" href="../Unit/AirUnit_Category.aspx?FID=6">空軍單位</a><ul class="SubNav"><li><a title="移至指揮部" href="../Unit/AirUnit_Category.aspx?FID=6">指揮部</a><ul><li><a title="移至空軍作戰指揮部" href="../Unit/AirUnit_List.aspx?FID=6&amp;CID=16">空軍作戰指揮部</a></li><li><a title="移至空軍教育訓練暨準則發展指揮部" href="../Unit/AirUnit_List.aspx?FID=6&amp;CID=19">空軍教育訓練暨準則發展指揮部</a></li><li><a title="移至空軍保修指揮部" href="../Unit/AirUnit_List.aspx?FID=6&amp;CID=18">空軍保修指揮部</a></li><li><a title="移至空軍防空暨飛彈指揮部" href="../Unit/AirUnit_List.aspx?FID=6&amp;CID=17">空軍防空暨飛彈指揮部</a></li></ul></li><li><a title="移至作戰聯隊" href="../Unit/AirUnit_Category.aspx?FID=4">作戰聯隊</a><ul><li><a title="移至空軍松山基地指揮部" href="../Unit/AirUnit_List.aspx?FID=4&amp;CID=5">空軍松山基地指揮部</a></li><li><a title="移至空軍第一戰術戰鬥機聯隊" href="../Unit/AirUnit_List.aspx?FID=4&amp;CID=6">空軍第一戰術戰鬥機聯隊</a></li><li><a title="移至空軍第二戰術戰鬥機聯隊" href="../Unit/AirUnit_List.aspx?FID=4&amp;CID=8">空軍第二戰術戰鬥機聯隊</a></li><li><a title="移至空軍第三戰術戰鬥機聯隊" href="../Unit/AirUnit_List.aspx?FID=4&amp;CID=9">空軍第三戰術戰鬥機聯隊</a></li><li><a title="移至空軍第四戰術戰鬥機聯隊" href="../Unit/AirUnit_List.aspx?FID=4&amp;CID=12">空軍第四戰術戰鬥機聯隊</a></li><li><a title="移至空軍第五戰術混合聯隊" href="../Unit/AirUnit_List.aspx?FID=4&amp;CID=10">空軍第五戰術混合聯隊</a></li><li><a title="移至空軍第六混合聯隊" href="../Unit/AirUnit_List.aspx?FID=4&amp;CID=11">空軍第六混合聯隊</a></li><li><a title="移至空軍第七戰術戰鬥機聯隊" href="../Unit/AirUnit_List.aspx?FID=4&amp;CID=7">空軍第七戰術戰鬥機聯隊</a></li></ul></li><li><a title="移至其他單位" href="../Unit/AirUnit_Category.aspx?FID=5">其他單位</a><ul><li><a title="移至空軍軍官學校" href="../Unit/AirUnit_List.aspx?FID=5&amp;CID=13">空軍軍官學校</a></li><li><a title="移至空軍飛行訓練指揮部" href="../Unit/AirUnit_List.aspx?FID=5&amp;CID=215">空軍飛行訓練指揮部</a></li><li><a title="移至空軍航空技術學院" href="../Unit/AirUnit_List.aspx?FID=5&amp;CID=14">空軍航空技術學院</a></li><li><a title="移至空軍航空科技研究發展中心" href="../Unit/AirUnit_List.aspx?FID=5&amp;CID=15">空軍航空科技研究發展中心</a></li></ul></li></ul></li><li class="NavLi"><a title="移至武器展示" href="/TW/Weapon/Weapon_List.aspx">武器展示</a><ul class="SubNav"><li><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=55">戰鬥機</a></li><li><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=56">教練機</a></li><li><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=57">反潛、預警及運輸機</a></li><li><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=219">救護機</a></li><li><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=220">防空武器</a></li></ul></li><li class="NavLi"><a title="移至熱門資訊" href="News_List.aspx?CID=48">熱門資訊</a><ul class="SubNav"><li><a title="移至最新消息" href="News_List.aspx?CID=48">最新消息</a></li><li><a title="移至重大政策" href="News_List.aspx?CID=47">重大政策</a></li><li><a title="移至招生/招募專區" href="News_List.aspx?CID=46">招生/招募專區</a></li><li><a title="移至空情動態" href="News_List.aspx?CID=213">空情動態</a></li><li><a title="移至電子布告欄" href="News_List.aspx?CID=134">電子布告欄</a></li><li><a title="前往空軍新聞稿網站" href="https://www.mnd.gov.tw/news/pressreleaselist/cate/653" target="_blank">空軍新聞稿<span class="new-open">(另開視窗)</span></a></li></ul></li><li class="NavLi"><a title="移至為民服務" href="../Service/Service_List.aspx">為民服務</a><ul class="SubNav"><li><a title="移至服務資訊" href="../Service/Service_List.aspx">服務資訊</a><ul><li><a title="移至服務電話" href="../Service/Service_Detail.aspx?CID=32&amp;ID=60">服務電話</a></li><li><a title="移至國軍營站" href="../Service/Service_Detail.aspx?CID=137&amp;ID=61">國軍營站</a></li><li><a title="移至服役指南" href="../Service/Service_Detail.aspx?CID=43&amp;ID=40">服役指南</a></li><li><a title="移至空軍烈士公墓" href="../Service/Service_List.aspx?CID=44">空軍烈士公墓</a></li></ul></li><li><a title="移至政府資訊公開" href="../Public/Policy_List.aspx">政府資訊公開</a><ul><li><a title="移至中央及地方法規" href="../Public/Policy_List.aspx?CID=21">中央及地方法規</a></li><li><a title="移至支付或接受之補助" href="../Public/Policy_List.aspx?CID=23">支付或接受之補助</a></li><li><a title="移至書面之公共工程及採購契約" href="../Public/Policy_List.aspx?CID=24">書面之公共工程及採購契約</a></li><li><a title="移至請願處理結果及訴願決定" href="../Public/Policy_List.aspx?CID=25">請願處理結果及訴願決定</a></li><li><a title="移至業務統計及研究報告" href="../Public/Policy_List.aspx?CID=26">業務統計及研究報告</a></li><li><a title="移至施政計畫" href="../Public/Policy_List.aspx?CID=27">施政計畫</a></li><li><a title="移至預算及決算書" href="../Public/Policy_List.aspx?CID=28">預算及決算書</a></li><li><a title="移至解釋性規定及裁量基準" href="../Public/Policy_List.aspx?CID=29">解釋性規定及裁量基準</a></li><li><a title="移至行政指導有關文書" href="../Public/Policy_List.aspx?CID=30">行政指導有關文書</a></li><li><a title="移至 內部控制聲明書" href="../Public/Policy_List.aspx?CID=31"> 內部控制聲明書</a></li><li><a title="移至本軍公職人員利益衝突迴避法身分揭露專區" href="../Public/Policy_List.aspx?CID=198">本軍公職人員利益衝突迴避法身分揭露專區</a></li></ul></li><li><a title="移至網路資源" href="../Link/Link_List.aspx">網路資源</a><ul><li><a title="移至學院專區" href="../Link/Link_List.aspx?CID=95">學院專區</a></li><li><a title="移至軍史館藏" href="../Link/Link_List.aspx?CID=96">軍史館藏</a></li><li><a title="移至就業職訓資訊" href="../Link/Link_List.aspx?CID=49">就業職訓資訊</a></li><li><a title="移至本軍資源" href="../Link/Link_List.aspx?CID=50">本軍資源</a></li><li><a title="移至Web2.0" href="../Link/Link_List.aspx?CID=135">Web2.0</a></li><li><a title="移至相關活動" href="../Link/Link_List.aspx?CID=138">相關活動</a></li></ul></li><li><a title="移至友站連結" href="../Link/GuestLink_List.aspx">友站連結</a><ul><li><a title="移至世界軍事站-美國" href="../Link/GuestLink_List.aspx?CID=91">世界軍事站-美國</a></li><li><a title="移至世界軍事站-加拿大" href="../Link/GuestLink_List.aspx?CID=92">世界軍事站-加拿大</a></li><li><a title="移至世界軍事站-日本" href="../Link/GuestLink_List.aspx?CID=93">世界軍事站-日本</a></li><li><a title="移至世界軍事站-南韓" href="../Link/GuestLink_List.aspx?CID=94">世界軍事站-南韓</a></li><li><a title="移至國軍單位" href="../Link/GuestLink_List.aspx?CID=97">國軍單位</a></li><li><a title="移至國軍醫院單位" href="../Link/GuestLink_List.aspx?CID=98">國軍醫院單位</a></li><li><a title="移至國軍學校單位" href="../Link/GuestLink_List.aspx?CID=99">國軍學校單位</a></li><li><a title="移至國軍新聞頻道" href="../Link/GuestLink_List.aspx?CID=100">國軍新聞頻道</a></li></ul></li><li><a title="移至本軍刊物" href="../Submission/Essay_Detail.aspx">本軍刊物</a></li><li><a title="移至表單下載區" href="../Camp/Camp_List.aspx">表單下載區</a></li><li><a title="移至常見問答集" href="https://www.mnd.gov.tw/CitizenServices/FAQ" target="_blank">常見問答集<span class="new-open">(另開視窗)</span></a></li><li><a title="移至民意信箱" href="https://mailbox.mnd.gov.tw/" target="_blank">民意信箱<span class="new-open">(另開視窗)</span></a></li><li><a title="移至飛地安全主動回報信箱" href="../WebInfo/Contact_Info.aspx">飛地安全主動回報信箱</a></li></ul></li><li class="NavLi"><a title="移至古往今來" href="../History/History_Category.aspx?FID=7">古往今來</a><ul class="SubNav"><li><a title="移至戰史煙雲" href="../History/History_Category.aspx?FID=7">戰史煙雲</a><ul><li><a title="移至輝煌戰役" href="../History/History_List.aspx?FID=7&amp;CID=141">輝煌戰役</a></li><li><a title="移至英烈千秋" href="../History/History_List.aspx?FID=7&amp;CID=165">英烈千秋</a></li></ul></li><li><a title="移至世界航空掌故" href="../History/History_Category.aspx?FID=9">世界航空掌故</a><ul><li><a title="移至概論" href="../History/History_List.aspx?FID=9&amp;CID=39">概論</a></li><li><a title="移至航空飛行員" href="../History/History_List.aspx?FID=9&amp;CID=40">航空飛行員</a></li><li><a title="移至航空飛行器" href="../History/History_List.aspx?FID=9&amp;CID=41">航空飛行器</a></li><li><a title="移至航空飛行軼事" href="../History/History_List.aspx?FID=9&amp;CID=42">航空飛行軼事</a></li></ul></li><li><a title="移至主題介紹" href="../Unit/Activity_List.aspx">主題介紹</a><ul><li><a title="移至黑蝙蝠中隊" href="../Unit/Activity_List.aspx?CID=61">黑蝙蝠中隊</a></li><li><a title="移至黑貓中隊" href="../Unit/Activity_List.aspx?CID=114">黑貓中隊</a></li><li><a title="移至雷虎小組" href="../Unit/Activity_List.aspx?CID=20">雷虎小組</a></li><li><a title="前往空軍救護隊網站" href="/Airforce_Am/Home/index.aspx" target="_blank">空軍救護隊<span class="new-open">(另開視窗)</span></a></li><li><a title="前往空軍第十大隊網站" href="/10th_Airlift_Group/index.aspx" target="_blank">空軍第十大隊<span class="new-open">(另開視窗)</span></a></li></ul></li></ul></li><li class="NavLi"><a title="英文語系" href="/EN/Home/index.aspx" target="_blank">EN<span class="new-open">(另開視窗)</span></a></li></ul>
+                    <!--上方選單 End-->
+                </nav>
+                <!--Nav END-->
+                <!--Search START-->
+                <link rel="stylesheet" href="../../JS/SpeechToText/speech-input.css">
+
+                <div class="Search search-open" id="btnOpenSearch" tabindex="0" role="button" accesskey="A" aria-label="開啟搜尋畫面" aria-haspopup="dialog" aria-expanded="false" aria-controls="wpSearchOverlay"><i class="material-icons Open">search</i></div>
+                <div class="SearchBox" id="wpSearchOverlay">
+                    <input name="ctl00$txb_s" type="text" id="txb_s" accesskey="S" class="speech-input" placeholder="熱門關鍵字：戰鬥營、服務電話、民意信箱" lang="zh-tw" title="全站搜尋" />
+                    <label for="txb_s"></label>
+                    <a id="lbut_s" class="material-icons" title="送出搜尋" role="button" href="javascript:__doPostBack(&#39;ctl00$lbut_s&#39;,&#39;&#39;)">搜尋</a>
+                </div>
+                <div class="Search search-close" id="btnCloseSearch" tabindex="0" role="button" aria-label="關閉搜尋" accesskey="X"><i class="material-icons Close">close</i></div>
+                <script src="/js/SpeechToText/speech-input.js"></script>
+				<script src="/js/search.js"></script>       
+            </header>
+            <!--Header END-->
+            <!--Content START-->
+            <main class="Content">
+                <a id="C" href="#C" accesskey="C" class="Accesskey_C" title="主要內容區">:::</a>
+                <div class="FontSize">
+                    <span>文字大小：</span>
+					<a id="F_S" href="javascript:void(0);" title="字級小" role="button" class="btn-fontsize">小</a>
+					<a id="F_M" href="javascript:void(0);" title="字級中" role="button" class="btn-fontsize">中</a>
+					<a id="F_L" href="javascript:void(0);" title="字級大" role="button" class="btn-fontsize">大</a>
+                </div>
+				<script src="/js/fontsize.js?ts=202609151710"></script>
+                
+                <div style="display:none;">原文</div>
+                
+          <!--內容動畫一START-->
+      <div class="Ani-Content Ani-Content1">
+        <!--ContentHeader START-->
+        <div class="ContentHeader">
+          <p><a href="/" title="回首頁">首頁</a><span>/</span><a id="ContentPlaceHolder1_hl_Unit" title="移至熱門資訊" href="News_List.aspx?CID=48">熱門資訊</a><span>/</span><a id="ContentPlaceHolder1_hl_Cate" href="News_List.aspx?CID=213">空情動態</a></p>
+          <div>
+            <h1><span id="ContentPlaceHolder1_lab_Title">中共解放軍臺海周邊海、空域動態（115年12月5日）</span></h1>
+            <div class="Share">
+              <div><a title="FaceBook分享(另開新視窗)" class="icon" href="javascript:desc='';via='';if(document.referrer)via=document.referrer;if(typeof(_ref)!='undefined')via=_ref;if(window.getSelection)desc=window.getSelection();if(document.getSelection)desc=document.getSelection();if(document.selection)desc=document.selection.createRange().text;void(open('https://www.facebook.com/share.php?u='+encodeURIComponent(location.href)));">
+                <svg class="pic" focusable="false" xmlns="https://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                  <path fill="#FFF" d="M17.78 27.5V17.008h3.522l.527-4.09h-4.05v-2.61c0-1.182.33-1.99 2.023-1.99h2.166V4.66c-.375-.05-1.66-.16-3.155-.16-3.123 0-5.26 1.905-5.26 5.405v3.016h-3.53v4.09h3.53V27.5h4.223z"></path>
+                </svg><span class="share-text">Facebook</span>
+                </a></div>
+              <div><a title="Line分享(另開新視窗)" class="icon" href="javascript:desc='';via='';if(document.referrer)via=document.referrer;if(typeof(_ref)!='undefined')via=_ref;if(window.getSelection)desc=window.getSelection();if(document.getSelection)desc=document.getSelection();if(document.selection)desc=document.selection.createRange().text;void(open('https://lineit.line.me/share/ui?url='+encodeURIComponent(location.href)));">
+                <svg class="pic" focusable="false" xmlns="https://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                  <path fill="#FFF" d="M28 14.304c0-5.37-5.384-9.738-12-9.738S4 8.936 4 14.304c0 4.814 4.27 8.846 10.035 9.608.39.084.923.258 1.058.592.122.303.08.778.04 1.084l-.172 1.028c-.05.303-.24 1.187 1.04.647s6.91-4.07 9.43-6.968c1.74-1.905 2.57-3.842 2.57-5.99zM11.302 17.5H8.918a.631.631 0 0 1-.63-.63V12.1a.63.63 0 0 1 1.26.002v4.14h1.754c.35 0 .63.28.63.628a.63.63 0 0 1-.63.63zm2.467-.63a.631.631 0 0 1-.63.628.629.629 0 0 1-.63-.63V12.1a.63.63 0 1 1 1.26 0v4.77zm5.74 0a.632.632 0 0 1-1.137.378l-2.443-3.33v2.95a.631.631 0 0 1-1.26 0V12.1a.634.634 0 0 1 .63-.63.63.63 0 0 1 .504.252l2.444 3.328V12.1a.63.63 0 0 1 1.26 0v4.77zm3.853-3.014a.63.63 0 1 1 0 1.258H21.61v1.126h1.755a.63.63 0 1 1 0 1.258H20.98a.63.63 0 0 1-.628-.63V12.1a.63.63 0 0 1 .63-.628h2.384a.63.63 0 0 1 0 1.258h-1.754v1.126h1.754z"></path>
+                </svg><span class="share-text">Line</span>
+                </a></div>
+            </div>
+              <p id="ContentPlaceHolder1_lab_Date" class="Time">2026/12/05</p>
+          </div>
+        </div>
+        <!--ContentHeader END-->
+      </div>
+      <!--內容動畫一END-->
+      <!--內容動畫二START-->
+      <div class="Ani-Content Ani-Content2">
+        <!--編輯器 START-->
+        <div class="Des">
+            <span id="ContentPlaceHolder1_lab_Descr"><div class="activity-dynamics2"> <p>一、日期：中華民國115年12月4日（星期五）0600時至115年12月5日（星期六）0600時止。</p> <p>二、活動動態：迄0600時止，偵獲共機23架次（逾越中線進入北部、中部、西南及東部空域計18架次）、共艦9艘及公務船1艘，持續在臺海周邊活動。國軍運用任務機、艦及岸置飛彈系統嚴密監控與應處。</p> <div class="dynamics-left"> <p><img alt="1151205動態" src=" ../../../Photo/NewsHTML/202612050914_617661.jpg" /></p> </div> <div class="dynamics-right"> <p><img alt="1151205動態示意圖" src="../../../Photo/NewsHTML/202612050913_305543.jpg" /></p> </div> </div>
+</span><br/>
+            <span id="ContentPlaceHolder1_lab_Upd">更新日期：2026-12-05</span>
+        </div>
+        <!--編輯器 END-->
+          <!--檔案下載&連結 Start-->
+          <div id="ContentPlaceHolder1_div_DownList" class="DownList">
+              </div>
+          <!--檔案下載&連結 END-->
+      </div>
+      <!--內容動畫二END-->
+      <!--內容動畫三START-->
+      <div class="Ani-Content Ani-Content3">
+        <div class="GoBack">
+            <a id="ContentPlaceHolder1_hl_back" title="回列表頁" href="News_List.aspx?CID=213">回列表</a>
+        </div>
+      </div>
+      <!--內容動畫三END-->
+
+            </main>
+            <!--Content END-->
+            <!--Footer START-->
+            <footer class="Footer">
+                <a id="B" href="#B" accesskey="B" class="Accesskey_B" title="下方導覽列">:::</a>
+                <!--FooterMain START-->
+                <div class="FooterMain">
+                    <!--FooterLink START-->
+                    <div class="FooterLink">
+                        <ul>
+                            <li><a href="https://www.mnd.gov.tw/Glossary.aspx?title=%E8%BB%8D%E4%BA%8B%E5%87%BA%E7%89%88%E5%93%81&SelectStyle=%E4%B8%AD%E8%8B%B1%E8%BE%AD%E5%BD%99%E5%B0%8D%E7%85%A7" title="雙語詞彙(另開新視窗)" target="_blank" rel="noreferrer noopener">雙語詞彙</a></li>
+                            <li><a href="/Airforce_Am/index.aspx" target="_blank" title="空軍救護隊(另開新視窗)" rel="noreferrer noopener">空軍救護隊</a></li>
+							<li><a href="/10th_Airlift_Group/index.aspx" target="_blank" title="空軍第十大隊(另開新視窗)" rel="noreferrer noopener">空軍第十大隊</a></li>
+                            <li><a href="../Service/Service_Detail.aspx?CID=137&ID=61" title="移至營站簡介">營站簡介</a></li>
+                            <li><a href="../Service/Service_List.aspx?CID=43" title="移至服役指南">服役指南</a></li>
+                            <li><a href="/TW/Home/Search_Info.aspx?q=" title="移至進階搜尋">進階搜尋</a></li>
+                        </ul>
+                    </div>
+                    <!--FooterLink END-->
+                    <!--FooterSiteMap START-->
+                    <div id="div_SiteMap" class="FooterSiteMap"><dl><dt><a title="移至關於空軍" href="../About/About_List.aspx">關於空軍</a></dt><dd><a title="移至空軍簡介" href="../About/About_List.aspx">空軍簡介</a></dd><dd><a title="移至領導階層" href="../Leadership/Leader_List.aspx">領導階層</a></dd></dl><dl><dt><a title="移至空軍單位" href="../Unit/AirUnit_Category.aspx?FID=6">空軍單位</a></dt><dd><a title="移至指揮部" href="../Unit/AirUnit_Category.aspx?FID=6">指揮部</a></dd><dd><a title="移至作戰聯隊" href="../Unit/AirUnit_Category.aspx?FID=4">作戰聯隊</a></dd><dd><a title="移至其他單位" href="../Unit/AirUnit_Category.aspx?FID=5">其他單位</a></dd></dl><dl><dt><a title="移至武器展示" href="/TW/Weapon/Weapon_List.aspx">武器展示</a></dt><dd><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=55">戰鬥機</a></dd><dd><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=56">教練機</a></dd><dd><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=57">反潛、預警及運輸機</a></dd><dd><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=219">救護機</a></dd><dd><a title="詳細內容" href="/TW/Weapon/Weapon_List.aspx?CID=220">防空武器</a></dd></dl><dl><dt><a title="移至熱門資訊" href="News_List.aspx?CID=48">熱門資訊</a></dt><dd><a title="移至最新消息" href="News_List.aspx?CID=48">最新消息</a></dd><dd><a title="移至重大政策" href="News_List.aspx?CID=47">重大政策</a></dd><dd><a title="移至招生/招募專區" href="News_List.aspx?CID=46">招生/招募專區</a></dd><dd><a title="移至空情動態" href="News_List.aspx?CID=213">空情動態</a></dd><dd><a title="移至電子布告欄" href="News_List.aspx?CID=134">電子布告欄</a></dd><dd><a title="前往空軍新聞稿網站" href="https://www.mnd.gov.tw/news/pressreleaselist/cate/653" target="_blank">空軍新聞稿<span class="new-open">(另開視窗)</span></a></dd></dl><dl><dt><a title="移至為民服務" href="../Service/Service_List.aspx">為民服務</a></dt><dd><a title="移至服務資訊" href="../Service/Service_List.aspx">服務資訊</a></dd><dd><a title="移至政府資訊公開" href="../Public/Policy_List.aspx">政府資訊公開</a></dd><dd><a title="移至網路資源" href="../Link/Link_List.aspx">網路資源</a></dd><dd><a title="移至友站連結" href="../Link/GuestLink_List.aspx">友站連結</a></dd><dd><a title="移至本軍刊物" href="../Submission/Essay_Detail.aspx">本軍刊物</a></dd><dd><a title="移至表單下載區" href="../Camp/Camp_List.aspx">表單下載區</a></dd><dd><a title="移至常見問答集" href="https://www.mnd.gov.tw/CitizenServices/FAQ" target="_blank">常見問答集<span class="new-open">(另開視窗)</span></a></dd><dd><a title="移至民意信箱" href="https://mailbox.mnd.gov.tw/" target="_blank">民意信箱<span class="new-open">(另開視窗)</span></a></dd><dd><a title="移至飛地安全主動回報信箱" href="../WebInfo/Contact_Info.aspx">飛地安全主動回報信箱</a></dd></dl><dl><dt><a title="移至古往今來" href="../History/History_Category.aspx?FID=7">古往今來</a></dt><dd><a title="移至戰史煙雲" href="../History/History_Category.aspx?FID=7">戰史煙雲</a></dd><dd><a title="移至世界航空掌故" href="../History/History_Category.aspx?FID=9">世界航空掌故</a></dd><dd><a title="移至主題介紹" href="../Unit/Activity_List.aspx">主題介紹</a></dd></dl></div>
+                    <!--FooterSiteMap END-->
+                    <!--FooterQRcode START-->
+                    <div class="FooterQRcode">
+                        <img src="../Images/Layout/QRcode.jpg" alt="中華民國空軍提供的QRcode，掃描後可連結到中華民國空軍網站首頁" />
+                        <p>手機，平板掃描</p>
+                    </div>
+                    <!--FooterQRcode END-->
+                </div>
+                <!--FooterMain END-->
+                <!--FooterFB START-->
+                <!--<div class="FooterFB"><a href="https://www.facebook.com/cafhq/" target="_blank" rel="noreferrer noopener" title="另開視窗，連到中華民國空軍 FB 粉絲團"><img src="/TW/images/Layout/LogoSingle.png" alt="中華民國空軍 FB 粉絲團"><span><span>中華民國空軍 </span><span>FB 粉絲團</span></span></a></div>-->
+				<div class="FooterFB2">
+					<a href="https://www.facebook.com/cafhq/" target="_blank" rel="noreferrer noopener" title="另開視窗，連到中華民國空軍 FB 粉絲團"><img src="/TW/images/Layout/DefSocial-03.jpg" alt="中華民國空軍 FB 粉絲團" /></a>
+					<a href="https://bilingual.ndc.gov.tw/" target="_blank" rel="noreferrer noopener" title="另開視窗，連到雙語資料庫學習資源網"><img src="/TW/images/Layout/DefSocial-01.jpg" alt="雙語資料庫學習資源網" /></a>
+					<a href="https://www.gov.tw/Default.aspx" target="_blank" rel="noreferrer noopener" title="另開視窗，連到我的E政府"><img src="/TW/images/Layout/FooterMark_00.jpg" alt="我的E政府"></a>
+				</div>
+                <!--FooterFB END-->
+                <!--Copyright START-->
+                <div class="Copyright">
+                    <!--SubNav START-->
+                    <div class="BottomNav">
+                        <ul>
+                            <li><a href="../WebInfo/Privacy_Info.aspx?ID=5" title="移至隱私權政策">隱私權政策</a></li>
+                            <li><a href="../WebInfo/Privacy_Info.aspx?ID=6" title="移至網站安全政策">網站安全政策</a></li>
+                            <li><a href="../WebInfo/Privacy_Info.aspx?ID=7" title="移至政府網站資料開放宣告">政府網站資料開放宣告</a></li>
+                        </ul>
+                        <a class="RSS" href="../WebInfo/RSS.aspx" target="_blank" rel="noreferrer noopener" title="訂閱RSS(另開新頁)">
+                            <img src="../Images/Layout/RSS.png" alt="RSS" /></a>
+                    </div>
+                    <!--SubNav END-->
+                    <!--ThemeSwitch START-->
+                    <div class="ThemeSwitch">
+                        <p>
+                            <span>佈景主題：</span>
+                            <a id="Switch_Default" title="設定平日主題" class="Switch_Default" href="javascript:__doPostBack(&#39;ctl00$Switch_Default&#39;,&#39;&#39;)">平日</a>
+                            <a id="Switch_Spring" title="設定春節主題" class="Switch_Spring" href="javascript:__doPostBack(&#39;ctl00$Switch_Spring&#39;,&#39;&#39;)">春節</a>
+                            <a id="Switch_Festival" title="設定端午主題" class="Switch_Festival" href="javascript:__doPostBack(&#39;ctl00$Switch_Festival&#39;,&#39;&#39;)">端午</a>
+                            <a id="Switch_MidMoon" title="設定中秋主題" class="Switch_MidMoon" href="javascript:__doPostBack(&#39;ctl00$Switch_MidMoon&#39;,&#39;&#39;)">中秋</a>
+                            
+                            
+                            <a id="Switch_Blue" title="設定靛藍主題" class="Switch_Blue" href="javascript:__doPostBack(&#39;ctl00$Switch_Blue&#39;,&#39;&#39;)">靛藍</a>
+                            
+                        </p>
+                    </div>
+                    <!--ThemeSwitch END-->
+                    <!--CopyrightText START-->
+                    <div class="CopyrightText">
+                        <p><span class="Tel">(02)2532-1610</span><span class="Add">104237臺北市中山區北安路387號</span><span class="Time"><span>服務時間：</span>星期一 ~ 星期五 上午8時至下午17時</span></p>
+                        <p><span><span>網站更新日期：</span><span id="lab_Upd">2026/12/12</span></span><span><span>線上人數：</span><span id="lab_Online">516</span></span><span><span>自106/02/14起，</span><span>累計參觀人數：</span><span id="lab_Count">11397796</span></span></p>
+                        <p><small><span>空軍司令部版權所有</span><span lang="en">Copyright &#169; 2026</span><span lang="en">Air Force Headquarters,MND.</span><span lang="en">All rights reserved.</span></small></p>
+                    </div>
+                    <!--CopyrightText END-->
+                    <!--Mark START-->
+                    <div class="Mark"><a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20250305171032" title="無障礙網站(另開新視窗)" target="_blank" rel="noreferrer noopener"><img src="/Images/Layout/FooterMark_02.png" alt="通過AAA優先等級無障礙網頁檢測"></a>
+                    </div>
+                    <!--Mark END-->
+                </div>
+                <!--Copyright END-->
+            </footer>
+            <!--Footer END-->
+        </div>
+        <!--Wrapper END-->
+    </form>
+    <div id="fb-root"></div>
+    <script>
+        $(function () {
+			/*滑動顯示內容動畫*/
+            $(document).scroll(function () {
+                for (i = 0; i < $('.Content').children().length; i++) {
+                    var $aniContent = $('.Ani-Content' + (i + 1));
+                    if ($aniContent && $aniContent.offset()) {
+                        if ($(this).scrollTop() >= $aniContent.offset().top - window.innerHeight / 2) {
+                            $aniContent.addClass("Ani_o");
+                        }
+                        else { $aniContent.removeClass("Ani_o"); }
+                    }
+                }
+            });
+        });
+		/*Load Facebook SDK for JavaScript*/
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = 'https://connect.facebook.net/zh_TW/sdk/xfbml.customerchat.js#xfbml=1&version=v2.12&autoLogAppEvents=1';
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+		$('.FooterSiteMap dl dt').on('click', function() {
+  // 1. 取得當前被點擊 dt 的父層 dl
+  const $currentDl = $(this).closest('dl');
+  
+  // 2. 找到 .FooterSiteMap 內「除了當前 dl 以外」的所有 dl，並移除 active 類別
+  $('.FooterSiteMap dl').not($currentDl).removeClass('active');
+  
+  // 3. 切換當前 dl 的 active 狀態
+  $currentDl.toggleClass('active');
+});
+    </script>
+    <!-- Your customer chat code 1410856549173511 -->
+    <!--<div class="fb-customerchat"
+        attribution="setup_tool"
+        page_id="536313216840441"
+        logged_in_greeting="中華民國空軍歡迎您"
+        logged_out_greeting="中華民國空軍歡迎您,請先登入FB"
+        messenger_extensions="true">
+    </div>-->
+</body>
+</html>
