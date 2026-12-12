@@ -102,6 +102,8 @@ if __name__ == '__main__':
     parser.parse_args()
     try:
         check_binding(Path(__file__).resolve().parents[1])
+        from collectors.release_copy import check_committed_snapshots
+        check_committed_snapshots(Path(__file__).resolve().parents[1])
     except (ValueError, OSError, KeyError, IndexError):
         raise SystemExit('STOP: edition binding mismatch')
     print('EDITION BINDING OK')
