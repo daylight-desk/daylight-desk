@@ -2,6 +2,7 @@
 import hashlib
 import json
 import re
+from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -75,3 +76,32 @@ def build_publication(root, events, notes, home, *, prepare_release=False, clock
             'time_basis': last['time_basis'] if matches else None,
             'deployment_id': last.get('deployment_id') if matches else None,
             'commit': last.get('commit') if matches else None}
+
+
+def check_binding(root):
+    def read(name):
+        path = root / name
+        if path.is_symlink() or path.stat().st_size > 8 * 1024 * 1024:
+            raise ValueError('edition binding input invalid')
+        return json.loads(path.read_text(encoding='utf-8'))
+    events = read('data/events.json')['events']
+    notes, home = read('data/economic_updates.json'), read('data/home_updates.json')
+    actual = read('data/publication.json')
+    expected = build_publication(root, events, notes, home)
+    last = history(root)['records'][-1]
+    if (not expected['publication_at'] or actual != expected or
+            actual['content_sha256'] != last['content_sha256']):
+        raise ValueError('edition content, metadata and ledger binding mismatch')
+    return True
+
+
+if __name__ == '__main__':
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--check-binding', action='store_true', required=True)
+    parser.parse_args()
+    try:
+        check_binding(Path(__file__).resolve().parents[1])
+    except (ValueError, OSError, KeyError, IndexError):
+        raise SystemExit('STOP: edition binding mismatch')
+    print('EDITION BINDING OK')

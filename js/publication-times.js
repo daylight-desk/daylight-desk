@@ -29,6 +29,7 @@ const PublicationTimes = (() => {
     if (!document.getElementById('content-published-at')) return;
     let published = null, collected = null, generation = 0;
     const redraw = () => {
+      document.querySelector('[data-i18n="contentPublished"]').textContent = t(published?.time_basis==='known_publication'?'publicationKnownTitle':'contentPublished');
       put('content-published-at', publication(published), t('publicationUnavailable'));
       document.getElementById('content-publication-scope').textContent = publication(published) !== null ?
         t(published.time_basis==='edition_issue'?'publicationIssueScope':'publicationKnownScope') : '';

@@ -61,5 +61,21 @@ class EditionTests(unittest.TestCase):
         del row['commit'];path.write_text(json.dumps(ledger))
         with self.assertRaises(ValueError):self.build()
 
+    def test_three_way_binding_rejects_content_metadata_or_ledger_mismatch(self):
+        data=self.root/'data';data.mkdir()
+        record=self.build(1)
+        inputs={'events.json':{'events':self.events},'economic_updates.json':self.notes,'home_updates.json':self.home,'publication.json':record}
+        for name,value in inputs.items():(data/name).write_text(json.dumps(value))
+        self.assertTrue(p.check_binding(self.root))
+        for name in ['events.json','publication.json']:
+            path=data/name;original=path.read_bytes();value=json.loads(original)
+            if name=='events.json':value['events'][0]['title']='Mismatch'
+            else:value['content_sha256']='0'*64
+            path.write_text(json.dumps(value))
+            with self.assertRaises(ValueError):p.check_binding(self.root)
+            path.write_bytes(original)
+        ledger=self.root/'content/publication_history.json';value=json.loads(ledger.read_text());value['records'][-1]['content_sha256']='0'*64;ledger.write_text(json.dumps(value))
+        with self.assertRaises(ValueError):p.check_binding(self.root)
+
 
 if __name__=='__main__':unittest.main()

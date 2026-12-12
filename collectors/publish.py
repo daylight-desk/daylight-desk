@@ -33,12 +33,12 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 
-def load_approved() -> list[dict]:
+def load_approved(root=None) -> list[dict]:
     items = []
-    seed = DATA / "seed_events.json"
+    seed = (root / 'data' if root is not None else DATA) / "seed_events.json"
     if seed.exists():
         items.extend(json.loads(seed.read_text(encoding="utf-8")).get("events", []))
-    items.extend(_load(APPROVED).get("items", []))
+    items.extend(_load(root / 'data/queue/approved.json' if root is not None else APPROVED).get("items", []))
     # Prefer canonical event records over raw queue candidates.
     by_id = {}
     for item in items:
@@ -50,9 +50,20 @@ def load_approved() -> list[dict]:
     return list(by_id.values())
 
 
-def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = None, check_runs: Path | None = None, replay_output: Path | None = None, run_verifier=None, prepare_release=False) -> dict:
+def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = None, check_runs: Path | None = None, replay_output: Path | None = None, run_verifier=None, prepare_release=False, release_output=None) -> dict:
     if prepare_release and (as_of is not None or replay_output is not None):
         raise ValueError('release preparation cannot target a historical replay')
+    if prepare_release:
+        if release_output is None:
+            raise ValueError('release preparation requires a fresh --release-output')
+        from collectors.release_copy import create_release_copy
+        target = create_release_copy(ROOT, release_output)
+        result = _publish_to(target, target / 'data', as_of=supported_day(target), records=load_approved(target),
+            collector_notes=collector_notes, check_runs=check_runs, historical_replay=False,
+            run_verifier=run_verifier, prepare_release=True)
+        return {**result, 'release_output': str(target)}
+    if release_output is not None:
+        raise ValueError('--release-output requires --prepare-release')
     if (ROOT / ".replay-only.json").exists():
         raise ValueError("replay output cannot be a formal baseline")
     if as_of is not None and replay_output is None:
@@ -73,10 +84,11 @@ def publish(*, as_of: date | None = None, collector_notes: list[dict] | None = N
 
 
 def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, historical_replay, run_verifier, prepare_release=False):
+    input_root = ROOT if historical_replay else root
     from collectors.economic_updates import build_updates, write_updates
-    source_updates = build_updates(ROOT) if (ROOT / 'content/economic_updates.json').exists() else None
+    source_updates = build_updates(input_root) if (input_root / 'content/economic_updates.json').exists() else None
     from collectors.latest_information import build_retrieval_index
-    retrieval_index = build_retrieval_index(ROOT, source_updates)
+    retrieval_index = build_retrieval_index(input_root, source_updates)
     from collectors.home_updates import build_home_updates
     if check_runs is not None and check_runs.resolve().is_relative_to(root.resolve()):
         raise ValueError("check evidence must remain outside the published tree")
@@ -149,7 +161,7 @@ def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, hist
         "aliases": {},
     }
     # Validate before the first output write, using only accepted records.
-    home_updates = build_home_updates(ROOT, payload, source_updates)
+    home_updates = build_home_updates(input_root, payload, source_updates)
     from collectors.publication import build_publication
     if prepare_release and rejected:
         raise ValueError('release preparation rejected invalid events')
