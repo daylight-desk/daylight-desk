@@ -7,6 +7,11 @@
       "time_basis": "known_publication",
       "deployment_id": "b2ab8c0b-8a05-45f8-a1a1-8fbe93c173d0",
       "commit": "0776471ab4e82299e3a6b32c599a19ed7663984b"
+    },
+    {
+      "content_sha256": "0196e4755d3f6c77fb17fafe173997bb88b9cb6bc8c77ed61ef17da1e8e50855",
+      "publication_at": "2026-12-12T04:12:07.257361+01:00",
+      "time_basis": "edition_issue"
     }
   ]
 }
