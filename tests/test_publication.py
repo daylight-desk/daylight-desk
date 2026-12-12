@@ -77,5 +77,16 @@ class EditionTests(unittest.TestCase):
         ledger=self.root/'content/publication_history.json';value=json.loads(ledger.read_text());value['records'][-1]['content_sha256']='0'*64;ledger.write_text(json.dumps(value))
         with self.assertRaises(ValueError):p.check_binding(self.root)
 
+    def test_current_unrecorded_edition_is_valid_but_false_claim_is_not(self):
+        self.build(1);self.events[0]['title']='New content'
+        unrecorded=self.build();self.assertIsNone(unrecorded['publication_at'])
+        data=self.root/'data';data.mkdir()
+        for name,value in {'events.json':{'events':self.events},'economic_updates.json':self.notes,'home_updates.json':self.home,'publication.json':unrecorded}.items():
+            (data/name).write_text(json.dumps(value))
+        self.assertTrue(p.check_binding(self.root))
+        false=dict(unrecorded,publication_at='2026-07-02T02:00:00+02:00',time_basis='edition_issue')
+        (data/'publication.json').write_text(json.dumps(false))
+        with self.assertRaises(ValueError):p.check_binding(self.root)
+
 
 if __name__=='__main__':unittest.main()

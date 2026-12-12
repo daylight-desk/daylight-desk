@@ -17,6 +17,14 @@ const PublicationTimes = (() => {
     if (sources.length !== run.reports.length) return null;
     return CollectionCheck.view({...data, sources}, run);
   }
+  function recordState(data) {
+    if (!data) return 'unavailable';
+    if (data.schema_version===2 && data.timezone==='Europe/Zurich' &&
+        /^[a-f0-9]{64}$/.test(data.content_sha256 || '') &&
+        data.publication_at===null && data.time_basis===null &&
+        data.commit===null && data.deployment_id===null) return 'unrecorded';
+    return publication(data)===null ? 'invalid' : 'recorded';
+  }
   function put(id, ms, fallback) {
     const root = document.getElementById(id);
     root.replaceChildren();
@@ -29,8 +37,9 @@ const PublicationTimes = (() => {
     if (!document.getElementById('content-published-at')) return;
     let published = null, collected = null, generation = 0;
     const redraw = () => {
-      document.querySelector('[data-i18n="contentPublished"]').textContent = t(published?.time_basis==='known_publication'?'publicationKnownTitle':'contentPublished');
-      put('content-published-at', publication(published), t('publicationUnavailable'));
+      const state=recordState(published);
+      document.querySelector('[data-i18n="contentPublished"]').textContent = t(state!=='recorded'?'publicationTimeTitle':published.time_basis==='known_publication'?'publicationKnownTitle':'contentPublished');
+      put('content-published-at', publication(published), t(state==='unrecorded'?'publicationUnrecorded':state==='invalid'?'publicationInvalid':'publicationUnavailable'));
       document.getElementById('content-publication-scope').textContent = publication(published) !== null ?
         t(published.time_basis==='edition_issue'?'publicationIssueScope':'publicationKnownScope') : '';
       put('collection-completed-at', collected?.at ?? null, t('collectionUnavailable'));
@@ -52,6 +61,6 @@ const PublicationTimes = (() => {
     document.getElementById('reload-data')?.addEventListener('click', refresh);
     await refresh();
   }
-  return {publication, collection, boot};
+  return {publication, collection, recordState, boot};
 })();
 PublicationTimes.boot();

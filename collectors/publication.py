@@ -88,9 +88,11 @@ def check_binding(root):
     notes, home = read('data/economic_updates.json'), read('data/home_updates.json')
     actual = read('data/publication.json')
     expected = build_publication(root, events, notes, home)
-    last = history(root)['records'][-1]
-    if (not expected['publication_at'] or actual != expected or
-            actual['content_sha256'] != last['content_sha256']):
+    rows = history(root)['records']
+    # An honestly absent current-edition record is permitted. Fabricated,
+    # stale or malformed claims still fail exact comparison with the export.
+    if (actual != expected or (expected['publication_at'] is not None and
+            (not rows or actual['content_sha256'] != rows[-1]['content_sha256']))):
         raise ValueError('edition content, metadata and ledger binding mismatch')
     return True
 

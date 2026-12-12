@@ -85,13 +85,17 @@ class CoverageBasisTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / 'site'
             self.clone(root)
-            initial_content_stamp = json.loads((root / 'data/events.json').read_text())['updated_at']
+            initial_content = json.loads((root / 'data/events.json').read_text())
+            initial_content_stamp = initial_content['updated_at']
             before = self.snapshot(root)
             # The real entry reads seed + approved queue, not its own generated
             # events as a second-round source for title normalization.
             records = publisher.load_approved()
+            initial_ids = {row['id'] for row in records}
+            self.assertEqual(len(records), len(initial_ids))
+            self.assertEqual({row['id'] for row in initial_content['events']}, initial_ids)
             with patch.object(publisher, 'ROOT', root), patch.object(publisher, 'DATA', root / 'data'), patch.object(publisher, 'load_approved', return_value=copy.deepcopy(records)):
-                self.assertEqual(publisher.publish(), {'published': 147, 'rejected': []})
+                self.assertEqual(publisher.publish(), {'published': len(initial_ids), 'rejected': []})
             after = self.snapshot(root)
             changed = {p for p in before if before[p] != after.get(p)}
             self.assertLessEqual(changed, {'data/health.json'})

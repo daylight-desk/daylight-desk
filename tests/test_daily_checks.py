@@ -207,9 +207,12 @@ class CoverageTests(unittest.TestCase):
     def setUp(self):
         self.repo = Path(__file__).resolve().parents[1]
 
-    def test_147_records_no_clock_decay_no_content_refresh(self):
+    def test_current_records_no_clock_decay_no_content_refresh(self):
         old = json.loads((self.repo / "data/events.json").read_text())
         records = publisher.load_approved()
+        initial_ids = {row['id'] for row in records}
+        self.assertEqual(len(records), len(initial_ids))
+        self.assertEqual({row['id'] for row in old['events']}, initial_ids)
         results = []
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "site"
@@ -220,7 +223,7 @@ class CoverageTests(unittest.TestCase):
                 with patch.object(publisher, "ROOT", root), patch.object(publisher, "DATA", root / "data"), patch.object(publisher, "load_approved", return_value=copy.deepcopy(records)), patch("collectors.runclock.utc_now", return_value=checks.instant(when)), patch("collectors.timeutil.now", return_value=checks.instant(when).astimezone(SITE_TZ)):
                     result = publisher.publish()
                 value = json.loads((root / "data/events.json").read_text())
-                self.assertEqual(result["published"], 147)
+                self.assertEqual(result["published"], len(initial_ids))
                 self.assertEqual(value["events"], old["events"])
                 self.assertEqual(value["updated_at"], old["updated_at"])
                 self.assertEqual(value["as_of"], "2026-12-05")
@@ -228,8 +231,8 @@ class CoverageTests(unittest.TestCase):
                 self.assertEqual((root / "data/scores.json").read_bytes(), initial_scores)
                 self.assertEqual((root / "data/alerts.json").read_bytes(), initial_alerts)
                 self.assertEqual(json.loads((root / "data/daily_checks.json").read_text())["records"], [])
-                results.append({"run_at": when, "as_of": value["as_of"], "updated_at": value["updated_at"], "events": 147, "index_bytes_unchanged": True})
-        emit("147-no-clock-decay", results)
+                results.append({"run_at": when, "as_of": value["as_of"], "updated_at": value["updated_at"], "events": len(initial_ids), "index_bytes_unchanged": True})
+        emit("current-input-no-clock-decay", results)
 
     def test_timezone_guard_requires_compatible_field_and_daily_file(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -279,8 +282,17 @@ class CoverageTests(unittest.TestCase):
 
     def test_new_civil_event_updates_content_but_not_global_index(self):
         records = publisher.load_approved()
+        initial_ids = {row['id'] for row in records}
+        self.assertEqual(len(records), len(initial_ids))
+        old_rows = json.loads((self.repo / 'data/events.json').read_text())['events']
+        old = {row['id']: row for row in old_rows}
+        self.assertEqual(len(old_rows), len(old))
+        self.assertEqual(set(old), initial_ids)
         candidate = {"id": "new-civil-fixture", "url": URLS["japan_maff"], "direction": "china_japan", "domain": "economic", "occurred_at": "2026-12-08", "published_at": "2026-12-08", "quote": "中国の貿易政策について公表。", "publisher": "MAFF", "country": "japan", "title": "貿易政策", "collector": "japan_maff"}
         new = shape_event(candidate)
+        self.assertIsNotNone(new)
+        self.assertNotIn(new['id'], initial_ids)
+        expected_ids = initial_ids | {new['id']}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "site"
             shutil.copytree(self.repo, root, ignore=shutil.ignore_patterns(".git", "__pycache__"))
@@ -289,13 +301,16 @@ class CoverageTests(unittest.TestCase):
             with patch.object(publisher, "ROOT", root), patch.object(publisher, "DATA", root / "data"), patch.object(publisher, "load_approved", return_value=copy.deepcopy(records) + [new]), patch("collectors.runclock.utc_now", return_value=at), patch("collectors.timeutil.now", return_value=at.astimezone(SITE_TZ)):
                 result = publisher.publish()
             value = json.loads((root / "data/events.json").read_text())
-            self.assertEqual(result["published"], 148)
+            actual_ids = [row['id'] for row in value['events']]
+            self.assertEqual(len(actual_ids), len(set(actual_ids)))
+            self.assertEqual(set(actual_ids), expected_ids)
+            self.assertEqual(result["published"], len(expected_ids))
             self.assertEqual((root / "data/scores.json").read_bytes(), before)
             self.assertEqual(value["updated_at"], "2026-12-08T12:00:00+01:00")
             self.assertEqual(value["as_of"], "2026-12-05")
-            old = {row["id"]: row for row in json.loads((self.repo / "data/events.json").read_text())["events"]}
-            self.assertTrue(all(row == old[row["id"]] for row in value["events"] if row["id"] in old))
-            emit("new-approved-civil-fixture", {"published": 148, "index_retained": True, "content_updated_at": value["updated_at"], "old_records_unchanged": True})
+            output = {row['id']: row for row in value['events']}
+            self.assertEqual({key: output[key] for key in initial_ids}, old)
+            emit("new-approved-civil-fixture", {"initial_ids": sorted(initial_ids), "new_id": new['id'], "expected_ids": sorted(expected_ids), "published": len(expected_ids), "index_retained": True, "content_updated_at": value["updated_at"], "old_records_unchanged": True})
 
     def test_civil_dates_5_to_8_and_undated_real_originals(self):
         def response(url, body):

@@ -4,6 +4,9 @@ const COPY = {
   ja: {
     collectionAt: "直近の自動収集",
     contentPublished: "本版の発行時刻",
+    publicationTimeTitle: "本版の公開時刻",
+    publicationUnrecorded: "本版の公開時刻は記録されていません。",
+    publicationInvalid: "公開時刻の記録を検証できません。",
     publicationKnownTitle: "本版の公開完了時刻",
     publicationIssueScope: "本版の発行準備時に確定した時刻です。公開完了時刻ではありません。",
     publicationKnownScope: "既存版の公開完了記録に基づく時刻です。",
@@ -261,6 +264,9 @@ const COPY = {
   "zh-Hant": {
     collectionAt: "最近一次自動採集",
     contentPublished: "本版簽發時間",
+    publicationTimeTitle: "本版發布時間",
+    publicationUnrecorded: "本版發布時間未記錄。",
+    publicationInvalid: "無法驗證發布時間記錄。",
     publicationIssueScope: "此時間於本版發布準備時確定，並非部署完成時間。",
     publicationKnownTitle: "本版部署完成時間",
     publicationKnownScope: "依既有版本的部署完成記錄。",
@@ -518,6 +524,9 @@ const COPY = {
   en: {
     collectionAt: "Latest automatic collection",
     contentPublished: "Edition issue time",
+    publicationTimeTitle: "This edition’s publication time",
+    publicationUnrecorded: "This edition’s publication time is not recorded.",
+    publicationInvalid: "The publication time record could not be validated.",
     publicationIssueScope: "Fixed when this edition was prepared for release; not deployment completion.",
     publicationKnownTitle: "This edition’s deployment completion time",
     publicationKnownScope: "Deployment completion time from this existing edition’s record.",
