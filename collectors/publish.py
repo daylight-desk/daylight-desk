@@ -148,6 +148,8 @@ def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, hist
     }
     # Validate before the first output write, using only accepted records.
     home_updates = build_home_updates(ROOT, payload, source_updates)
+    from collectors.publication import build_publication
+    publication = build_publication(ROOT, accepted, source_updates)
     dump_json(data / "events.json", payload)
     _write_events_csv(accepted, data=data)
     _write_sources_json(accepted, content_stamp=content_stamp, data=data)
@@ -176,6 +178,7 @@ def _publish_to(root, data, *, as_of, records, collector_notes, check_runs, hist
     dump_json(data / "daily_checks.json", daily)
     dump_json(data / "latest_retrievals.json", retrieval_index)
     dump_json(data / "home_updates.json", home_updates)
+    dump_json(data / "publication.json", publication)
     if source_updates is not None:
         write_updates(data / "economic_updates.json", source_updates)
     dump_json(

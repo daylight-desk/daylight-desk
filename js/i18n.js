@@ -3,6 +3,10 @@ const COPY_MASTER = "ja";
 const COPY = {
   ja: {
     collectionAt: "直近の自動収集",
+    contentPublished: "直近の内容公開",
+    eventDatabaseUpdated: "イベントデータ更新",
+    publicationUnavailable: "公開記録に基づく時刻を表示できません。",
+    collectionCompletionScope: "今回の取得処理の終了時刻。対象 {total} 件中、取得未完了 {n} 件。",
     collectionLoading: "自動収集の取得記録を読み込んでいます。",
     collectionUnavailable: "自動収集の取得記録を表示できません。",
     collectionNoNew: "{sources}の資料を取得し、新しい候補は見つかりませんでした。",
@@ -253,6 +257,10 @@ const COPY = {
   },
   "zh-Hant": {
     collectionAt: "最近一次自動採集",
+    contentPublished: "最近內容發布",
+    eventDatabaseUpdated: "事件庫更新",
+    publicationUnavailable: "無法顯示有發布記錄支持的時間。",
+    collectionCompletionScope: "本次來源取得流程結束時間；{total} 個來源中，{n} 個未完成取得。",
     collectionLoading: "正在載入自動採集的取得記錄。",
     collectionUnavailable: "無法顯示自動採集的取得記錄。",
     collectionNoNew: "成功取得 {sources}的資料，未發現新候選。",
@@ -503,6 +511,10 @@ const COPY = {
   },
   en: {
     collectionAt: "Latest automatic collection",
+    contentPublished: "Latest content publication",
+    eventDatabaseUpdated: "Event database updated",
+    publicationUnavailable: "A recorded publication time is unavailable.",
+    collectionCompletionScope: "Retrieval loop finished; retrieval incomplete for {n} of {total} sources.",
     collectionLoading: "Loading automatic collection records.",
     collectionUnavailable: "Automatic collection records are unavailable.",
     collectionNoNew: "Retrieved material from {sources}; no new candidates found.",
