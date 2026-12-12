@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/Zurich",
+  "content_sha256": "0790940b25582d3ba1b9e61bd01dfe788acecf099b69779daa46ea28b5fcd7e9",
+  "published_at": "2026-12-12T01:02:53.758376+01:00",
+  "deployment_id": "b2ab8c0b-8a05-45f8-a1a1-8fbe93c173d0",
+  "commit": "0776471ab4e82299e3a6b32c599a19ed7663984b"
+}
