@@ -519,7 +519,7 @@ const COPY = {
     collectionAt: "Latest automatic collection",
     contentPublished: "Edition issue time",
     publicationIssueScope: "Fixed when this edition was prepared for release; not deployment completion.",
-    publicationKnownTitle: "Deployment completion time",
+    publicationKnownTitle: "This edition’s deployment completion time",
     publicationKnownScope: "Deployment completion time from this existing edition’s record.",
     eventDatabaseUpdated: "Event database updated",
     publicationUnavailable: "A recorded publication time is unavailable.",
