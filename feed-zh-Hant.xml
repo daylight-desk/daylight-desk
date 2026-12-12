@@ -6,7 +6,16 @@
     <description>編輯：Daylight Desk。第1版僅涵蓋中→日與中→臺。依據日本、臺灣與美國政府一次公布的觀測紀錄。通知僅在本站與RSS。更正：daylight.editor@proton.me</description>
     <copyright>© Daylight Desk</copyright>
     <language>zh-Hant</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:26:24 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:56:31 +0100</lastBuildDate>
+    <item>
+      <title>臺灣空軍12月6日公布：共機2架次、共艦7艘</title>
+      <link>https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&amp;ID=59445</link>
+      <guid isPermaLink="false">pressure-monitor:462d6551a66f47d4</guid>
+      <pubDate>2026-12-06 (UTC+8)</pubDate>
+      <category>中 → 臺</category>
+      <category>軍事</category>
+      <description>臺灣空軍公布，臺灣時間12月5日6時至12月6日6時偵獲共機2架次、共艦7艘及公務船1艘。作為每日動態彙整記錄，不納入指數計算。</description>
+    </item>
     <item>
       <title>日本農林水產省：對華輸入規制頁（2026-12-05、日方表態）</title>
       <link>https://www.maff.go.jp/j/export/e_info/hukushima_kakukokukensa.html</link>
@@ -24,6 +33,15 @@
       <category>中 → 日</category>
       <category>經濟</category>
       <description>財務省貿易統計 Trade Statistics of Japan。新着情報 11月27日 令和8年11月上旬分速報発表 11月06日 貿易統計ホームページにおける公表形式の変更について 08月07日 （更新）貿易統計におけるASEANの貿易指数について 07月30日 財務省貿易統計の令和8年6月分（e-Stat掲載）の一部掲載の遅延解消について 過去の新着情報一覧へ 報道発表 令和8年10月の貿易総額（速報値） 詳細な資料はこちら 輸出額 11兆7,688億円（前年同月比 20.5％） 輸入額 12兆2,453億円（前年同月比 21.6％）</description>
+    </item>
+    <item>
+      <title>臺灣空軍12月5日公布：共機23架次、共艦9艘</title>
+      <link>https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&amp;ID=59443</link>
+      <guid isPermaLink="false">pressure-monitor:2473d85a5d995559</guid>
+      <pubDate>2026-12-05 (UTC+8)</pubDate>
+      <category>中 → 臺</category>
+      <category>軍事</category>
+      <description>臺灣空軍公布，臺灣時間12月4日6時至12月5日6時偵獲共機23架次、共艦9艘及公務船1艘。作為每日動態彙整記錄，不納入指數計算。</description>
     </item>
     <item>
       <title>臺灣海巡署：中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權（台方表態）</title>

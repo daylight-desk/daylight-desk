@@ -1,6 +1,8 @@
 id,occurred_at,published_at,direction,domain,title_ja,official_url,source_country,source_role,prc_statement,dimension
+462d6551a66f47d4,2026-12-06,2026-12-06,china_taiwan,military,台湾空軍：12月6日発表、中国軍機延べ2機・軍艦7隻,https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59445,taiwan,primary,,
 52b369eb14f6e145,2026-12-05,2026-12-05,china_japan,economic,農水省：対華の輸入規制ページ（2026-12-05、日本側の公式立場）,https://www.maff.go.jp/j/export/e_info/hukushima_kakukokukensa.html,japan,primary,,
 2ce3b318b03f2c25,2026-12-05,2026-12-05,china_japan,economic,財務省貿易統計：令和8年6月分（日本側の公式立場）,https://www.customs.go.jp/toukei/info/index.htm,japan,primary,,
+2473d85a5d995559,2026-12-05,2026-12-05,china_taiwan,military,台湾空軍：12月5日発表、中国軍機延べ23機・軍艦9隻,https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59443,taiwan,primary,,
 e7f29ab10fb21bf6,2026-12-04,2026-12-04,china_taiwan,military,台湾海巡署：中國海警假執法真擴權接連侵擾 海巡前推併航全數驅離守護主權（台湾側の公式立場）,http://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170609&ctNode=650&mp=999,taiwan,primary,,
 4a98c8e70e976cad,2026-12-04,2026-12-04,china_taiwan,opinion,中国側の公式立場：外交部定例記者会見（2026-12-04、台湾）,https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261204_12073436.shtml,china,china_stated_position,yes,
 1201e682ccc40b81,2026-12-04,2026-12-04,china_japan,military,統幕：Y-9×2、TB-001×1、空自が緊急発進（12月4日）,https://www.mod.go.jp/js/pdf/2026/p20261204_01.pdf,japan,primary,,
