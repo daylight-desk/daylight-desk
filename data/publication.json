@@ -2,8 +2,8 @@
   "schema_version": 2,
   "timezone": "Europe/Zurich",
   "content_sha256": "0196e4755d3f6c77fb17fafe173997bb88b9cb6bc8c77ed61ef17da1e8e50855",
-  "publication_at": null,
-  "time_basis": null,
+  "publication_at": "2026-12-12T04:12:07.257361+01:00",
+  "time_basis": "edition_issue",
   "deployment_id": null,
   "commit": null
 }
