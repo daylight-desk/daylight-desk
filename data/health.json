@@ -3,7 +3,7 @@
   "timezone": "Europe/Zurich",
   "collector_success_at": "2026-12-08T02:08:34+01:00",
   "content_updated_at": "2026-12-12T03:56:31+01:00",
-  "generated_at": "2026-12-14T00:05:06+01:00",
+  "generated_at": "2026-12-14T08:05:19+01:00",
   "last_program_comparison_at": null,
   "last_full_confirmation_at": null,
   "coverage_held": true,
@@ -25,8 +25,8 @@
     {
       "source": "japan_jso",
       "source_id": "JP-03",
-      "status": "opened",
-      "parsed": 1,
+      "status": "partial",
+      "parsed": 0,
       "queued": 0,
       "blocked": false
     },
